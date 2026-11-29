@@ -151,7 +151,7 @@
     "label": "Resultados trimestrales",
     "quality": 0.85,
     "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.21
+    "confidence": 0.27
    },
    "earnings_event": null,
    "score_parts": {
@@ -263,7 +263,7 @@
     "label": "Resultados trimestrales",
     "quality": 0.85,
     "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.3
+    "confidence": 0.33
    },
    "earnings_event": null,
    "score_parts": {
@@ -487,7 +487,7 @@
     "label": "Resultados trimestrales",
     "quality": 0.85,
     "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.21
+    "confidence": 0.27
    },
    "earnings_event": null,
    "score_parts": {
@@ -599,7 +599,7 @@
     "label": "Biotech / FDA / ensayo",
     "quality": 0.5,
     "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 1.0
+    "confidence": 1
    },
    "earnings_event": null,
    "score_parts": {
@@ -825,7 +825,7 @@
     "label": "Contrato / alianza",
     "quality": 0.6,
     "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {

@@ -108,6 +108,12 @@ class Catalysts(unittest.TestCase):
             "HubSpot co-founder Brian Halligan buys $5 million of stock days after returning as CEO",
             "HubSpot CEO Buys $5M of Stock, Will Pay HubSpot $450K"], day="2026-11-16"), "acquisition")
 
+    def test_director_rsus_are_not_a_takeover(self):  # AMTM 24-nov
+        self.assertNotIn(kind("AMTM", "Amentum Holdings, Inc.", [
+            "Stephen A. Arnette Acquires 40,677 RSUs at Amentum Holdings (NYSE:AMTM)",
+            "Amentum Stock Jumps 20% as First Buyback of Up to $500 Million Overshadows Revenue Miss"], day="2026-11-24"),
+            ("takeover", "acquisition"))
+
     def test_upgrade_servers_is_not_analyst(self):  # DELL 23-nov
         self.assertNotEqual(kind("DELL", "Dell Technologies Inc.", [
             "Dell Technologies: Earnings Growth Extends Beyond AI as Enterprises Upgrade Servers and Storage"],

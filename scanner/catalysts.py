@@ -91,7 +91,8 @@ _BUY_NOISE = re.compile(
 # "Options Spot-On: ... Contracts Were Traded, With ... Open Interest" habla de opciones, no de un contrato
 _CONTRACT_NOISE = re.compile(r"\boptions?\b|contracts? (were )?traded|open interest", re.I)
 # Directivos o fondos que compran acciones ("President Buys $1.2 Million in Company Stock", "Cathie Wood Buys $24.7M")
-_INSIDER_BUY = re.compile(r"\b(buys?|bought|purchases?d?)\b.{0,45}\b(shares|stock)\b|cathie wood|\binsider\b", re.I)
+# ... y también "Stephen A. Arnette Acquires 40,677 RSUs at Amentum" (AMTM 24-nov: acciones de un directivo)
+_INSIDER_BUY = re.compile(r"\b(buys?|bought|purchases?d?|acquires?|acquired)\b.{0,45}\b(shares|stock|rsus?|stock options)\b|cathie wood|\binsider\b", re.I)
 # Titulares que hablan de resultados FUTUROS (fecha, previa) y no de unos resultados publicados
 _EARNINGS_NOISE = re.compile(
     r"\bto (report|announce|release|host)\b|will (report|announce|release|consider)|schedul|board meeting|"

@@ -99,7 +99,7 @@
     "label": "OPA / la compran",
     "quality": 0.3,
     "note": "Si la compran, el precio se queda pegado al de la oferta: poco recorrido.",
-    "confidence": 0.6
+    "confidence": 0.3
    },
    "score_parts": {
     "move": 20.0,

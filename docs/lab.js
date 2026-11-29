@@ -796,6 +796,42 @@ function labTodayPlan(r, i, day) {
   return labTodaySlots(r, i, day).map((k) => labPlanFor(slots[k], k, r)).join("");
 }
 
+// Semáforo de la regla (auditoría 29-nov): mira las últimas 10 operaciones de la regla YA terminadas
+// el día mostrado. Si ganaron menos del 60%, la regla está "en pausa": seguir apuntándolas en papel, sin
+// operar, hasta que vuelva el verde. Con la regla 1, desde el 6-nov habría reducido la pérdida a menos de la
+// mitad (−10 puntos frente a −25) sin quitar ninguna operación de octubre. Es una prueba: pocos datos.
+const SEMA_N = 10, SEMA_MIN = 60;
+// En la portada los datos del Laboratorio aún no están: se descargan en segundo plano (solo si hay
+// reglas guardadas) y se vuelve a pintar el resumen del día
+let LAB_DATA_PROMISE = null;
+function labEnsureData() {
+  if (LAB || LAB_DATA_PROMISE) return;
+  LAB_DATA_PROMISE = Promise.all([getJSON("history.json"), getJSON("paths.json")]).then(([h, paths]) => {
+    if (!LAB) LAB = { picks: h.picks, paths };
+    if (CURRENT_DAY) renderSummary(CURRENT_DAY);
+  }).catch(() => {});
+}
+
+function labSemaphore(slot, day) {
+  if (!LAB) { labEnsureData(); return null; }
+  const done = labRun({ ...LAB_DEFAULT, ...slot.rule }).trades
+    .map((t) => (t.status === "closed" ? t : t.partial?.status === "closed" ? t.partial : null))
+    .filter((t) => t && t.exitDate <= day.date)
+    .sort((a, b) => (a.exitDate < b.exitDate ? -1 : a.exitDate > b.exitDate ? 1 : 0))
+    .slice(-SEMA_N);
+  if (done.length < SEMA_N) return null;
+  const wins = done.filter((t) => t.ret > 0).length;
+  return { wins, n: done.length, ok: (100 * wins) / done.length >= SEMA_MIN,
+    avg: done.reduce((a, t) => a + t.ret, 0) / done.length, from: done[0].exitDate };
+}
+
+function semaphorePill(sem) {
+  if (!sem) return "";
+  const tip = `Últimas ${sem.n} operaciones de esta regla terminadas (desde el ${fmtDate(sem.from)}): ${sem.wins} ganadoras, ${fmtPct(sem.avg, 2)} de media. ` +
+    (sem.ok ? `Verde = la regla funciona en el mercado actual.` : `Rojo = menos del ${SEMA_MIN}% de aciertos: la regla no está funcionando ahora. Mejor apuntar las operaciones en papel sin abrirlas hasta que vuelva el verde.`);
+  return ` <span class="sema ${sem.ok ? "pos" : "neg"}" title="${esc(tip)}">${sem.ok ? "🟢" : "🔴 en pausa"} ${sem.wins}/${sem.n}</span>`;
+}
+
 function labTodaySummary(day) {
   if (!day?.top?.length) return "";
   const slots = labSlots();
@@ -804,7 +840,7 @@ function labTodaySummary(day) {
     slots.map((slot, k) => {
     if (!slot) return "";
     const n = day.top.filter((r, i) => labTodaySlots(r, i, day).includes(k)).length;
-    return `<span class="pill rule-pill" title="${esc(slot.desc)}">⭐${k + 1} ${esc(slot.name)}: <b>${n}</b> de ${day.top.length}
+    return `<span class="pill rule-pill" title="${esc(slot.desc)}">⭐${k + 1} ${esc(slot.name)}: <b>${n}</b> de ${day.top.length}${semaphorePill(labSemaphore(slot, day))}
       ${n ? `<button type="button" class="rule-only-btn" data-slot="${k}">ver solo esas</button>` : ""}</span>`;
   }).join("");
 }
