@@ -2,10 +2,22 @@ name: Escaneo diario
 
 on:
   schedule:
-    # Lunes a viernes 21:30 UTC = 30-90 min tras el cierre de Wall Street
-    # (22:30 hora de España en invierno, 23:30 en verano). GitHub puede retrasarlo unos minutos.
+    # Lunes a viernes 21:30 UTC = 30-90 min tras el cierre de Wall Street (22:30 hora de España en
+    # invierno). GitHub retrasa (hasta 19 h el 1-dic) o se salta ejecuciones programadas: hay varios
+    # intentos hasta antes de la apertura siguiente. El escáner solo publica una vez por sesión y nunca
+    # con el mercado abierto, así que los intentos de más terminan sin cambios.
     - cron: "30 21 * * 1-5"
-  workflow_dispatch: {}   # botón "Run workflow" para lanzarlo a mano
+    - cron: "45 23 * * 1-5"
+    - cron: "15 2 * * 2-6"
+    - cron: "15 5 * * 2-6"
+    - cron: "15 8 * * 2-6"
+    - cron: "15 11 * * 2-6"
+  workflow_dispatch:        # botón "Run workflow" para lanzarlo a mano
+    inputs:
+      force:
+        description: "Publicar aunque la sesión ya esté publicada"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -29,7 +41,7 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Ejecutar escáner
-        run: python -m scanner.main
+        run: python -m scanner.main ${{ inputs.force && '--force' || '' }}
 
       - name: Guardar resultados en el repositorio
         run: |

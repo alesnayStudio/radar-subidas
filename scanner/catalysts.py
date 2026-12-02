@@ -135,9 +135,11 @@ def _deal_role(title: str, company: list[re.Pattern] | None) -> str | None:
 
 
 def classify(headlines: list[dict], earnings_ts: int | None, market_date: str | None,
-             company: list[re.Pattern] | None = None) -> dict:
+             company: list[re.Pattern] | None = None, last_earnings: str | None = None) -> dict:
     """`company`: patrones con el nombre/ticker de la empresa (news.company_names), para saber si
-    en una operación es la compradora o la comprada."""
+    en una operación es la compradora o la comprada.
+    `last_earnings`: fecha y hora ISO de los últimos resultados publicados (last_report). Si son de hace
+    STALE_SESSIONS sesiones o más, los titulares de resultados son antiguos y no explican la subida."""
     scores = {k: 0.0 for k in PATTERNS}
     for i, h in enumerate(headlines):
         w = 1.5 if i < 3 else 1.0  # los titulares más recientes pesan más
@@ -161,6 +163,12 @@ def classify(headlines: list[dict], earnings_ts: int | None, market_date: str | 
                 scores[k] += w * WEIGHT.get(k, 1.0)
 
     timing, _ = earnings_timing(earnings_ts, market_date)
+    lag = sessions_since(last_earnings, market_date)
+    if timing != "reported" and lag is not None and lag >= STALE_SESSIONS:
+        # CRWD 30-nov: resultados del 23-nov; SGI 18-nov: del 9-nov. Rinden como "sin noticia" (auditoría 2-dic)
+        scores["earnings"] = scores["earnings_guidance"] = 0
+    elif timing is None and lag is not None and lag <= 1:
+        timing = "reported"  # Yahoo ya movió la fecha al trimestre siguiente, pero el calendario los confirma
     if timing == "reported":
         # Resultados publicados antes del cierre de la sesión: casi seguro que son el motivo
         scores["earnings"] += 3
@@ -191,6 +199,51 @@ def classify(headlines: list[dict], earnings_ts: int | None, market_date: str | 
             kind = "pre_earnings"
 
     return {"type": kind, **CATALYSTS[kind], "confidence": round(min(scores.get(kind, 0) / 5, 1), 2)}
+
+
+STALE_SESSIONS = 3
+EARNINGS_KINDS = ("earnings", "earnings_guidance")
+
+
+def sessions_since(report_iso: str | None, market_date: str | None) -> int | None:
+    """Sesiones entre la reacción del mercado a unos resultados y market_date (0 = ese mismo día).
+    Publicados antes de la apertura (9:30) -> reacciona ese día; durante o tras la sesión -> el siguiente.
+    No descuenta festivos (margen de ±1 sesión, suficiente para STALE_SESSIONS)."""
+    if not report_iso or not market_date:
+        return None
+    t = datetime.fromisoformat(report_iso).astimezone(NY)
+    react = t.date() if t.time() < time(9, 30) else t.date() + timedelta(days=1)
+    md = date.fromisoformat(market_date)
+    if react > md:
+        return None
+    return int(sum(1 for i in range((md - react).days) if (react + timedelta(days=i)).weekday() < 5))
+
+
+def last_report(symbol: str, market_date: str) -> str | None:
+    """Fecha y hora (ISO, Nueva York) de los últimos resultados publicados hasta el cierre de market_date.
+    Yahoo mueve earnings_ts al trimestre siguiente en cuanto se publican; esto mira el calendario pasado."""
+    import yfinance as yf  # solo hace falta aquí
+    try:
+        ed = yf.Ticker(symbol).get_earnings_dates(limit=8)
+    except Exception as e:
+        print(f"  [resultados {symbol}] {type(e).__name__}: {e}")
+        return None
+    if ed is None or not len(ed):
+        return None
+    close = datetime.combine(date.fromisoformat(market_date), time(16, 0), NY)
+    past = [t.tz_convert(NY).to_pydatetime() for t in ed.index if t.tz_convert(NY).to_pydatetime() < close]
+    return max(past).isoformat() if past else None
+
+
+def classify_full(r: dict, company: list[re.Pattern] | None) -> dict:
+    """Clasifica una candidata y, si sale "resultados" sin resultados en el calendario cercano, consulta
+    cuándo fueron los últimos (se guarda en r["last_earnings"] para no repetir la consulta)."""
+    c = classify(r["news"], r["earnings_ts"], r["market_date"], company, r.get("last_earnings"))
+    if c["type"] in EARNINGS_KINDS and "last_earnings" not in r and \
+            earnings_timing(r["earnings_ts"], r["market_date"])[0] != "reported":
+        r["last_earnings"] = last_report(r["symbol"], r["market_date"])
+        c = classify(r["news"], r["earnings_ts"], r["market_date"], company, r["last_earnings"])
+    return c
 
 
 def earnings_timing(earnings_ts: int | None, market_date: str | None) -> tuple[str | None, str | None]:

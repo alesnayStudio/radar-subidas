@@ -179,7 +179,7 @@ function renderSummary(d) {
   const isLatest = $("#date-select").value === "" || $("#date-select").value === $("#date-select").options[0]?.value;
   $("#summary").innerHTML = `
     <span class="pill">Última sesión cerrada: <b>${esc(fmtDate(d.date))}</b></span>
-    ${isLatest && !provisional ? `<span class="pill" title="El escaneo se lanza 30 min después del cierre de Wall Street (22:00 h en España); GitHub suele retrasarlo 1-3 horas">Próxima: <b>${esc(fmtDate(nextSession(d.date)))}</b>, de madrugada (≈ 23:00–02:30 h)</span>` : ""}
+    ${isLatest && !provisional ? `<span class="pill" title="El escaneo se lanza tras el cierre de Wall Street (22:00 h en España) y se reintenta varias veces por si GitHub lo retrasa; siempre antes de la apertura siguiente">Próxima: <b>${esc(fmtDate(nextSession(d.date)))}</b>, de madrugada (como tarde ≈ 12:30 h)</span>` : ""}
     ${typeof labTodaySummary === "function" ? labTodaySummary(d) : ""}
     ${thermoPill(d.sentiment)}
     ${marketPill(d.market)}

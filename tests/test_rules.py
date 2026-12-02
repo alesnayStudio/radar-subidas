@@ -120,7 +120,22 @@ class Catalysts(unittest.TestCase):
             day="2026-11-23"), "analyst")
 
 
+    def test_old_results_are_not_todays_catalyst(self):  # CRWD 30-nov (resultados del 23-nov)
+        news = [{"title": "CrowdStrike Q3 ARR Rises 27% as Cash Flow Hits Record"},
+                {"title": "CrowdStrike's Quarter Was Strong. I'd Still Pass At $217"}]
+        c = classify(news, None, "2026-11-30", company_names("CRWD", "CrowdStrike Holdings, Inc."), "2026-11-23T05:00:00-05:00")
+        self.assertNotIn(c["type"], ("earnings", "earnings_guidance"))
+        c = classify(news, None, "2026-11-24", company_names("CRWD", "CrowdStrike Holdings, Inc."), "2026-11-23T16:05:00-05:00")
+        self.assertIn(c["type"], ("earnings", "earnings_guidance"))
+
+
 class EarningsTiming(unittest.TestCase):
+    def test_sessions_since(self):
+        from scanner.catalysts import sessions_since
+        self.assertEqual(sessions_since("2026-11-23T05:00:00-05:00", "2026-11-23"), 0)  # antes de abrir
+        self.assertEqual(sessions_since("2026-11-20T16:05:00-05:00", "2026-11-23"), 0)  # viernes tras el cierre -> lunes
+        self.assertEqual(sessions_since("2026-11-23T05:00:00-05:00", "2026-11-30"), 5)
+
     def test_timing(self):
         self.assertEqual(earnings_timing(ts("2026-10-20 08:30"), "2026-10-20")[0], "reported")   # antes de abrir
         self.assertEqual(earnings_timing(ts("2026-10-19 16:00"), "2026-10-20")[0], "reported")   # ayer tras el cierre

@@ -32,8 +32,7 @@ def main():
                 r["quality"] = fundamentals.summary(saved or fundamentals.get(r["symbol"]))
             old = r["catalyst"]["type"]
             r["news"] = [n for n in r["news"] if news.is_relevant(n["title"], news.company_patterns(r["symbol"], r["name"]))]
-            r["catalyst"] = catalysts.classify(r["news"], r["earnings_ts"], r["market_date"],
-                                               news.company_names(r["symbol"], r["name"]))
+            r["catalyst"] = catalysts.classify_full(r, news.company_names(r["symbol"], r["name"]))
             r["news"] = catalysts.key_headlines_first(r["news"], r["catalyst"]["type"])
             timing, at = catalysts.earnings_timing(r["earnings_ts"], r["market_date"])
             r["earnings_event"] = {"timing": timing, "at": at} if timing else None

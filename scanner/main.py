@@ -26,12 +26,28 @@ def update_dates_index(scan_date: str):
     write_json(path, sorted(dates, reverse=True))
 
 
-def run(save_history: bool = True):
+def run(save_history: bool = True, force: bool = False):
     now_ny = datetime.now(screener.NY)
     print(f"Escaneo {now_ny:%Y-%m-%d %H:%M} (hora Nueva York)")
 
     candidates, raw_count = screener.get_candidates()
     print(f"  {raw_count} subidas > {config.MIN_CHANGE_PCT}% en bruto -> {len(candidates)} pasan filtros")
+
+    # El robot se lanza varias veces por noche (GitHub retrasa o se salta ejecuciones programadas):
+    # solo publica una vez por sesión y nunca con el mercado abierto (2-dic: una ejecución con 19 h de
+    # retraso publicó datos a mitad de sesión y la del día anterior se perdió)
+    dates = Counter(r["market_date"] for r in candidates if r["market_date"])
+    scan_date = dates.most_common(1)[0][0] if dates else now_ny.date().isoformat()
+    market_state = Counter(r["market_state"] for r in candidates).most_common(1)[0][0] if candidates else None
+    if not force:
+        if market_state == "REGULAR":
+            print("  Mercado abierto: no se publica (serían datos a medias). Se escaneará tras el cierre.")
+            return
+        latest = config.DATA_DIR / "latest.json"
+        prev = json.loads(latest.read_text(encoding="utf-8")) if latest.exists() else {}
+        if prev.get("date") == scan_date and prev.get("market_state") != "REGULAR":
+            print(f"  La sesión {scan_date} ya está publicada: nada que hacer.")
+            return
 
     for r in candidates:
         r["score"], _ = scoring.score(r)
@@ -40,8 +56,7 @@ def run(save_history: bool = True):
 
     for r in shortlist:
         r["news"] = news.get_news(r["symbol"], r["name"])
-        r["catalyst"] = catalysts.classify(r["news"], r["earnings_ts"], r["market_date"],
-                                           news.company_names(r["symbol"], r["name"]))
+        r["catalyst"] = catalysts.classify_full(r, news.company_names(r["symbol"], r["name"]))
         r["news"] = catalysts.key_headlines_first(r["news"], r["catalyst"]["type"])
         timing, at = catalysts.earnings_timing(r["earnings_ts"], r["market_date"])
         r["earnings_event"] = {"timing": timing, "at": at} if timing else None
@@ -50,10 +65,6 @@ def run(save_history: bool = True):
               f"{r['catalyst']['label']:<34} score {r['score']}")
 
     top = sorted(shortlist, key=lambda r: r["score"], reverse=True)[: config.TOP_N]
-
-    dates = Counter(r["market_date"] for r in candidates if r["market_date"])
-    scan_date = dates.most_common(1)[0][0] if dates else now_ny.date().isoformat()
-    market_state = Counter(r["market_state"] for r in candidates).most_common(1)[0][0] if candidates else None
 
     # Reapariciones: ¿ya salió en el top en las últimas sesiones? (no cambia la puntuación: primero
     # medimos con las estadísticas si las repetidoras rinden mejor, y solo entonces la premiaremos)
@@ -133,5 +144,6 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")  # acentos correctos en la consola de Windows
     ap = argparse.ArgumentParser(description="Escáner diario de acciones al alza con catalizador")
     ap.add_argument("--no-history", action="store_true", help="no tocar el histórico (para pruebas)")
+    ap.add_argument("--force", action="store_true", help="publicar aunque la sesión ya esté o el mercado esté abierto")
     args = ap.parse_args()
-    run(save_history=not args.no_history)
+    run(save_history=not args.no_history, force=args.force)
