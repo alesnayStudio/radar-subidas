@@ -151,7 +151,7 @@
     "label": "Financiación / recompra",
     "quality": 0.45,
     "note": "Mejora del balance o recompra de acciones: impulso limitado salvo que cambie la tesis.",
-    "confidence": 0.7
+    "confidence": 0.9
    },
    "earnings_event": null,
    "score_parts": {

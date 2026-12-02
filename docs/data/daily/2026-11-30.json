@@ -151,7 +151,7 @@
     "label": "Biotech / FDA / ensayo",
     "quality": 0.5,
     "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 0.8
+    "confidence": 0.9
    },
    "earnings_event": null,
    "score_parts": {
@@ -263,7 +263,7 @@
     "label": "OPA / la compran",
     "quality": 0.3,
     "note": "Si la compran, el precio se queda pegado al de la oferta: poco recorrido.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
@@ -375,7 +375,7 @@
     "label": "Financiación / recompra",
     "quality": 0.45,
     "note": "Mejora del balance o recompra de acciones: impulso limitado salvo que cambie la tesis.",
-    "confidence": 0.4
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
@@ -431,7 +431,7 @@
    "market_time": 1796072401,
    "market_date": "2026-11-30",
    "market_state": "PRE",
-   "score": 48.1,
+   "score": 25.6,
    "news": [
     {
      "title": "CrowdStrike (CRWD) Stock Price Prediction: Rally tests overhead resistance as earnings momentum meets mixed technicals",
@@ -483,17 +483,17 @@
     }
    ],
    "catalyst": {
-    "type": "earnings",
-    "label": "Resultados trimestrales",
-    "quality": 0.85,
-    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.24
+    "type": "none",
+    "label": "Sin noticia clara",
+    "quality": 0.1,
+    "note": "Precaución: subida sin catalizador identificable.",
+    "confidence": 0.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 2.3,
     "rvol": 0.9,
-    "catalyst": 25.5,
+    "catalyst": 3.0,
     "close": 9.4,
     "size": 10.0
    },
@@ -518,7 +518,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "last_earnings": "2026-11-23T05:00:00-05:00"
   },
   {
    "symbol": "FN",
@@ -587,7 +588,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
@@ -807,7 +808,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
@@ -1033,7 +1034,7 @@
     "label": "Movimiento sectorial / macro",
     "quality": 0.4,
     "note": "Sube con su sector; depende del contexto general.",
-    "confidence": 0.42
+    "confidence": 0.54
    },
    "earnings_event": null,
    "score_parts": {
@@ -1145,7 +1146,7 @@
     "label": "Contrato / alianza",
     "quality": 0.6,
     "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {

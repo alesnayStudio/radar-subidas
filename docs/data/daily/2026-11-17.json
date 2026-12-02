@@ -683,7 +683,7 @@
     "label": "Resultados trimestrales",
     "quality": 0.85,
     "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.33
+    "confidence": 1
    },
    "earnings_event": null,
    "score_parts": {
@@ -714,7 +714,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "last_earnings": "2026-11-16T16:00:00-05:00"
   },
   {
    "symbol": "SA",

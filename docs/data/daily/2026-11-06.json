@@ -1038,7 +1038,7 @@
     "label": "Resultados trimestrales",
     "quality": 0.85,
     "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.45
+    "confidence": 1
    },
    "earnings_event": null,
    "score_parts": {
@@ -1069,7 +1069,8 @@
     "points": 2,
     "max": 8,
     "piotroski": "6/9"
-   }
+   },
+   "last_earnings": "2026-11-05T16:00:00-05:00"
   },
   {
    "symbol": "MBLY",
@@ -1094,7 +1095,7 @@
    "market_time": 1793998801,
    "market_date": "2026-11-06",
    "market_state": "POSTPOST",
-   "score": 61.9,
+   "score": 34.9,
    "news": [
     {
      "title": "Mobileye Global (MBLY) Lifts Guidance Following Earnings As Fair Value Debate Returns",
@@ -1134,17 +1135,17 @@
     }
    ],
    "catalyst": {
-    "type": "earnings_guidance",
-    "label": "Resultados + mejora de previsiones",
-    "quality": 1.0,
-    "note": "El catalizador con más continuidad histórica (post-earnings drift).",
-    "confidence": 0.09
+    "type": "none",
+    "label": "Sin noticia clara",
+    "quality": 0.1,
+    "note": "Precaución: subida sin catalizador identificable.",
+    "confidence": 0.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 5.7,
     "rvol": 13.2,
-    "catalyst": 30.0,
+    "catalyst": 3.0,
     "close": 9.6,
     "size": 3.4
    },
@@ -1169,7 +1170,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "last_earnings": "2026-10-29T06:00:00-04:00"
   }
  ],
  "holding_up": {

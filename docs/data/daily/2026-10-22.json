@@ -99,7 +99,7 @@
     "label": "Resultados trimestrales",
     "quality": 0.85,
     "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.45
+    "confidence": 1
    },
    "score_parts": {
     "move": 9.6,
@@ -130,7 +130,8 @@
     "points": 2,
     "max": 7,
     "piotroski": "3/7"
-   }
+   },
+   "last_earnings": "2026-10-21T16:00:00-04:00"
   },
   {
    "symbol": "BHVN",

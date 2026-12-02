@@ -95,7 +95,7 @@
    "market_time": 1795640402,
    "market_date": "2026-11-25",
    "market_state": "CLOSED",
-   "score": 53.0,
+   "score": 30.5,
    "news": [
     {
      "title": "Bending Spoons (NASDAQ:BSP) Stock in a Busy Session: Third Quarter 2026 Results, Acquisitions and Updated Guidance",
@@ -147,17 +147,17 @@
     }
    ],
    "catalyst": {
-    "type": "earnings",
-    "label": "Resultados trimestrales",
-    "quality": 0.85,
-    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.27
+    "type": "none",
+    "label": "Sin noticia clara",
+    "quality": 0.1,
+    "note": "Precaución: subida sin catalizador identificable.",
+    "confidence": 0.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 2.0,
     "rvol": 8.3,
-    "catalyst": 25.5,
+    "catalyst": 3.0,
     "close": 9.8,
     "size": 7.4
    },
@@ -182,7 +182,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "last_earnings": "2026-11-19T16:00:00-05:00"
   },
   {
    "symbol": "HPQ",
@@ -263,7 +264,7 @@
     "label": "Resultados trimestrales",
     "quality": 0.85,
     "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.33
+    "confidence": 1
    },
    "earnings_event": null,
    "score_parts": {
@@ -294,7 +295,8 @@
     "points": 4,
     "max": 8,
     "piotroski": "5/9"
-   }
+   },
+   "last_earnings": "2026-11-24T16:00:00-05:00"
   },
   {
    "symbol": "LI",
@@ -487,7 +489,7 @@
     "label": "Resultados trimestrales",
     "quality": 0.85,
     "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.27
+    "confidence": 1
    },
    "earnings_event": null,
    "score_parts": {
@@ -518,7 +520,8 @@
     "points": 8,
     "max": 9,
     "piotroski": "8/9"
-   }
+   },
+   "last_earnings": "2026-11-24T07:00:00-05:00"
   },
   {
    "symbol": "COGT",

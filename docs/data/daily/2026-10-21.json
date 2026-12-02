@@ -586,7 +586,7 @@
    "market_time": 1792612800,
    "market_date": "2026-10-21",
    "market_state": "POSTPOST",
-   "score": 44.5,
+   "score": 26.5,
    "news": [
     {
      "title": "US Equity Indexes Rise as Blockbuster SpaceX Results, Super Micro Computer's Fiscal Q1 Update Boosts AI Trade",
@@ -638,16 +638,16 @@
     }
    ],
    "catalyst": {
-    "type": "earnings_guidance",
-    "label": "Resultados + mejora de previsiones",
-    "quality": 1.0,
-    "note": "El catalizador con más continuidad histórica (post-earnings drift).",
-    "confidence": 0.09
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.36
    },
    "score_parts": {
     "move": 3.6,
     "rvol": 2.2,
-    "catalyst": 30.0,
+    "catalyst": 12.0,
     "close": 1.9,
     "size": 6.8
    },
@@ -673,7 +673,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "2/9"
-   }
+   },
+   "last_earnings": "2026-08-11T16:00:00-04:00"
   },
   {
    "symbol": "TTMI",

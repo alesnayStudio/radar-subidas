@@ -260,7 +260,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "last_earnings": "2026-10-28T16:00:00-04:00"
   },
   {
    "symbol": "NXT",
@@ -372,7 +373,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "last_earnings": "2026-10-28T16:00:00-04:00"
   },
   {
    "symbol": "NWL",
@@ -714,7 +716,8 @@
     "points": 8,
     "max": 9,
     "piotroski": "8/9"
-   }
+   },
+   "last_earnings": "2026-10-29T07:00:00-04:00"
   },
   {
    "symbol": "PHIN",
@@ -826,7 +829,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "last_earnings": "2026-10-29T07:00:00-04:00"
   },
   {
    "symbol": "RIVN",
@@ -1166,7 +1170,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "last_earnings": "2026-10-29T08:00:00-04:00"
   }
  ],
  "holding_up": {

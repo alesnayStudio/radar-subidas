@@ -377,7 +377,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "last_earnings": "2026-11-05T06:00:00-05:00"
   },
   {
    "symbol": "TIC",
@@ -483,7 +484,8 @@
     "points": 3,
     "max": 9,
     "piotroski": "5/8"
-   }
+   },
+   "last_earnings": "2026-11-05T07:00:00-05:00"
   },
   {
    "symbol": "PRAX",
@@ -968,7 +970,7 @@
    "market_time": 1794258001,
    "market_date": "2026-11-09",
    "market_state": "POSTPOST",
-   "score": 55.1,
+   "score": 28.1,
    "news": [
     {
      "title": "KLA (KLAC) Could Be 38% Undervalued As Strong Results And Guidance Land",
@@ -1020,17 +1022,17 @@
     }
    ],
    "catalyst": {
-    "type": "earnings_guidance",
-    "label": "Resultados + mejora de previsiones",
-    "quality": 1.0,
-    "note": "El catalizador con más continuidad histórica (post-earnings drift).",
-    "confidence": 0.09
+    "type": "none",
+    "label": "Sin noticia clara",
+    "quality": 0.1,
+    "note": "Precaución: subida sin catalizador identificable.",
+    "confidence": 0.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 3.3,
     "rvol": 3.2,
-    "catalyst": 30.0,
+    "catalyst": 3.0,
     "close": 8.6,
     "size": 10.0
    },
@@ -1055,7 +1057,8 @@
     "points": 9,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "last_earnings": "2026-10-28T16:00:00-04:00"
   },
   {
    "symbol": "CEG",

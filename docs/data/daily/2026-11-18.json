@@ -403,7 +403,7 @@
    "market_time": 1795035602,
    "market_date": "2026-11-18",
    "market_state": "POSTPOST",
-   "score": 43.4,
+   "score": 20.9,
    "news": [
     {
      "title": "Somnigroup Shares: Volume, Earnings and Technical Readings",
@@ -455,17 +455,17 @@
     }
    ],
    "catalyst": {
-    "type": "earnings",
-    "label": "Resultados trimestrales",
-    "quality": 0.85,
-    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 0.27
+    "type": "none",
+    "label": "Sin noticia clara",
+    "quality": 0.1,
+    "note": "Precaución: subida sin catalizador identificable.",
+    "confidence": 0.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 1.4,
     "rvol": 0.8,
-    "catalyst": 25.5,
+    "catalyst": 3.0,
     "close": 9.9,
     "size": 5.8
    },
@@ -490,7 +490,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "last_earnings": "2026-11-09T06:00:00-05:00"
   },
   {
    "symbol": "FSLY",
