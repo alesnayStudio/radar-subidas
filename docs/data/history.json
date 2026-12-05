@@ -4311,12 +4311,12 @@
    "returns": {
     "1": 9.86,
     "5": 10.55,
-    "20": null
+    "20": 8.81
    },
    "excess": {
     "1": 9.55,
     "5": 7.26,
-    "20": null
+    "20": 9.48
    },
    "thermo": 26
   },
@@ -4341,12 +4341,12 @@
    "returns": {
     "1": 8.81,
     "5": 11.19,
-    "20": null
+    "20": 4.53
    },
    "excess": {
     "1": 8.5,
     "5": 7.9,
-    "20": null
+    "20": 5.2
    },
    "thermo": 26
   },
@@ -4371,12 +4371,12 @@
    "returns": {
     "1": -3.63,
     "5": 0.23,
-    "20": null
+    "20": -1.82
    },
    "excess": {
     "1": -3.94,
     "5": -3.06,
-    "20": null
+    "20": -1.15
    },
    "thermo": 26
   },
@@ -4401,12 +4401,12 @@
    "returns": {
     "1": 16.21,
     "5": 27.29,
-    "20": null
+    "20": 44.8
    },
    "excess": {
     "1": 15.9,
     "5": 24.0,
-    "20": null
+    "20": 45.47
    },
    "thermo": 26
   },
@@ -4431,12 +4431,12 @@
    "returns": {
     "1": 5.51,
     "5": 2.83,
-    "20": null
+    "20": 2.5
    },
    "excess": {
     "1": 5.2,
     "5": -0.46,
-    "20": null
+    "20": 3.17
    },
    "thermo": 26
   },
@@ -4461,12 +4461,12 @@
    "returns": {
     "1": -0.47,
     "5": 6.61,
-    "20": null
+    "20": 4.87
    },
    "excess": {
     "1": -0.78,
     "5": 3.32,
-    "20": null
+    "20": 5.54
    },
    "thermo": 26
   },
@@ -4491,12 +4491,12 @@
    "returns": {
     "1": 5.48,
     "5": 10.89,
-    "20": null
+    "20": 21.75
    },
    "excess": {
     "1": 5.17,
     "5": 7.6,
-    "20": null
+    "20": 22.42
    },
    "thermo": 26
   },
@@ -4521,12 +4521,12 @@
    "returns": {
     "1": -2.3,
     "5": 2.49,
-    "20": null
+    "20": -7.4
    },
    "excess": {
     "1": -2.61,
     "5": -0.8,
-    "20": null
+    "20": -6.73
    },
    "thermo": 26
   },
@@ -4551,12 +4551,12 @@
    "returns": {
     "1": -3.86,
     "5": -1.13,
-    "20": null
+    "20": -0.11
    },
    "excess": {
     "1": -4.17,
     "5": -4.42,
-    "20": null
+    "20": 0.56
    },
    "thermo": 26
   },
@@ -4581,12 +4581,12 @@
    "returns": {
     "1": -9.53,
     "5": -12.93,
-    "20": null
+    "20": -18.77
    },
    "excess": {
     "1": -9.84,
     "5": -16.22,
-    "20": null
+    "20": -18.1
    },
    "thermo": 26
   },
@@ -8511,12 +8511,12 @@
    "quality": "B",
    "returns": {
     "1": 2.24,
-    "5": null,
+    "5": -7.18,
     "20": null
    },
    "excess": {
     "1": 1.61,
-    "5": null,
+    "5": -7.15,
     "20": null
    }
   },
@@ -8541,12 +8541,12 @@
    "quality": "B",
    "returns": {
     "1": -5.66,
-    "5": null,
+    "5": -1.12,
     "20": null
    },
    "excess": {
     "1": -6.29,
-    "5": null,
+    "5": -1.09,
     "20": null
    }
   },
@@ -8571,12 +8571,12 @@
    "quality": "C",
    "returns": {
     "1": -5.08,
-    "5": null,
+    "5": -2.0,
     "20": null
    },
    "excess": {
     "1": -5.71,
-    "5": null,
+    "5": -1.97,
     "20": null
    }
   },
@@ -9200,12 +9200,12 @@
    "thermo": 64,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -0.32,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 1.18,
     "5": null,
     "20": null
    }
@@ -9230,12 +9230,12 @@
    "thermo": 64,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -8.25,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -6.75,
     "5": null,
     "20": null
    }
@@ -9260,12 +9260,12 @@
    "thermo": 64,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": -2.18,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -0.68,
     "5": null,
     "20": null
    }
@@ -9290,12 +9290,12 @@
    "thermo": 64,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 0.29,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 1.79,
     "5": null,
     "20": null
    }
@@ -9320,12 +9320,12 @@
    "thermo": 64,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -11.26,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -9.76,
     "5": null,
     "20": null
    }
@@ -9350,12 +9350,12 @@
    "thermo": 64,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": 0.04,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 1.54,
     "5": null,
     "20": null
    }
@@ -9380,12 +9380,12 @@
    "thermo": 64,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": 3.29,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 4.79,
     "5": null,
     "20": null
    }
@@ -9410,12 +9410,12 @@
    "thermo": 64,
    "quality": "A",
    "returns": {
-    "1": null,
+    "1": 1.02,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 2.52,
     "5": null,
     "20": null
    }
@@ -9440,12 +9440,12 @@
    "thermo": 64,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -10.54,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -9.04,
     "5": null,
     "20": null
    }
@@ -9469,6 +9469,246 @@
    "spy_change": 0.06,
    "thermo": 64,
    "quality": "A",
+   "returns": {
+    "1": 8.31,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": 9.81,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "S",
+   "name": "SentinelOne, Inc.",
+   "rank": 1,
+   "score": 74.2,
+   "price": 31.89,
+   "change_pct": 19.98,
+   "rvol": 3.91,
+   "catalyst": "earnings_guidance",
+   "catalyst_label": "Resultados + mejora de previsiones",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -59.39,
+   "close_strength": 0.89,
+   "day_gap": 9.89,
+   "spy_change": -1.5,
+   "thermo": 43,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "DOCU",
+   "name": "DocuSign, Inc.",
+   "rank": 2,
+   "score": 50.4,
+   "price": 88.28,
+   "change_pct": 15.07,
+   "rvol": 3.64,
+   "catalyst": "contract",
+   "catalyst_label": "Contrato / alianza",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -71.95,
+   "close_strength": 0.29,
+   "day_gap": 12.37,
+   "spy_change": -1.5,
+   "thermo": 43,
+   "quality": "A",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "FTNT",
+   "name": "Fortinet, Inc.",
+   "rank": 3,
+   "score": 42.0,
+   "price": 178.25,
+   "change_pct": 8.31,
+   "rvol": 1.91,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 2,
+   "ath_status": "mid",
+   "pct_from_ath": -9.58,
+   "close_strength": 0.9,
+   "day_gap": 4.0,
+   "spy_change": -1.5,
+   "thermo": 43,
+   "quality": "A",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "VSXY",
+   "name": "Victorias Secret & Co.",
+   "rank": 4,
+   "score": 37.9,
+   "price": 75.92,
+   "change_pct": 9.62,
+   "rvol": 2.37,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -34.73,
+   "close_strength": 0.66,
+   "day_gap": 5.07,
+   "spy_change": -1.5,
+   "thermo": 43,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "ATRC",
+   "name": "AtriCure, Inc.",
+   "rank": 5,
+   "score": 37.5,
+   "price": 66.02,
+   "change_pct": 23.89,
+   "rvol": 2.25,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -25.97,
+   "close_strength": 0.9,
+   "day_gap": 3.87,
+   "spy_change": -1.5,
+   "thermo": 43,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "WLTH",
+   "name": "Wealthfront Corporation",
+   "rank": 6,
+   "score": 34.5,
+   "price": 10.31,
+   "change_pct": 7.85,
+   "rvol": 1.55,
+   "catalyst": "earnings",
+   "catalyst_label": "Resultados trimestrales",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -30.1,
+   "close_strength": 0.59,
+   "day_gap": 7.22,
+   "spy_change": -1.5,
+   "thermo": 43,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "ETON",
+   "name": "Eton Pharmaceuticals, Inc.",
+   "rank": 7,
+   "score": 21.4,
+   "price": 72.16,
+   "change_pct": 6.92,
+   "rvol": 2.54,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "new_ath",
+   "pct_from_ath": -0.69,
+   "close_strength": 0.9,
+   "day_gap": 0.68,
+   "spy_change": -1.5,
+   "thermo": 43,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "symbol": "TYRA",
+   "name": "Tyra Biosciences, Inc.",
+   "rank": 8,
+   "score": 12.5,
+   "price": 26.91,
+   "change_pct": 7.21,
+   "rvol": 1.87,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -33.8,
+   "close_strength": 0.45,
+   "day_gap": 0.52,
+   "spy_change": -1.5,
+   "thermo": 43,
+   "quality": "C",
    "returns": {
     "1": null,
     "5": null,
