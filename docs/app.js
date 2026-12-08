@@ -163,6 +163,13 @@ function gapWarning(r) {
     La subida se hizo en la apertura y luego vendieron: en el histórico, este tipo acierta solo ~1 de cada 3 a +3%.</div>`;
 }
 
+// Auditoría del 8-dic: "sin noticia clara" es el peor grupo del histórico (−2,8% a 5 sesiones, −16% a 20)
+function noNewsWarning(r) {
+  if (r.catalyst?.type !== "none") return "";
+  return `<div class="warn-box">⚠️ <b>Sube sin noticia clara.</b> En el histórico es el peor grupo: de media −2,8% a las 5 sesiones
+    y −16% a las 20. Sin un motivo, la subida suele desinflarse.</div>`;
+}
+
 function earningsWarning(e) {
   if (!e || e.timing !== "upcoming") return "";
   const at = new Date(e.at);
@@ -314,6 +321,7 @@ function card(r, i) {
     </div>
     ${earningsWarning(r.earnings_event)}
     ${gapWarning(r)}
+    ${noNewsWarning(r)}
     ${plan}
 
     ${scoreBar(r)}

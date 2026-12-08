@@ -26,6 +26,9 @@ const LAB_PRESETS = [
   // Mejor en los tres periodos (n=30), pero es una hipótesis: probarla en paralelo, no sustituir la anterior.
   // Auditoría del 19-nov: los contratos/alianzas han subido siempre (4 de 4). Muy pocos: solo para vigilar.
   { name: "Contratos y alianzas · +3%/−5%/3s", rule: { cats: ["contract"], target: 3, stop: 5, days: 3 } },
+  // Auditoría del 8-dic: regla 1 + volumen ≥ 2,5× + termómetro 30–59. Positiva en los dos periodos
+  // (n=39, 82%, +1,73; desde el 6-nov n=5 +0,94). Dos filtros elegidos mirando los datos: SOLO para vigilar.
+  { name: "Regla 1 + volumen ≥2,5× + termómetro 30–59 (en prueba)", rule: { cats: ["earnings", "earnings_guidance"], closeMin: 80, chgMax: 24.99, rvolMin: 2.5, thermoMin: 30, thermoMax: 59, target: 3, stop: 5, days: 3 } },
   { name: "Resultados puros + subida <15% · +3%/−5%/3s", rule: { cats: ["earnings"], closeMin: 80, chgMax: 14.99, target: 3, stop: 5, days: 3 } },
 ];
 

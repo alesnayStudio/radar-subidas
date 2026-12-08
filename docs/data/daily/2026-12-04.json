@@ -490,7 +490,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.8
+    "confidence": 0.9
    },
    "earnings_event": null,
    "score_parts": {
