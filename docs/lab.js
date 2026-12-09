@@ -776,6 +776,7 @@ function labOrderFor(rule, r) {
     Duración <b>«Day»</b> (solo ese día): si abre por encima, no se ejecuta y no hay operación.${minNote}
     ${bracket ? `Al ejecutarse, pon una <b>bracket</b> sobre tu precio real de compra: ${bracket}.` : ""}
     Si no toca nada, vende al cierre de la sesión ${rule.days} (orden <b>MOC</b>).
+    <span class="demo-note">⚠️ <b>En la demo de TradingView</b> no existe «Limit on Open»: una limitada normal con este límite se ejecuta al instante al precio del simulador, que en acciones pequeñas suele salir un 1–2&nbsp;% más caro que la apertura oficial. En la demo, espera 1–2 minutos tras abrir y pon el límite en <b>apertura +0,5&nbsp;%</b> como mucho; si ya se ha escapado, no entres.</span>
     <span class="dim">Tamaño según tu regla (capital ${usd(book)}): ≈ ${shares} acciones. Ajústalo a tu capital real.</span>
     ${bracket ? `<label class="order-calc" data-target="${rule.target ?? ""}" data-stop="${rule.stop ?? ""}">🧮 Tu precio real de compra:
       <input type="number" class="calc-in" step="0.01" min="0" inputmode="decimal" placeholder="${c.toFixed(2)}">
