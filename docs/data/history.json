@@ -5211,12 +5211,12 @@
    "returns": {
     "1": 1.76,
     "5": 4.93,
-    "20": null
+    "20": 20.08
    },
    "excess": {
     "1": 0.44,
     "5": 7.26,
-    "20": null
+    "20": 23.44
    },
    "thermo": 46
   },
@@ -5241,12 +5241,12 @@
    "returns": {
     "1": -2.74,
     "5": -8.96,
-    "20": null
+    "20": -6.85
    },
    "excess": {
     "1": -4.06,
     "5": -6.63,
-    "20": null
+    "20": -3.49
    },
    "thermo": 46
   },
@@ -5271,12 +5271,12 @@
    "returns": {
     "1": 6.21,
     "5": -18.76,
-    "20": null
+    "20": -31.07
    },
    "excess": {
     "1": 4.89,
     "5": -16.43,
-    "20": null
+    "20": -27.71
    },
    "thermo": 46
   },
@@ -5301,12 +5301,12 @@
    "returns": {
     "1": -4.02,
     "5": -17.63,
-    "20": null
+    "20": -20.2
    },
    "excess": {
     "1": -5.34,
     "5": -15.3,
-    "20": null
+    "20": -16.84
    },
    "thermo": 46
   },
@@ -5331,12 +5331,12 @@
    "returns": {
     "1": -3.26,
     "5": -2.77,
-    "20": null
+    "20": 17.33
    },
    "excess": {
     "1": -4.58,
     "5": -0.44,
-    "20": null
+    "20": 20.69
    },
    "thermo": 46
   },
@@ -5361,12 +5361,12 @@
    "returns": {
     "1": 0.26,
     "5": 0.96,
-    "20": null
+    "20": 6.02
    },
    "excess": {
     "1": -1.06,
     "5": 3.29,
-    "20": null
+    "20": 9.38
    },
    "thermo": 46
   },
@@ -5421,12 +5421,12 @@
    "returns": {
     "1": 7.61,
     "5": -4.36,
-    "20": null
+    "20": -0.68
    },
    "excess": {
     "1": 6.29,
     "5": -2.03,
-    "20": null
+    "20": 2.68
    },
    "thermo": 46
   },
@@ -5451,12 +5451,12 @@
    "returns": {
     "1": 4.36,
     "5": -12.53,
-    "20": null
+    "20": -24.8
    },
    "excess": {
     "1": 3.04,
     "5": -10.2,
-    "20": null
+    "20": -21.44
    },
    "thermo": 46
   },
@@ -5481,12 +5481,12 @@
    "returns": {
     "1": -5.65,
     "5": -23.19,
-    "20": null
+    "20": 27.84
    },
    "excess": {
     "1": -6.97,
     "5": -20.86,
-    "20": null
+    "20": 31.2
    },
    "thermo": 46
   },
@@ -8901,12 +8901,12 @@
    "quality": "C",
    "returns": {
     "1": -3.19,
-    "5": null,
+    "5": -9.57,
     "20": null
    },
    "excess": {
     "1": -3.25,
-    "5": null,
+    "5": -7.66,
     "20": null
    }
   },
@@ -8931,12 +8931,12 @@
    "quality": "B",
    "returns": {
     "1": -1.14,
-    "5": null,
+    "5": -5.04,
     "20": null
    },
    "excess": {
     "1": -1.2,
-    "5": null,
+    "5": -3.13,
     "20": null
    }
   },
@@ -8961,12 +8961,12 @@
    "quality": "A",
    "returns": {
     "1": 4.33,
-    "5": null,
+    "5": 3.99,
     "20": null
    },
    "excess": {
     "1": 4.27,
-    "5": null,
+    "5": 5.9,
     "20": null
    }
   },
@@ -8991,12 +8991,12 @@
    "quality": "B",
    "returns": {
     "1": -3.55,
-    "5": null,
+    "5": 1.68,
     "20": null
    },
    "excess": {
     "1": -3.61,
-    "5": null,
+    "5": 3.59,
     "20": null
    }
   },
@@ -9021,12 +9021,12 @@
    "quality": "B",
    "returns": {
     "1": 0.8,
-    "5": null,
+    "5": -1.1,
     "20": null
    },
    "excess": {
     "1": 0.74,
-    "5": null,
+    "5": 0.81,
     "20": null
    }
   },
@@ -9051,12 +9051,12 @@
    "quality": "C",
    "returns": {
     "1": 2.28,
-    "5": null,
+    "5": -7.19,
     "20": null
    },
    "excess": {
     "1": 2.22,
-    "5": null,
+    "5": -5.28,
     "20": null
    }
   },
@@ -9081,12 +9081,12 @@
    "quality": "B",
    "returns": {
     "1": -3.03,
-    "5": null,
+    "5": -2.2,
     "20": null
    },
    "excess": {
     "1": -3.09,
-    "5": null,
+    "5": -0.29,
     "20": null
    }
   },
@@ -9111,12 +9111,12 @@
    "quality": "B",
    "returns": {
     "1": 1.64,
-    "5": null,
+    "5": -0.86,
     "20": null
    },
    "excess": {
     "1": 1.58,
-    "5": null,
+    "5": 1.05,
     "20": null
    }
   },
@@ -9141,12 +9141,12 @@
    "quality": "C",
    "returns": {
     "1": -1.72,
-    "5": null,
+    "5": -13.14,
     "20": null
    },
    "excess": {
     "1": -1.78,
-    "5": null,
+    "5": -11.23,
     "20": null
    }
   },
@@ -9171,12 +9171,12 @@
    "quality": "A",
    "returns": {
     "1": 0.06,
-    "5": null,
+    "5": -10.1,
     "20": null
    },
    "excess": {
     "1": 0.0,
-    "5": null,
+    "5": -8.19,
     "20": null
    }
   },
@@ -10040,12 +10040,12 @@
    "thermo": 35,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": -8.59,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -8.64,
     "5": null,
     "20": null
    }
@@ -10070,12 +10070,12 @@
    "thermo": 35,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 0.37,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 0.32,
     "5": null,
     "20": null
    }
@@ -10100,12 +10100,12 @@
    "thermo": 35,
    "quality": "A",
    "returns": {
-    "1": null,
+    "1": -8.61,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -8.66,
     "5": null,
     "20": null
    }
@@ -10130,12 +10130,12 @@
    "thermo": 35,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 0.38,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 0.33,
     "5": null,
     "20": null
    }
@@ -10160,12 +10160,12 @@
    "thermo": 35,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": 3.82,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 3.77,
     "5": null,
     "20": null
    }
@@ -10190,12 +10190,12 @@
    "thermo": 35,
    "quality": "A",
    "returns": {
-    "1": null,
+    "1": 0.84,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 0.79,
     "5": null,
     "20": null
    }
@@ -10220,12 +10220,12 @@
    "thermo": 35,
    "quality": "A",
    "returns": {
-    "1": null,
+    "1": -4.74,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -4.79,
     "5": null,
     "20": null
    }
@@ -10250,12 +10250,12 @@
    "thermo": 35,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": 2.96,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 2.91,
     "5": null,
     "20": null
    }
@@ -10280,12 +10280,12 @@
    "thermo": 35,
    "quality": "A",
    "returns": {
-    "1": null,
+    "1": -0.51,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -0.56,
     "5": null,
     "20": null
    }
@@ -10309,6 +10309,306 @@
    "spy_change": 0.45,
    "thermo": 35,
    "quality": "B",
+   "returns": {
+    "1": -0.91,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": -0.96,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "CHWY",
+   "name": "Chewy, Inc.",
+   "rank": 1,
+   "score": 91.6,
+   "price": 26.38,
+   "change_pct": 28.25,
+   "rvol": 5.94,
+   "catalyst": "earnings_guidance",
+   "catalyst_label": "Resultados + mejora de previsiones",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -78.02,
+   "close_strength": 0.69,
+   "day_gap": 20.08,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "AVAV",
+   "name": "AeroVironment, Inc.",
+   "rank": 2,
+   "score": 84.8,
+   "price": 140.05,
+   "change_pct": 33.84,
+   "rvol": 5.41,
+   "catalyst": "earnings",
+   "catalyst_label": "Resultados trimestrales",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -66.48,
+   "close_strength": 0.89,
+   "day_gap": 17.56,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "NAVN",
+   "name": "Navan, Inc.",
+   "rank": 3,
+   "score": 67.8,
+   "price": 33.84,
+   "change_pct": 17.7,
+   "rvol": 3.8,
+   "catalyst": "earnings_guidance",
+   "catalyst_label": "Resultados + mejora de previsiones",
+   "appearance": 1,
+   "ath_status": "new_ath",
+   "pct_from_ath": -3.12,
+   "close_strength": 0.61,
+   "day_gap": 14.82,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "MBX",
+   "name": "MBX Biosciences, Inc.",
+   "rank": 4,
+   "score": 65.4,
+   "price": 80.38,
+   "change_pct": 64.07,
+   "rvol": 13.65,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "new_ath",
+   "pct_from_ath": -1.36,
+   "close_strength": 0.94,
+   "day_gap": 39.83,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "MOD",
+   "name": "Modexus Solutions, Inc.",
+   "rank": 5,
+   "score": 61.3,
+   "price": 251.0,
+   "change_pct": 22.7,
+   "rvol": 14.51,
+   "catalyst": "takeover",
+   "catalyst_label": "OPA / la compran",
+   "appearance": 2,
+   "ath_status": "mid",
+   "pct_from_ath": -22.35,
+   "close_strength": 0.0,
+   "day_gap": 23.7,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "DNTH",
+   "name": "Dianthus Therapeutics, Inc.",
+   "rank": 6,
+   "score": 50.3,
+   "price": 98.09,
+   "change_pct": 20.96,
+   "rvol": 4.48,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -70.81,
+   "close_strength": 0.87,
+   "day_gap": 17.15,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "SNPS",
+   "name": "Synopsys, Inc.",
+   "rank": 7,
+   "score": 48.5,
+   "price": 457.33,
+   "change_pct": 8.94,
+   "rvol": 2.06,
+   "catalyst": "earnings",
+   "catalyst_label": "Resultados trimestrales",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -29.83,
+   "close_strength": 0.67,
+   "day_gap": 7.41,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "VAC",
+   "name": "Marriott Vacations Worldwide Corporation",
+   "rank": 8,
+   "score": 44.0,
+   "price": 120.66,
+   "change_pct": 10.5,
+   "rvol": 2.99,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -36.82,
+   "close_strength": 0.85,
+   "day_gap": 5.47,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "PL",
+   "name": "Planet Labs PBC",
+   "rank": 9,
+   "score": 39.8,
+   "price": 11.82,
+   "change_pct": 9.44,
+   "rvol": 2.56,
+   "catalyst": "contract",
+   "catalyst_label": "Contrato / alianza",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -77.16,
+   "close_strength": 0.81,
+   "day_gap": 1.57,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "symbol": "MU",
+   "name": "Micron Technology, Inc.",
+   "rank": 10,
+   "score": 39.3,
+   "price": 739.08,
+   "change_pct": 11.13,
+   "rvol": 1.62,
+   "catalyst": "capital",
+   "catalyst_label": "Financiación / recompra",
+   "appearance": 2,
+   "ath_status": "mid",
+   "pct_from_ath": -41.11,
+   "close_strength": 0.99,
+   "day_gap": -0.08,
+   "spy_change": 0.05,
+   "thermo": 45,
+   "quality": "A",
    "returns": {
     "1": null,
     "5": null,
