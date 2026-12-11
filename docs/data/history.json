@@ -5391,12 +5391,12 @@
    "returns": {
     "1": -0.08,
     "5": -77.36,
-    "20": null
+    "20": -76.73
    },
    "excess": {
     "1": -1.4,
     "5": -75.03,
-    "20": null
+    "20": -73.37
    },
    "thermo": 46
   },
@@ -5511,12 +5511,12 @@
    "returns": {
     "1": -6.86,
     "5": -21.29,
-    "20": null
+    "20": -27.71
    },
    "excess": {
     "1": -6.51,
     "5": -17.39,
-    "20": null
+    "20": -20.3
    },
    "thermo": 62
   },
@@ -5541,12 +5541,12 @@
    "returns": {
     "1": -9.16,
     "5": -5.59,
-    "20": null
+    "20": -4.24
    },
    "excess": {
     "1": -8.81,
     "5": -1.69,
-    "20": null
+    "20": 3.17
    },
    "thermo": 62
   },
@@ -5571,12 +5571,12 @@
    "returns": {
     "1": -6.7,
     "5": -4.09,
-    "20": null
+    "20": -8.87
    },
    "excess": {
     "1": -6.35,
     "5": -0.19,
-    "20": null
+    "20": -1.46
    },
    "thermo": 62
   },
@@ -5601,12 +5601,12 @@
    "returns": {
     "1": -4.24,
     "5": -21.97,
-    "20": null
+    "20": -38.92
    },
    "excess": {
     "1": -3.89,
     "5": -18.07,
-    "20": null
+    "20": -31.51
    },
    "thermo": 62
   },
@@ -5631,12 +5631,12 @@
    "returns": {
     "1": -4.98,
     "5": -6.82,
-    "20": null
+    "20": -2.89
    },
    "excess": {
     "1": -4.63,
     "5": -2.92,
-    "20": null
+    "20": 4.52
    },
    "thermo": 62
   },
@@ -5661,12 +5661,12 @@
    "returns": {
     "1": -3.5,
     "5": -6.69,
-    "20": null
+    "20": 1.56
    },
    "excess": {
     "1": -3.15,
     "5": -2.79,
-    "20": null
+    "20": 8.97
    },
    "thermo": 62
   },
@@ -5691,12 +5691,12 @@
    "returns": {
     "1": -4.89,
     "5": -23.15,
-    "20": null
+    "20": -23.3
    },
    "excess": {
     "1": -4.54,
     "5": -19.25,
-    "20": null
+    "20": -15.89
    },
    "thermo": 62
   },
@@ -5721,12 +5721,12 @@
    "returns": {
     "1": -10.31,
     "5": -0.43,
-    "20": null
+    "20": -6.48
    },
    "excess": {
     "1": -9.96,
     "5": 3.47,
-    "20": null
+    "20": 0.93
    },
    "thermo": 62
   },
@@ -5751,12 +5751,12 @@
    "returns": {
     "1": -4.19,
     "5": -18.46,
-    "20": null
+    "20": -33.05
    },
    "excess": {
     "1": -3.84,
     "5": -14.56,
-    "20": null
+    "20": -25.64
    },
    "thermo": 62
   },
@@ -5781,12 +5781,12 @@
    "returns": {
     "1": -0.39,
     "5": -3.67,
-    "20": null
+    "20": -5.72
    },
    "excess": {
     "1": -0.04,
     "5": 0.23,
-    "20": null
+    "20": 1.69
    },
    "thermo": 62
   },
@@ -9201,12 +9201,12 @@
    "quality": "C",
    "returns": {
     "1": -0.32,
-    "5": null,
+    "5": -6.99,
     "20": null
    },
    "excess": {
     "1": 1.18,
-    "5": null,
+    "5": -2.16,
     "20": null
    }
   },
@@ -9231,12 +9231,12 @@
    "quality": "C",
    "returns": {
     "1": -8.25,
-    "5": null,
+    "5": -7.84,
     "20": null
    },
    "excess": {
     "1": -6.75,
-    "5": null,
+    "5": -3.01,
     "20": null
    }
   },
@@ -9261,12 +9261,12 @@
    "quality": "B",
    "returns": {
     "1": -2.18,
-    "5": null,
+    "5": -2.22,
     "20": null
    },
    "excess": {
     "1": -0.68,
-    "5": null,
+    "5": 2.61,
     "20": null
    }
   },
@@ -9291,12 +9291,12 @@
    "quality": "C",
    "returns": {
     "1": 0.29,
-    "5": null,
+    "5": -2.67,
     "20": null
    },
    "excess": {
     "1": 1.79,
-    "5": null,
+    "5": 2.16,
     "20": null
    }
   },
@@ -9321,12 +9321,12 @@
    "quality": "C",
    "returns": {
     "1": -11.26,
-    "5": null,
+    "5": -11.39,
     "20": null
    },
    "excess": {
     "1": -9.76,
-    "5": null,
+    "5": -6.56,
     "20": null
    }
   },
@@ -9351,12 +9351,12 @@
    "quality": "B",
    "returns": {
     "1": 0.04,
-    "5": null,
+    "5": -5.01,
     "20": null
    },
    "excess": {
     "1": 1.54,
-    "5": null,
+    "5": -0.18,
     "20": null
    }
   },
@@ -9381,12 +9381,12 @@
    "quality": "B",
    "returns": {
     "1": 3.29,
-    "5": null,
+    "5": -11.43,
     "20": null
    },
    "excess": {
     "1": 4.79,
-    "5": null,
+    "5": -6.6,
     "20": null
    }
   },
@@ -9411,12 +9411,12 @@
    "quality": "A",
    "returns": {
     "1": 1.02,
-    "5": null,
+    "5": -1.18,
     "20": null
    },
    "excess": {
     "1": 2.52,
-    "5": null,
+    "5": 3.65,
     "20": null
    }
   },
@@ -9441,12 +9441,12 @@
    "quality": "C",
    "returns": {
     "1": -10.54,
-    "5": null,
+    "5": -13.34,
     "20": null
    },
    "excess": {
     "1": -9.04,
-    "5": null,
+    "5": -8.51,
     "20": null
    }
   },
@@ -9471,12 +9471,12 @@
    "quality": "A",
    "returns": {
     "1": 8.31,
-    "5": null,
+    "5": 4.14,
     "20": null
    },
    "excess": {
     "1": 9.81,
-    "5": null,
+    "5": 8.97,
     "20": null
    }
   },
@@ -10340,12 +10340,12 @@
    "thermo": 45,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": -2.27,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 0.66,
     "5": null,
     "20": null
    }
@@ -10370,12 +10370,12 @@
    "thermo": 45,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -0.15,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 2.78,
     "5": null,
     "20": null
    }
@@ -10400,12 +10400,12 @@
    "thermo": 45,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": -6.94,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -4.01,
     "5": null,
     "20": null
    }
@@ -10430,12 +10430,12 @@
    "thermo": 45,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 3.2,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 6.13,
     "5": null,
     "20": null
    }
@@ -10460,12 +10460,12 @@
    "thermo": 45,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": 0.8,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 3.73,
     "5": null,
     "20": null
    }
@@ -10490,12 +10490,12 @@
    "thermo": 45,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -3.71,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -0.78,
     "5": null,
     "20": null
    }
@@ -10520,12 +10520,12 @@
    "thermo": 45,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -3.27,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -0.34,
     "5": null,
     "20": null
    }
@@ -10550,12 +10550,12 @@
    "thermo": 45,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 3.86,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 6.79,
     "5": null,
     "20": null
    }
@@ -10580,12 +10580,12 @@
    "thermo": 45,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 4.57,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 7.5,
     "5": null,
     "20": null
    }
@@ -10609,6 +10609,96 @@
    "spy_change": 0.05,
    "thermo": 45,
    "quality": "A",
+   "returns": {
+    "1": -3.97,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": -1.04,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "symbol": "VKTX",
+   "name": "Viking Therapeutics, Inc.",
+   "rank": 1,
+   "score": 47.1,
+   "price": 40.39,
+   "change_pct": 15.57,
+   "rvol": 3.03,
+   "catalyst": "fda",
+   "catalyst_label": "Biotech / FDA / ensayo",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -59.37,
+   "close_strength": 0.87,
+   "day_gap": -0.29,
+   "spy_change": -2.93,
+   "thermo": null,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "symbol": "FRNM",
+   "name": "Freenome, Inc.",
+   "rank": 2,
+   "score": 17.6,
+   "price": 9.31,
+   "change_pct": 10.05,
+   "rvol": 1.83,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -46.8,
+   "close_strength": 0.82,
+   "day_gap": 9.69,
+   "spy_change": -2.93,
+   "thermo": null,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "symbol": "XPEV",
+   "name": "XPeng Inc.",
+   "rank": 3,
+   "score": 17.4,
+   "price": 8.54,
+   "change_pct": 7.15,
+   "rvol": 2.01,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -88.54,
+   "close_strength": 0.52,
+   "day_gap": 6.02,
+   "spy_change": -2.93,
+   "thermo": null,
+   "quality": "C",
    "returns": {
     "1": null,
     "5": null,

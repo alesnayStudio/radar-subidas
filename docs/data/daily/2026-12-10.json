@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-11T01:34:45+00:00",
+ "market_state": "POSTPOST",
+ "filters": {
+  "min_change_pct": 6.0,
+  "min_market_cap": 1000000000,
+  "min_price": 5.0,
+  "min_dollar_volume": 10000000,
+  "min_rvol": 1.5
+ },
+ "universe": {
+  "raw_gainers": 7,
+  "passed_filters": 3
+ },
+ "market": {
+  "SPY": {
+   "label": "S&P 500",
+   "change_pct": -2.93
+  },
+  "QQQ": {
+   "label": "Nasdaq 100",
+   "change_pct": -3.23
+  },
+  "IWM": {
+   "label": "Russell 2000",
+   "change_pct": -3.05
+  }
+ },
+ "sentiment": null,
+ "score_weights": {
+  "move": 20,
+  "rvol": 30,
+  "catalyst": 30,
+  "close": 10,
+  "size": 10
+ },
+ "top": [
+  {
+   "symbol": "VKTX",
+   "name": "Viking Therapeutics, Inc.",
+   "exchange": "NasdaqCM",
+   "price": 40.39,
+   "day_high": 41.33,
+   "prev_close": 34.95,
+   "change_pct": 15.57,
+   "gap_pct": -0.29,
+   "close_strength": 0.87,
+   "volume": 17416359,
+   "avg_volume": 5755801,
+   "rvol": 3.03,
+   "dollar_volume": 703446740,
+   "market_cap": 5150621184,
+   "pe": null,
+   "pct_from_52w_high": -6.29,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": 1802293200,
+   "market_time": 1796936400,
+   "market_date": "2026-12-10",
+   "market_state": "POSTPOST",
+   "score": 47.1,
+   "news": [
+    {
+     "title": "Viking expects two phase 3 weight-loss drug tri...",
+     "source": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0daTkgzanhmWjV0WTJCVk1mZ2h4Wjh4alg4UzBVdjJXZk43a2kyTHY1YndlSG1kVEUzdmNsQnplU05wTnpta3J0Zi1qb1ZKaXNzVV9oNlFsZW5iYXFQQlFhbVBzU2ZJdXlhV0huMldTM21HQ2JwZnp4VnVHdEswUmtPUy1YbnktOGFJYWN3R0lJdTJIOU1IcA?oc=5",
+     "published": "2026-12-10T16:12:12+00:00"
+    },
+    {
+     "title": "VKTX Stock Cools Overnight After AbbVie Buyout Buzz Fuels Rally: Retail Bulls Brush Off Director’s $3M Sale Plan",
+     "source": "Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTTBRSThhMGwxZENqQWxmcDFjX2pjc1pEODR6aUxfVFpKZVlEVHRVUGNJcDdCTmxYZlhjazJDUF9RRFpkS0F6UlpTa0RuT0QwRWZ1cGNDdElpQUVPZnpKakV5b3pLWlotamRna0RlTjFoa0NMZTN2TG5fd256Wkl1dWk1MWIybG1GQThnWWI4bmF2OVJfRG1LZkRENEg2MWFXQVBZRW5FV3ktNGcybldoaWI5QzZDblpkYlFxalpubW0yYmRwOGdmcHVXQXc1eVVGR3Ew?oc=5",
+     "published": "2026-12-11T01:26:00+00:00"
+    },
+    {
+     "title": "Viking Therapeutics Director Rowland Proposes Sale of 86K Shares | VKTX SEC Filing - Form 144",
+     "source": "StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3ItbmFQRWFfbktWYnRCQ2dKRXhoTERITWZhSmxrVWNTaFEtNlFOVFJzam0xUlNUSmFiWnhWRGZRWE9rNmxSSFlCdnZ2Mk1MeGtMMDJXcml2dTFDMy0yMDZYWjMxV2NWTG5COU9ZMmx0R2VTZF9QY3lscWdCaVBMMG5LMWtuR0o5V2tZNGRXWGZFVXg3SklFYjNjR001d200SFE?oc=5",
+     "published": "2026-12-10T23:11:23+00:00"
+    },
+    {
+     "title": "Viking Therapeutics: Don't Chase Buyout Rumors (NASDAQ:VKTX)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFlLNnFjeVMyOEcyc2tGTXJ0VHlZTTVLMTVJcURDbUJvOXo0UW1WUjVOREN5c3NHd3BOUTRxUnRVUXNuVFVJRnMwaTJnc2RWcm5DQ0h4RmFCUDN3S1dnRDE5QWhCWHcybEFBb2ZjTFBpQ1FzSjhMd2NDcmJrbDlwdlZwM3dkZUMyQVQ5MUtn?oc=5",
+     "published": "2026-12-10T22:10:30+00:00"
+    },
+    {
+     "title": "Top Movers: Viking Therapeutics Surges 15% While Birkenstock Slumps 23%",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaF9sU1Iybm4zdXJiSTAxX3g5WmVSTUhmT2lWTzQ1cEwyNnJISFNRRHdLdXg3NmZYVXNxN1RPWkNEV3psdXhHWHl2WHQwMGtEOE9uOU9DbV91SHJvLWhwcWxWWTI1bFBqZGNhSFE3M1VBMXV4VDUtRDNVb25FWkN3VVl3VmFoOVhyN2pKT3lQaC1FTVRGaE1SNzZObWx5N3ZrQlVCSVEtbGxCVlphcm1jOW5iMlo5M1FV?oc=5",
+     "published": "2026-12-10T21:25:00+00:00"
+    },
+    {
+     "title": "Why Viking Therapeutics (VKTX) Stock Is Up Today: AbbVie Buyout Rumors",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUm1Ta1B2LU52YWRUanZPRzg1R21iLTBYN0pYWWIwSXFZWU9HdExSWGREV090aEdiQXBfa1h1SjNvS1gzc0d5cVRxbjhfeTQ1dVpNdzRETzc1bDA3S19zaEhLVlFxVVdxd0FkZzYybHpVWFNza3hfb2NaR25NTks3UGRWR0RCc3B4UVV5aVdva1NRMmpnVlBRLUE1V3RTVkFFY2h4QUFqcG5sdw?oc=5",
+     "published": "2026-12-10T18:32:19+00:00"
+    },
+    {
+     "title": "Viking Therapeutics Shares Jump 13% as AbbVie Jet Sightings Fuel Takeover Chatter",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQ2xBRU01a1piZDk2MTZiMk05UGZucWlqWGdydDc5OGVrNjZPLXBRMG1GRzZRMERHNGswam1HbmdnLW9IYW5hWm9nYkxGTGtIR1QwUmpqRE5YQTJnUkRsV0dibG96a1VZMXJZRXZoMmlLbkp0aGc?oc=5",
+     "published": "2026-12-10T17:05:00+00:00"
+    },
+    {
+     "title": "Viking Therapeutics Just Soared 13%. Is the Stock a Smart Buy for 2027?",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDNqbzRVRGxZY3JONS1JVlB5ZER0RUFvb1l4cVJSSEY4YXpBeVJWMDhYNDBGYVp2RDExanV3WjZXUnVBZkVyaXI5X0pma3ZfejgtbzRhOC1mTVhuSVZmaHRITmFLUGRBUzFfNzBhb1J6VHNLSmhjN285NF9kNjBBOFBVUGtRM2Y3VVBqQTBudGVtMzNKVnhaWFJYZw?oc=5",
+     "published": "2026-12-10T16:08:01+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "fda",
+    "label": "Biotech / FDA / ensayo",
+    "quality": 0.5,
+    "note": "Muy volátil: puede revertir con fuerza.",
+    "confidence": 0.2
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 9.6,
+    "rvol": 10.2,
+    "catalyst": 15.0,
+    "close": 8.7,
+    "size": 3.6
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -59.37,
+    "ath": 99.41,
+    "ath_date": "2024-02-28",
+    "prior_ath": 99.41,
+    "listed_since": "2015-04-28",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 1,
+    "max": 6,
+    "piotroski": "2/8"
+   }
+  },
+  {
+   "symbol": "FRNM",
+   "name": "Freenome, Inc.",
+   "exchange": "NasdaqCM",
+   "price": 9.31,
+   "day_high": 9.47,
+   "prev_close": 8.46,
+   "change_pct": 10.05,
+   "gap_pct": 9.69,
+   "close_strength": 0.82,
+   "volume": 1535372,
+   "avg_volume": 838323,
+   "rvol": 1.83,
+   "dollar_volume": 14294313,
+   "market_cap": 1038073984,
+   "pe": null,
+   "pct_from_52w_high": -46.8,
+   "above_sma50": false,
+   "above_sma200": false,
+   "earnings_ts": null,
+   "market_time": 1796936401,
+   "market_date": "2026-12-10",
+   "market_state": "POSTPOST",
+   "score": 17.6,
+   "news": [
+    {
+     "title": "Freenome (FRNM) stock price, news and earnings",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5POVV6NVBIQ1AzT3A4U1FkcUdLVmRwanhkX1dEVXNvcnZnWUtGNzk1eGRta1o2Z0hnWFhfUk1KcXloX290RmtXRjRpRklJNDRC?oc=5",
+     "published": "2026-12-10T23:07:44+00:00"
+    },
+    {
+     "title": "Freenome stock rating reiterated by TD Cowen on cancer test data",
+     "source": "Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzRpdm5temJEeVNiWHlpS0lvUlE1N09aTVJLYWduSEg0Ni1IaGhCSWc5MzJqTWxBTVF1VnBQZHZ5US0xUzZweENzT0tVallfVDdodkxLRHA3SV9xZmJ1UmZEVWF3eXNqbVdCNkRpdE1UMlFfYXhKcXRwaFlKaDJEU2t0NXUzd3pPMHRhN2I4WkN0eWtnRVV5V04wazRQZnQ1N0RDRXYzcnlEeVpOX0l5UmVhc2hldmZ4WHNrVVZxYjdmNkU?oc=5",
+     "published": "2026-12-10T19:12:12+00:00"
+    },
+    {
+     "title": "What Is Moving Freenome (NASDAQ:FRNM), Up 4.73% After a USD 183.5 Million Revenue Quarter?",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2UxdGxKd3NDV0Ixd0N3c0ZiY2dLZHBWWkpiT2dmbmlORmhsMGlNMTlmLTZ1RWRWcHMyc3h4WmlseEJmZm9jc1Zsb3VyZ1IxX2REbzBYTE41OVhVVjdJbEVxZG04elZVbWw2X05MLTh1Z29tTU9tMEZzOENSMVlSa1k0MlZyZmVPVHItUmZ2ZU9tZTE1cHBOaWc1SG9KNXE4UEhKc1dXM0tHZHpXa3BrNUN5LXFkbENSVGc?oc=5",
+     "published": "2026-12-10T18:16:00+00:00"
+    },
+    {
+     "title": "Is Freenome (NASDAQ:FRNM) Gaining 4.73% Thursday Because of Its USD 183.5 Million Third-Quarter Revenue?",
+     "source": "Kalkine",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdVduQWlQYUIwU1ZZRVd0aGNfR1NYRTFEZDc0SHZ3eTVJYjlPZ3RuVlNXQUpzNW45azZnVFdfUGpGN1pGQ1lodWppVENSdjZ0V0t0MW9aR2tVVFhkcVdxejdMNkxGYXFIY1VGVkZpVk1wTk9KYnhMQWNzdzJVZUxqYzdkZEpTOUVBQ3RKMXBlUUMxZkxObjItd3p2NWs1bk9VV05mY1ptMWdlbEVpYjJfczJrdGpvT3k1RUpDbGREV1kyNjZBUmRLQ2p5ZGdTVEJSOEE?oc=5",
+     "published": "2026-12-10T18:15:00+00:00"
+    },
+    {
+     "title": "Why Is Freenome (NASDAQ:FRNM) Trading 4.73% Higher Thursday After a USD 183.5 Million Revenue Quarter?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSXZBY3hnbTJ6NE5iWEJpWEh4ckdKZ0ZWa2JwMjVmTE5fWmRLVklsX0tyYk5FWmRFLXdjbGVlQTNkekVaSXN3c0lXY25xaHlqQjhYUTJCT1BFS1dCbWd1djY3Xzh0UU9NVlN2aWdHZnF4cGJYSzdrRGVMRTY5ZG1SSl9aYUdpVEotR25Xcm9JMlBIeVRoOVJUa19GbURTZEZ2UGJvemp5Y21mckZtOTlPcWdycXFYcXQ3cjNQRG8yZi1kTll0X1VhU2pB?oc=5",
+     "published": "2026-12-10T18:15:00+00:00"
+    },
+    {
+     "title": "Five Healthcare Gainers Compared on Thursday: Vanda Pharmaceuticals (NASDAQ:VNDA), BioAge Labs (NASDAQ:BIOA), Monte Rosa Therapeutics (NASDAQ:GLUE), Freenome (NASDAQ:FRNM) and Iambic Therapeutics (NASDAQ:IAM), Who Leads?",
+     "source": "Kalkine",
+     "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQS3JnRkpiOE1UbXlLRzNPdDhEN0ZnUWE0alpScGRhS0UtcUZzMzZsR1Z0dXd6N2FsZk52d0RZb0JoZk5EWU5Zbi0xa3dOQVFyUEx6OXcwOF8wdG1ubTNrcG56eUc3T0VMQlY1QV9oNEgxOExpVFRoUU1ySmpEd0p5SnJoMlVUQU55U3Noa3FQQzNsTVVONUl5TGxLLW5jbmNtejRySHZ2Y2RqTl93RFpMUWliVUNfUWR3dEk0Ukg2TVJuYnUxQ1M0eWxESm1ydFI0ZVNyMi0zX2JyczJibmhXc284UkxJc0d0d3M5VmFMMFZiQi0xVnA5WEpYODlobUxXZXI2MnRBcjR3SEpKWXhDdndOWjVuMTFySW9fXzVGdERPZlRCYWJ4VmdoUms3Mkg3N0RDMXV0T25UMjMxNGdUS01CTGlfOV9iYllwbXF5YXRFVFl1XzBYWXh3?oc=5",
+     "published": "2026-12-10T18:15:00+00:00"
+    },
+    {
+     "title": "Freenome (FRNM) Reports Pancreatic and Liver Cancer Blood Test Validation Data",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3FuNHUyWWJwRjNxS3d3dEE4MkRBTkNIcFdXa2lhZVo4VDhnMEFodnFXaS1BeUlSSnFaZy03LTQxWVFLM2ExejJUNWNHTERUZ1VLOGttMGpaSGFZZHhxRllQR2J2VXZKczZpbk1Ga0pOUXB0a19VR0pELUtGdHpONnFseldyeEtxcFFJcXRDejZFVEJUNVAyTWEzOTlkTW9SNW1HcG91Ti1CcWRRVUpwcmFaczVJUQ?oc=5",
+     "published": "2026-12-10T15:58:00+00:00"
+    },
+    {
+     "title": "Freenome Reports Positive Pancreatic And Liver Cancer Tests",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkZxSTcyT0JITFhaV2VibDVBUzRSTmdfTDB6U3ZVbUZJY0dkbi1EeS1UWGVUUzdGWS04cDcyWTNacVNUNWVab3E0bW5tT1JKOXhiUXVXLXdIMC0tSmlwVHdVRVB5Y01UNktPd3E3MGk3UFVjTmJKTy1kQVJld1gwTWJ1R29BbkJnczBpWDBVMHFXWmdRZFE?oc=5",
+     "published": "2026-12-10T15:46:00+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "none",
+    "label": "Sin noticia clara",
+    "quality": 0.1,
+    "note": "Precaución: subida sin catalizador identificable.",
+    "confidence": 0.0
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 4.1,
+    "rvol": 2.2,
+    "catalyst": 3.0,
+    "close": 8.2,
+    "size": 0.1
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -46.8,
+    "ath": 17.5,
+    "ath_date": "2026-09-21",
+    "prior_ath": 17.5,
+    "listed_since": "2024-06-12",
+    "short_history": true
+   },
+   "quality": {
+    "grade": "C",
+    "points": 3,
+    "max": 8,
+    "piotroski": "5/9"
+   }
+  },
+  {
+   "symbol": "XPEV",
+   "name": "XPeng Inc.",
+   "exchange": "NYSE",
+   "price": 8.54,
+   "day_high": 8.64,
+   "prev_close": 7.97,
+   "change_pct": 7.15,
+   "gap_pct": 6.02,
+   "close_strength": 0.52,
+   "volume": 15459197,
+   "avg_volume": 7698180,
+   "rvol": 2.01,
+   "dollar_volume": 132021542,
+   "market_cap": 8181121024,
+   "pe": null,
+   "pct_from_52w_high": -61.16,
+   "above_sma50": false,
+   "above_sma200": false,
+   "earnings_ts": 1805373000,
+   "market_time": 1796936524,
+   "market_date": "2026-12-10",
+   "market_state": "POSTPOST",
+   "score": 17.4,
+   "news": [
+    {
+     "title": "XPeng Opens Hong Kong R&D Hub as GX Joins the 40,000 Club",
+     "source": "ad-hoc-news.de",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT2lDajZJY2FWQS1mYnR6ZUtLYlRPZm9USGFneG9sVnVTdWFDWlljNTVsSW8zamRQWE5zV2pZVmxzaFVLa3FzUHNPcXVWVG0wU3ZoamdpdnludUUydi1mYTRIaHJkbXFqRnN2cjdtR0w4QXE4Vy1UU0x1Z2JISmZ3dHgzQlRzMlBQUmlWZ0N6MkpwX2ZodlpsMTdIWEtDUmFDZlFlR0ZRWTQ4UmVZMzhFVWhTeXlNajlIeTdXbkpjdF9fX1g2Wm92VVltQkRTQQ?oc=5",
+     "published": "2026-12-10T21:52:36+00:00"
+    },
+    {
+     "title": "XPeng shares jump as chip clearance and Hong Kong AI expansion lift sentiment",
+     "source": "Quiver Quantitative",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0tZZERHNW9wa3RIc05IWF9BWGRjdmpEd2FkbU9zZTVlUTQzdFR4dDgzczVGOWpvNllmTXZMOWNHaXdPRGctQmJWNXFCSkZJdno0VUJiR2FzMkpFenZyYkMxMEhnVE9reUtPRElfLU9TV2Vza3pnNE9VQ213WEU4T0lYZzg0QlV4MFFFamJoV2p4YnI2Z1JvMXA5dS1CckpaOFJMZEk5YmlOdHlmZ0NJ?oc=5",
+     "published": "2026-12-10T21:20:00+00:00"
+    },
+    {
+     "title": "XPENG G9L Pakistan Price, Bookings and Cashback",
+     "source": "Auto Power",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NejFMaG1qS1A5T1EtUTZPVTNkYlpBS2pqb1dDeGlVZDRZdjkzelEwV29WalM0ZERydWdnZkVocERoTGp1NFVYdXlFdzVuT0h5eUZ3bGVYa2RNZVZwU1Y1UmtxdjlULTZHaUxr?oc=5",
+     "published": "2026-12-10T21:19:59+00:00"
+    },
+    {
+     "title": "XPENG G9L Pre-Bookings Start in Pakistan at Rs 2.75 Crore",
+     "source": "NewzTodays",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmgtaTN4ZGMzbkVjUFNmYlRUOUktWlN1WFpGRFdSZlV1T3JfZ0llbjBSYkZ5bVA0Q1FJS2lFZEhiVUZSMEpHNmtUaXFEYjhsMzVVWHYzSzZZMkc1NXpPaHktbUhnd1g5M2l4VzdiM0tNcFlXZEhBSlo2N0Q4QWFpQk1qYm54NDA?oc=5",
+     "published": "2026-12-10T19:00:15+00:00"
+    },
+    {
+     "title": "XPeng (XPEV) Opens Hong Kong R&D Hub to Advance Physical AI",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcERSODQ0VEJSQkhsSnpZTWN1a2I4TjFrSGtELVZEaUxqWUx6XzBjMFZHZnZXQWotSjMtOXRocC1NVFdBSHF6OXRKS2ctUFRDRUxGWjR5M3IzQm5OVjVjeXMtZEM5OURab0ZaZVlaQTRBX1lDczVvbEl5cDVQTUZ6bVdmZ016ZUVVcHlsSXd1Ujd1X3pKaXlDVEZrYw?oc=5",
+     "published": "2026-12-10T18:04:33+00:00"
+    },
+    {
+     "title": "XPENG G9L REEV price in Pakistan revealed at Rs27.5 million",
+     "source": "Pkrevenue.com",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc0Znbl96NWlLWVZJa2ZDbldxdEVQeWI0V0EwcFlkWVBJWUpqOTZhOFZxQTBUaUhsNVhVT2lvbTFWelEzQktteUdyQW1jOUpiYk81WnNNR25uRmFRMkVzS1hfNFVzNGRtbW9jMVFIcVpXa0pnRmlZZjlJN2FacC01WktuLVB3SS1haGc?oc=5",
+     "published": "2026-12-10T17:31:15+00:00"
+    },
+    {
+     "title": "XPENG Establishes Hong Kong Centre for Physical AI and University Research",
+     "source": "CASRAI",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LSXJQWXBBRXZ0X3huRm9NaTBmc2NNLS1HcHQ0ZFE3aGRZcGx2TExtNG1PNUhjMTlBMjZES0xzYUJFeEtOQWJpYjk0dXZWbHBhRENQNHpGZFRXRVQxY1FuM2dXM2hGZ0YxelNheDRvQTNGVFo3QnpDdXNLa2M?oc=5",
+     "published": "2026-12-10T17:30:37+00:00"
+    },
+    {
+     "title": "Midday Movers: XPeng Surges While Birkenstock Stumbles in Thursday Trading",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXBZcU1TMXVqOUk1RHFrZjY1ekZMUjFaVVd0dXYtREdtVXNjRi1FQUdmZGlHQUg1dFVVSWRWUXk2XzZsVGpkdUlRX2ZQdGlkTndxaXZnU3VNVW50Y2N6cHpZX3hqalppVGFJUnJwa3dNX1NvbzhoTHhfaVlMUTRVZ2Z3eWFaQXNpSTVyR09xdUVkT0hvOXB4LWhLZ2FPWUpjeS1tRTNfSkVQSjcyWV9udnlHUDBDT2pQcmNzWl9pbw?oc=5",
+     "published": "2026-12-10T17:25:00+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "none",
+    "label": "Sin noticia clara",
+    "quality": 0.1,
+    "note": "Precaución: subida sin catalizador identificable.",
+    "confidence": 0.0
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 1.2,
+    "rvol": 3.4,
+    "catalyst": 3.0,
+    "close": 5.2,
+    "size": 4.6
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -88.54,
+    "ath": 74.49,
+    "ath_date": "2020-11-24",
+    "prior_ath": 74.49,
+    "listed_since": "2020-08-27",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 4,
+    "max": 9,
+    "piotroski": "6/9"
+   }
+  }
+ ],
+ "holding_up": {
+  "tracked": 74,
+  "items": [
+   {
+    "symbol": "AGLT",
+    "name": "Agility Robotics, Inc.",
+    "picked_on": "2026-11-30",
+    "picked_price": 8.12,
+    "price": 9.13,
+    "change_since_pct": 12.44,
+    "from_peak_pct": -6.07,
+    "sessions_since": 8,
+    "last_rvol": 0.99,
+    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "appearances": 1
+   },
+   {
+    "symbol": "AXON",
+    "name": "Axon Enterprise, Inc.",
+    "picked_on": "2026-11-25",
+    "picked_price": 343.05,
+    "price": 385.31,
+    "change_since_pct": 12.32,
+    "from_peak_pct": -6.0,
+    "sessions_since": 10,
+    "last_rvol": 1.19,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "FRHC",
+    "name": "Freedom Holdings Corp.",
+    "picked_on": "2026-12-08",
+    "picked_price": 172.6,
+    "price": 189.17,
+    "change_since_pct": 9.6,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.75,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 2
+   },
+   {
+    "symbol": "PANW",
+    "name": "Palo Alto Networks, Inc.",
+    "picked_on": "2026-11-30",
+    "picked_price": 403.96,
+    "price": 439.12,
+    "change_since_pct": 8.7,
+    "from_peak_pct": -6.79,
+    "sessions_since": 8,
+    "last_rvol": 0.7,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 2
+   },
+   {
+    "symbol": "RBLX",
+    "name": "Roblox Corporation",
+    "picked_on": "2026-12-07",
+    "picked_price": 64.5,
+    "price": 69.66,
+    "change_since_pct": 8.0,
+    "from_peak_pct": -0.54,
+    "sessions_since": 3,
+    "last_rvol": 1.23,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "VSXY",
+    "name": "Victorias Secret & Co.",
+    "picked_on": "2026-12-04",
+    "picked_price": 75.92,
+    "price": 80.67,
+    "change_since_pct": 6.26,
+    "from_peak_pct": -1.33,
+    "sessions_since": 4,
+    "last_rvol": 0.93,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "PL",
+    "name": "Planet Labs PBC",
+    "picked_on": "2026-12-09",
+    "picked_price": 11.82,
+    "price": 12.36,
+    "change_since_pct": 4.57,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 5.02,
+    "catalyst_label": "Contrato / alianza",
+    "appearances": 1
+   },
+   {
+    "symbol": "VAC",
+    "name": "Marriott Vacations Worldwide Corporation",
+    "picked_on": "2026-12-09",
+    "picked_price": 120.66,
+    "price": 125.32,
+    "change_since_pct": 3.86,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 2.78,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "PINS",
+    "name": "Pinterest, Inc.",
+    "picked_on": "2026-11-25",
+    "picked_price": 19.71,
+    "price": 20.39,
+    "change_since_pct": 3.45,
+    "from_peak_pct": -5.29,
+    "sessions_since": 10,
+    "last_rvol": 1.6,
+    "catalyst_label": "Contrato / alianza",
+    "appearances": 1
+   },
+   {
+    "symbol": "MBX",
+    "name": "MBX Biosciences, Inc.",
+    "picked_on": "2026-12-09",
+    "picked_price": 80.38,
+    "price": 82.95,
+    "change_since_pct": 3.2,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 2.78,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "BLSH",
+    "name": "Bullish",
+    "picked_on": "2026-12-07",
+    "picked_price": 19.98,
+    "price": 20.48,
+    "change_since_pct": 2.5,
+    "from_peak_pct": -5.49,
+    "sessions_since": 3,
+    "last_rvol": 1.19,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "UNFI",
+    "name": "United Natural Foods, Inc.",
+    "picked_on": "2026-12-08",
+    "picked_price": 55.39,
+    "price": 56.28,
+    "change_since_pct": 1.61,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.83,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "APP",
+    "name": "AppLovin Corporation",
+    "picked_on": "2026-12-08",
+    "picked_price": 433.38,
+    "price": 438.37,
+    "change_since_pct": 1.15,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.24,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "CHA",
+    "name": "Chagee Holdings Limited",
+    "picked_on": "2026-12-02",
+    "picked_price": 12.79,
+    "price": 12.9,
+    "change_since_pct": 0.86,
+    "from_peak_pct": -2.64,
+    "sessions_since": 6,
+    "last_rvol": 0.67,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "MOD",
+    "name": "Modexus Solutions, Inc.",
+    "picked_on": "2026-12-09",
+    "picked_price": 251.0,
+    "price": 253.0,
+    "change_since_pct": 0.8,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 2.03,
+    "catalyst_label": "OPA / la compran",
+    "appearances": 2
+   },
+   {
+    "symbol": "S",
+    "name": "SentinelOne, Inc.",
+    "picked_on": "2026-12-04",
+    "picked_price": 31.89,
+    "price": 31.92,
+    "change_since_pct": 0.09,
+    "from_peak_pct": -5.23,
+    "sessions_since": 4,
+    "last_rvol": 0.68,
+    "catalyst_label": "Resultados + mejora de previsiones",
+    "appearances": 1
+   }
+  ],
+  "window": 10
+ }
+}
