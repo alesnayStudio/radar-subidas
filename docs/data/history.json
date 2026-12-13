@@ -10637,7 +10637,7 @@
    "close_strength": 0.87,
    "day_gap": -0.29,
    "spy_change": -2.93,
-   "thermo": null,
+   "thermo": 13,
    "quality": "C",
    "returns": {
     "1": -5.55,
@@ -10667,7 +10667,7 @@
    "close_strength": 0.82,
    "day_gap": 9.69,
    "spy_change": -2.93,
-   "thermo": null,
+   "thermo": 13,
    "quality": "C",
    "returns": {
     "1": 6.55,
@@ -10697,7 +10697,7 @@
    "close_strength": 0.52,
    "day_gap": 6.02,
    "spy_change": -2.93,
-   "thermo": null,
+   "thermo": 13,
    "quality": "C",
    "returns": {
     "1": 4.33,

@@ -27,7 +27,43 @@
    "change_pct": -3.05
   }
  },
- "sentiment": null,
+ "sentiment": {
+  "score": 13,
+  "label": "Miedo",
+  "icon": "😨",
+  "parts": [
+   {
+    "key": "trend",
+    "label": "Tendencia",
+    "score": 0,
+    "text": "S&P 500 -3.4% vs media 20 sesiones, -6.2% vs media 50"
+   },
+   {
+    "key": "momentum",
+    "label": "Impulso",
+    "score": 0,
+    "text": "S&P 500 -4.8% en 5 sesiones"
+   },
+   {
+    "key": "fear",
+    "label": "Calma (VIX)",
+    "score": 22,
+    "text": "VIX 26.2 (menos de 15 = calma, más de 25 = miedo)"
+   },
+   {
+    "key": "breadth",
+    "label": "Amplitud",
+    "score": 0,
+    "text": "7 acciones subieron más del 6%"
+   },
+   {
+    "key": "follow",
+    "label": "Seguimiento",
+    "score": 44,
+    "text": "Las selecciones de las últimas 5 sesiones: -0.4% de media al día siguiente (48)"
+   }
+  ]
+ },
  "score_weights": {
   "move": 20,
   "rvol": 30,

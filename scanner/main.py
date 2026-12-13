@@ -45,7 +45,8 @@ def run(save_history: bool = True, force: bool = False):
             return
         latest = config.DATA_DIR / "latest.json"
         prev = json.loads(latest.read_text(encoding="utf-8")) if latest.exists() else {}
-        if prev.get("date") == scan_date and prev.get("market_state") != "REGULAR":
+        # Si se publicó sin termómetro (10-dic: Yahoo aún no tenía la vela diaria del S&P), se rehace
+        if prev.get("date") == scan_date and prev.get("market_state") != "REGULAR" and prev.get("sentiment"):
             print(f"  La sesión {scan_date} ya está publicada: nada que hacer.")
             return
 
