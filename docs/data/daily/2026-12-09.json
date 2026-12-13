@@ -151,7 +151,7 @@
     "label": "Resultados + mejora de previsiones",
     "quality": 1.0,
     "note": "El catalizador con más continuidad histórica (post-earnings drift).",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": {
     "timing": "reported",
@@ -380,7 +380,7 @@
     "label": "Resultados + mejora de previsiones",
     "quality": 1.0,
     "note": "El catalizador con más continuidad histórica (post-earnings drift).",
-    "confidence": 0.4
+    "confidence": 0.5
    },
    "earnings_event": null,
    "score_parts": {
@@ -604,7 +604,7 @@
     "label": "OPA / la compran",
     "quality": 0.3,
     "note": "Si la compran, el precio se queda pegado al de la oferta: poco recorrido.",
-    "confidence": 0.7
+    "confidence": 0.9
    },
    "earnings_event": null,
    "score_parts": {
@@ -944,7 +944,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
@@ -1056,7 +1056,7 @@
     "label": "Contrato / alianza",
     "quality": 0.6,
     "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": {
     "timing": "upcoming",
@@ -1171,7 +1171,7 @@
     "label": "Financiación / recompra",
     "quality": 0.45,
     "note": "Mejora del balance o recompra de acciones: impulso limitado salvo que cambie la tesis.",
-    "confidence": 0.5
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {

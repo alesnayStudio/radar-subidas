@@ -56,7 +56,7 @@
   },
   "none": {
    "label": "Sin noticia clara",
-   "count": 52,
+   "count": 51,
    "horizons": {
     "1": {
      "n": 50,
@@ -110,7 +110,7 @@
   },
   "analyst": {
    "label": "Mejora de analista",
-   "count": 39,
+   "count": 40,
    "horizons": {
     "1": {
      "n": 36,

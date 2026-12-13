@@ -73,7 +73,7 @@ PATTERNS = {
     "acquisition": r"\bacquires?\b|\bto acquire\b|acquisition of|\bmerger\b|\bmerge\b|\bto buy\b|\bbuys\b",
     "capital": r"refinanc|credit (facilit|agreement)|amend\w* .{0,20}credit|term loan|\bbuyback\b|repurchase|special dividend|debt (deal|reduction|paydown)",
     "fda": r"\bfda\b|approv(al|es|ed)|phase\s*(1|2|3|i{1,3})\b|\btrial\b|clinical|topline|breakthrough therapy|\bema\b",
-    "analyst": r"\bupgrad(?!\w* (their |its )?(servers|systems|devices|hardware|infrastructure|networks?|pcs?|fleet)\b)|price target (raise|hike|boost)|raises? (price )?target|initiat\w* (coverage|at)|overweight|outperform|buy rating|bullish (call|on)|top pick"
+    "analyst": r"\bupgrad(?!\w* (their |its )?(servers|systems|devices|hardware|infrastructure|networks?|pcs?|fleet)\b)|price target (raise|hike|boost)|raises? (price )?target|initiat\w* (coverage|at)|overweight|outperform|buy rating|bullish (call|on)|top (\d{4} )?picks?\b"
                # "Morgan Stanley Call Sends TeraWulf Stock Surging", "Goldman says ... mispriced"
                r"|\b(morgan stanley|goldman|jpmorgan|j\.?p\.? ?morgan|bank of america|bofa|citi(group)?|ubs|barclays|wells fargo|jefferies|bernstein|deutsche bank|evercore|piper sandler|raymond james|mizuho|btig|needham|wedbush|oppenheimer|cantor|truist|stifel|hsbc|kepler)\b.{0,40}\b(call|says|sees|names|picks|bullish|upgrade)",
     "contract": r"contract|partnership|partners with|(?<!credit )agreement|collaborat|awarded|\border\b|deal with|selected (by|as)",

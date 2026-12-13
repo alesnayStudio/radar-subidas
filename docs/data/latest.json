@@ -95,8 +95,14 @@
    "market_time": 1797022800,
    "market_date": "2026-12-11",
    "market_state": "POST",
-   "score": 56.5,
+   "score": 71.5,
    "news": [
+    {
+     "title": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
+     "source": "TIKR",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-10-jpmorgan-top-213539388.html",
+     "published": "2026-12-11T21:35:39+00:00"
+    },
     {
      "title": "Stock Market Today, Dec. 11: Shopify Jumps on Strong Holiday Sales Momentum and Broadening Growth",
      "source": "The Motley Fool",
@@ -108,12 +114,6 @@
      "source": "Kalkine Media",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUWVEM3ZsOVJOQ3pROVM0cTgtdzFULVZXSjVVajc5VkRqV1lBcmJUbExLY01MSEwzN1B3dHNOV3FaSk0wU2RVaHlSVC04WUV5QUpLVWdGSWZiY25rUklOMVJ0RVJ4Y1NHN09wTnYzOXI2U2hfdm0tZ2VqVGpoQnV1MFVGSV9ja1pQenp3eldwZ25jNUthd0xyZ0czS2R6STVLV21OZF9mMUt5N3AtdV9oMVM1UlJzRHpp?oc=5",
      "published": "2026-12-11T21:40:00+00:00"
-    },
-    {
-     "title": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
-     "source": "TIKR",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-10-jpmorgan-top-213539388.html",
-     "published": "2026-12-11T21:35:39+00:00"
     },
     {
      "title": "Why Is Shopify Stock Up Today? Shares Jump 8.45% to $158.56 as Meta's Muse AI Agent Tops EU iPhone Charts",
@@ -147,17 +147,17 @@
     }
    ],
    "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
+    "type": "analyst",
+    "label": "Mejora de analista",
+    "quality": 0.6,
+    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
     "move": 4.3,
     "rvol": 30.0,
-    "catalyst": 3.0,
+    "catalyst": 18.0,
     "close": 9.2,
     "size": 10.0
    },
@@ -251,7 +251,7 @@
     "label": "Evento corporativo (spin-off, índice, salida a bolsa)",
     "quality": 0.5,
     "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
@@ -363,7 +363,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
@@ -553,7 +553,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
@@ -667,7 +667,7 @@
     "label": "Contrato / alianza",
     "quality": 0.6,
     "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
-    "confidence": 0.2
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
@@ -779,7 +779,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.6
+    "confidence": 0.9
    },
    "earnings_event": null,
    "score_parts": {
@@ -891,7 +891,7 @@
     "label": "Movimiento sectorial / macro",
     "quality": 0.4,
     "note": "Sube con su sector; depende del contexto general.",
-    "confidence": 0.3
+    "confidence": 0.36
    },
    "earnings_event": null,
    "score_parts": {
@@ -1115,7 +1115,7 @@
     "label": "Biotech / FDA / ensayo",
     "quality": 0.5,
     "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 0.5
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
@@ -1159,8 +1159,8 @@
     "name": "Agility Robotics, Inc.",
     "picked_on": "2026-11-30",
     "picked_price": 8.12,
-    "price": 10.41,
-    "change_since_pct": 28.26,
+    "price": 10.42,
+    "change_since_pct": 28.33,
     "from_peak_pct": 0.0,
     "sessions_since": 9,
     "last_rvol": 1.62,
@@ -1189,7 +1189,7 @@
     "change_since_pct": 8.88,
     "from_peak_pct": -6.64,
     "sessions_since": 9,
-    "last_rvol": 0.85,
+    "last_rvol": 0.86,
     "catalyst_label": "Mejora de analista",
     "appearances": 2
    },
@@ -1228,7 +1228,7 @@
     "change_since_pct": 5.86,
     "from_peak_pct": -2.4,
     "sessions_since": 4,
-    "last_rvol": 0.72,
+    "last_rvol": 0.74,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -1280,7 +1280,7 @@
     "change_since_pct": 3.5,
     "from_peak_pct": 0.0,
     "sessions_since": 3,
-    "last_rvol": 0.99,
+    "last_rvol": 1.01,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -1423,7 +1423,7 @@
     "change_since_pct": 0.8,
     "from_peak_pct": 0.0,
     "sessions_since": 2,
-    "last_rvol": 1.23,
+    "last_rvol": 1.24,
     "catalyst_label": "OPA / la compran",
     "appearances": 2
    },

@@ -197,14 +197,32 @@ function renderSummary(d) {
   $("#updated").textContent = `Actualizado ${new Date(d.generated_at).toLocaleString("es-ES")}`;
 }
 
+// Qué hay detrás de cada color de la puntuación (pesos y escalas de scanner/scoring.py)
+function scoreExplain(r, k, pts) {
+  const p = `${pts.toFixed(1)} de`;
+  const avgMoney = r.avg_volume && r.price ? r.avg_volume * r.price : null;
+  switch (k) {
+    case "rvol": return `Volumen: ${p} 30 pts. Hoy negoció ${r.rvol.toFixed(1)}× su volumen medio (1,5× = 0 pts; 6× o más = 30).`;
+    case "catalyst": return `Catalizador: ${p} 30 pts. «${r.catalyst?.label || "—"}»: resultados, OPA o aprobación FDA puntúan alto; sin noticia clara, poco.`;
+    case "move": return `Subida: ${p} 20 pts. Subió ${fmtPct(r.change_pct)} (6 % = 0 pts; 26 % o más = 20).`;
+    case "close": return `Cierre: ${p} 10 pts. Cerró al ${Math.round((r.close_strength || 0) * 100)} % del rango del día (100 % = en el máximo, señal de fuerza).`;
+    case "size": return `Tamaño: ${p} 10 pts. Capitalización ${fmtMoney(r.market_cap)} (1.000 M$ = 0 pts; 100.000 M$ = 10). Dinero negociado hoy ${fmtMoney(r.dollar_volume)}; media diaria ${fmtMoney(avgMoney)}. Con menos de 100 M$ al día los precios dan más saltos.`;
+  }
+  return "";
+}
+
 function scoreBar(r) {
   const parts = r.score_parts || {};
-  const segs = SEGMENTS.map(([k]) => `<span class="seg-${k}" style="width:${parts[k] || 0}%" title="${k}: ${parts[k] || 0}"></span>`).join("");
+  const tip = (k) => esc(scoreExplain(r, k, parts[k] || 0));
+  const segs = SEGMENTS.map(([k]) => `<span class="seg-${k}" style="width:${parts[k] || 0}%" title="${tip(k)}"></span>`).join("");
   return `
     <div class="score">
       <div class="score-top"><span>Puntuación</span><b class="num">${r.score.toFixed(0)}/100</b></div>
       <div class="bar" role="img" aria-label="Puntuación ${r.score} de 100">${segs}</div>
-      <div class="legend">${SEGMENTS.map(([k, l]) => `<span><i class="seg-${k}"></i>${l} ${(parts[k] || 0).toFixed(0)}</span>`).join("")}</div>
+      <div class="legend">${SEGMENTS.map(([k, l]) => `<span title="${tip(k)}"><i class="seg-${k}"></i>${l} ${(parts[k] || 0).toFixed(0)}</span>`).join("")}</div>
+      <details class="score-why"><summary>¿Qué significa cada color?</summary>
+        <ul>${SEGMENTS.map(([k]) => `<li><i class="seg-${k}"></i>${tip(k)}</li>`).join("")}</ul>
+      </details>
     </div>`;
 }
 
@@ -300,6 +318,12 @@ function card(r, i) {
   const news = (r.news || []).slice(0, 3).map((n) => `
     <li><a href="${esc(safeUrl(n.link))}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a>
       <span class="src">${esc(n.source)} · ${esc(timeAgo(n.published))}</span></li>`).join("");
+  // Dinero negociado: hoy y media diaria (por debajo de 100 M$/día la regla 1 ha ido mucho peor)
+  const moneyMetric = (r) => {
+    const avg = r.avg_volume && r.price ? r.avg_volume * r.price : null;
+    const low = avg != null && avg < 100e6;
+    return `<div class="metric${low ? " low-liq" : ""}" title="Dinero negociado hoy (precio × acciones) y media diaria de los últimos meses${low ? ". Menos de 100 M$ al día: poca liquidez, más saltos y peores precios de compra" : ""}"><span class="k">Dinero hoy · media/día</span><span class="v num">${fmtMoney(r.dollar_volume)} · ${fmtMoney(avg)}${low ? " ⚠️" : ""}</span></div>`;
+  };
   const metric = (k, v, cls = "") => `<div class="metric"><span class="k">${k}</span><span class="v num ${cls}">${v}</span></div>`;
 
   return `
@@ -331,6 +355,7 @@ function card(r, i) {
       ${metric("Gap apertura", fmtPct(r.gap_pct), signCls(r.gap_pct))}
       ${metric("Cierre en rango", `${Math.round(r.close_strength * 100)}%`)}
       ${metric("Capitalización", fmtMoney(r.market_cap))}
+      ${moneyMetric(r)}
       ${athMetric(r)}
       ${metric("Media 50 / 200", `${r.above_sma50 ? "▲" : "▼"} / ${r.above_sma200 ? "▲" : "▼"}`)}
     </div>

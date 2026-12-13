@@ -119,6 +119,11 @@ class Catalysts(unittest.TestCase):
             "Dell Technologies: Earnings Growth Extends Beyond AI as Enterprises Upgrade Servers and Storage"],
             day="2026-11-23"), "analyst")
 
+    def test_top_year_pick_is_analyst(self):  # SHOP 11-dic
+        self.assertEqual(kind("SHOP", "Shopify Inc.", [
+            "Shopify Soars 10% on JPMorgan's Top 2027 Pick as Meta's Muse Tops EU App Charts"],
+            day="2026-12-11"), "analyst")
+
 
     def test_old_results_are_not_todays_catalyst(self):  # CRWD 30-nov (resultados del 23-nov)
         news = [{"title": "CrowdStrike Q3 ARR Rises 27% as Cash Flow Hits Record"},
