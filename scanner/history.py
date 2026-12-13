@@ -35,6 +35,11 @@ def previous_appearances(history: list[dict], symbol: str, scan_date: str) -> li
     return sorted({p["date"] for p in history if p["symbol"] == symbol and p["date"] in window}, reverse=True)
 
 
+def _avg_money(r: dict) -> float | None:
+    """Dinero medio negociado al día en millones de $ (volumen medio × precio): mide la liquidez."""
+    return round(r["avg_volume"] * r["price"] / 1e6, 1) if r.get("avg_volume") and r.get("price") else None
+
+
 def add_picks(history: list[dict], scan_date: str, top: list[dict], market: dict | None = None,
               thermo: dict | None = None) -> list[dict]:
     """Añade el top del día. Si ya había un escaneo de esa fecha se reemplaza (re-ejecuciones)."""
@@ -50,6 +55,8 @@ def add_picks(history: list[dict], scan_date: str, top: list[dict], market: dict
             "pct_from_ath": (r.get("ath") or {}).get("pct_from_ath"),
             "close_strength": r.get("close_strength"),  # 1 = cerró en máximos del día
             "day_gap": r.get("gap_pct"),                # hueco de apertura el día de la subida (%)
+            "size_pts": (r.get("score_parts") or {}).get("size"),  # puntos de "Tamaño" (0-10) de la puntuación
+            "avg_dollar_vol": _avg_money(r),            # dinero medio negociado al día (M$)
             "spy_change": spy,                          # qué hizo el S&P 500 ese día
             "thermo": (thermo or {}).get("score"),      # termómetro del mercado 0-100 (sentiment.py)
             "quality": (r.get("quality") or {}).get("grade"),  # A/B/C (ficha financiera)

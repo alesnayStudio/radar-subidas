@@ -4,13 +4,13 @@
 
 const LAB_DEFAULT = {
   cats: [], ath: [], quality: [], dateFrom: null, dateTo: null, scoreMin: null, scoreMax: null, chgMin: null, chgMax: null, rvolMin: null, rvolMax: null,
-  rankMin: null, rankMax: null, closeMin: null, closeMax: null, market: "any", thermoMin: null, thermoMax: null, dayGapMin: null, dayGapMax: null,
+  rankMin: null, rankMax: null, closeMin: null, closeMax: null, market: "any", thermoMin: null, thermoMax: null, dayGapMin: null, dayGapMax: null, sizePtsMin: null, liqMin: null,
   repeatOnly: false, entry: "next_open", gapMin: null, gapMax: null,
   target: null, stop: null, days: 5, cost: 0.2, sameBar: "stop",
   capital: 10000, sizing: "pct", size: 10, maxPos: 10, commission: 1,
 };
 const LAB_NUM = ["scoreMin", "scoreMax", "chgMin", "chgMax", "rvolMin", "rvolMax", "rankMin", "rankMax", "closeMin", "closeMax",
-  "thermoMin", "thermoMax", "dayGapMin", "dayGapMax", "gapMin", "gapMax", "target", "stop", "days", "cost", "capital", "size", "maxPos", "commission"];
+  "thermoMin", "thermoMax", "dayGapMin", "dayGapMax", "sizePtsMin", "liqMin", "gapMin", "gapMax", "target", "stop", "days", "cost", "capital", "size", "maxPos", "commission"];
 
 const LAB_PRESETS = [
   { name: "Todo el top · 5 sesiones", rule: {} },
@@ -29,6 +29,8 @@ const LAB_PRESETS = [
   // Auditoría del 8-dic: regla 1 + volumen ≥ 2,5× + termómetro 30–59. Positiva en los dos periodos
   // (n=39, 82%, +1,73; desde el 6-nov n=5 +0,94). Dos filtros elegidos mirando los datos: SOLO para vigilar.
   { name: "Regla 1 + volumen ≥2,5× + termómetro 30–59 (en prueba)", rule: { cats: ["earnings", "earnings_guidance"], closeMin: 80, chgMax: 24.99, rvolMin: 2.5, thermoMin: 30, thermoMax: 59, target: 3, stop: 5, days: 3 } },
+  // Auditoría del 13-dic: la regla 1 sin las acciones pequeñas (puntos de tamaño < 3), que son las que más tocan el stop el 1.er día.
+  { name: "Regla 1 + tamaño ≥3 (acciones no tan pequeñas)", rule: { cats: ["earnings", "earnings_guidance"], closeMin: 80, chgMax: 24.99, sizePtsMin: 3, target: 3, stop: 5, days: 3 } },
   { name: "Resultados puros + subida <15% · +3%/−5%/3s", rule: { cats: ["earnings"], closeMin: 80, chgMax: 14.99, target: 3, stop: 5, days: 3 } },
 ];
 
@@ -127,6 +129,8 @@ function labFilter(p, r) {
   if (r.chgMin != null && p.change_pct < r.chgMin) return false;
   if (r.chgMax != null && p.change_pct > r.chgMax) return false;
   if (r.rvolMin != null && p.rvol < r.rvolMin) return false;
+  if (r.sizePtsMin != null && (p.size_pts == null || p.size_pts < r.sizePtsMin)) return false;
+  if (r.liqMin != null && (p.avg_dollar_vol == null || p.avg_dollar_vol < r.liqMin)) return false;
   if (r.rankMax != null && p.rank > r.rankMax) return false;
   if (r.repeatOnly && (p.appearance || 1) < 2) return false;
   return true;
@@ -457,6 +461,14 @@ const EXPLORE = [
     ["10% a 15%", (t) => rng(10, 15)(t.pick.change_pct), { chgMin: 10, chgMax: 14.99 }],
     ["15% a 25%", (t) => rng(15, 25)(t.pick.change_pct), { chgMin: 15, chgMax: 24.99 }],
     ["25% o más", (t) => rng(25, null)(t.pick.change_pct), { chgMin: 25, chgMax: null }]] },
+  { name: "Tamaño (puntos de la puntuación)", groups: [
+    ["Menos de 3", (t) => rng(null, 3)(t.pick.size_pts), { sizePtsMin: null }],
+    ["3 a 6", (t) => rng(3, 6)(t.pick.size_pts), { sizePtsMin: 3 }],
+    ["6 o más", (t) => rng(6, null)(t.pick.size_pts), { sizePtsMin: 6 }]] },
+  { name: "Dinero medio negociado al día", groups: [
+    ["Menos de 30 M$", (t) => rng(null, 30)(t.pick.avg_dollar_vol), { liqMin: null }],
+    ["30 a 100 M$", (t) => rng(30, 100)(t.pick.avg_dollar_vol), { liqMin: 30 }],
+    ["100 M$ o más", (t) => rng(100, null)(t.pick.avg_dollar_vol), { liqMin: 100 }]] },
   { name: "Volumen relativo", groups: [
     ["Menos de 2,5×", (t) => rng(null, 2.5)(t.pick.rvol), { rvolMin: null, rvolMax: 2.49 }],
     ["2,5× a 4×", (t) => rng(2.5, 4)(t.pick.rvol), { rvolMin: 2.5, rvolMax: 3.99 }],
@@ -548,6 +560,7 @@ function labDescribe(r) {
   range("puntuación", r.scoreMin, r.scoreMax); range("subida", r.chgMin, r.chgMax, "%"); range("vol. relativo", r.rvolMin, r.rvolMax, "×");
   range("puesto", r.rankMin, r.rankMax); range("cierre en rango", r.closeMin, r.closeMax, "%");
   range("termómetro", r.thermoMin, r.thermoMax);
+  range("tamaño (puntos)", r.sizePtsMin, null); range("dinero medio al día", r.liqMin, null, " M$");
   range("hueco el día de la subida", r.dayGapMin, r.dayGapMax, "%");
   if (r.dateFrom || r.dateTo) parts.push(`fechas ${r.dateFrom || "…"} a ${r.dateTo || "hoy"}`);
   if (r.market && r.market !== "any") parts.push({ up: "mercado alcista", flat: "mercado plano", down: "mercado bajista" }[r.market]);
@@ -720,6 +733,7 @@ function labTodayPick(r, i, day) {
     catalyst: r.catalyst?.type, ath_status: r.ath?.status, quality: r.quality?.grade, score: r.score, change_pct: r.change_pct, rvol: r.rvol,
     rank: i + 1, appearance: r.appearance?.count || 1, close_strength: r.close_strength,
     spy_change: day?.market?.SPY?.change_pct, thermo: day?.sentiment?.score, day_gap: r.gap_pct,
+    size_pts: r.score_parts?.size, avg_dollar_vol: r.avg_volume && r.price ? r.avg_volume * r.price / 1e6 : null,
   };
 }
 

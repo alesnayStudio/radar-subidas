@@ -50,7 +50,8 @@ def main():
                      ath_status=(r.get("ath") or {}).get("status"),
                      pct_from_ath=(r.get("ath") or {}).get("pct_from_ath"),
                      close_strength=r.get("close_strength"), spy_change=r["_spy"],
-                     quality=(r.get("quality") or {}).get("grade"))
+                     quality=(r.get("quality") or {}).get("grade"),
+                     size_pts=(r.get("score_parts") or {}).get("size"), avg_dollar_vol=history._avg_money(r))
 
     last = files[-1].stem
     h = history.update_returns(h, date.fromisoformat(last))

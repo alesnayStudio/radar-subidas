@@ -6,7 +6,7 @@
   <title>Radar de Subidas</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2316a34a'/><path d='M7 22l7-7 4 4 7-8' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
-  <link rel="stylesheet" href="style.css?v=2026-12-13a">
+  <link rel="stylesheet" href="style.css?v=2026-12-13b">
 </head>
 <body>
   <header class="top">
@@ -105,6 +105,8 @@
             <label>Subida del día mín. %<input type="number" name="chgMin" step="1" placeholder="—"></label>
             <label>Subida del día máx. %<input type="number" name="chgMax" step="1" placeholder="—"></label>
             <label>Vol. relativo mín.<input type="number" name="rvolMin" min="0" step="0.5" placeholder="—"></label>
+            <label title="Puntos de «Tamaño» de la puntuación (0-10, según la capitalización). Igual que en la tarjeta: menos de 3 = acción pequeña">Tamaño (puntos) mín.<input type="number" name="sizePtsMin" min="0" max="10" step="0.5" placeholder="—"></label>
+            <label title="Dinero medio negociado al día (volumen medio × precio), en millones de $. Menos de 100 = poca liquidez">Dinero medio/día mín. (M$)<input type="number" name="liqMin" min="0" step="10" placeholder="—"></label>
             <label>Puesto en el top (hasta)<input type="number" name="rankMax" min="1" max="10" step="1" placeholder="—"></label>
             <label class="check"><input type="checkbox" name="repeatOnly"> Solo repetidoras</label>
           </div>
@@ -232,9 +234,9 @@
     <span>Uso personal · No es asesoramiento financiero</span>
   </footer>
 
-  <script src="app.js?v=2026-12-13a"></script>
-  <script src="lab-engine.js?v=2026-12-13a"></script>
-  <script src="lab.js?v=2026-12-13a"></script>
-  <script src="fund.js?v=2026-12-13a"></script>
+  <script src="app.js?v=2026-12-13b"></script>
+  <script src="lab-engine.js?v=2026-12-13b"></script>
+  <script src="lab.js?v=2026-12-13b"></script>
+  <script src="fund.js?v=2026-12-13b"></script>
 </body>
 </html>
