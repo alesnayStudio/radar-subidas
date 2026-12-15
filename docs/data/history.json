@@ -6837,12 +6837,12 @@
    "returns": {
     "1": -6.89,
     "5": -1.5,
-    "20": null
+    "20": -9.04
    },
    "excess": {
     "1": -5.88,
     "5": 0.89,
-    "20": null
+    "20": -2.1
    },
    "thermo": 24,
    "size_pts": 4.4,
@@ -6869,12 +6869,12 @@
    "returns": {
     "1": -3.24,
     "5": 9.72,
-    "20": null
+    "20": 3.55
    },
    "excess": {
     "1": -2.23,
     "5": 12.11,
-    "20": null
+    "20": 10.49
    },
    "thermo": 24,
    "size_pts": 5.9,
@@ -6901,12 +6901,12 @@
    "returns": {
     "1": -2.24,
     "5": -5.7,
-    "20": null
+    "20": -2.44
    },
    "excess": {
     "1": -1.23,
     "5": -3.31,
-    "20": null
+    "20": 4.5
    },
    "thermo": 24,
    "size_pts": 6.2,
@@ -6933,12 +6933,12 @@
    "returns": {
     "1": -0.47,
     "5": -1.56,
-    "20": null
+    "20": -0.0
    },
    "excess": {
     "1": 0.54,
     "5": 0.83,
-    "20": null
+    "20": 6.94
    },
    "thermo": 24,
    "size_pts": 6.8,
@@ -6965,12 +6965,12 @@
    "returns": {
     "1": -6.76,
     "5": -14.77,
-    "20": null
+    "20": -29.77
    },
    "excess": {
     "1": -5.75,
     "5": -12.38,
-    "20": null
+    "20": -22.83
    },
    "thermo": 24,
    "size_pts": 5.3,
@@ -6997,12 +6997,12 @@
    "returns": {
     "1": -5.1,
     "5": -15.38,
-    "20": null
+    "20": -8.23
    },
    "excess": {
     "1": -4.09,
     "5": -12.99,
-    "20": null
+    "20": -1.29
    },
    "thermo": 24,
    "size_pts": 5.4,
@@ -7029,12 +7029,12 @@
    "returns": {
     "1": 6.3,
     "5": -0.91,
-    "20": null
+    "20": 9.25
    },
    "excess": {
     "1": 7.31,
     "5": 1.48,
-    "20": null
+    "20": 16.19
    },
    "thermo": 24,
    "size_pts": 0.7,
@@ -10709,12 +10709,12 @@
    "quality": "B",
    "returns": {
     "1": -8.59,
-    "5": null,
+    "5": -7.52,
     "20": null
    },
    "excess": {
     "1": -8.64,
-    "5": null,
+    "5": -2.58,
     "20": null
    },
    "size_pts": 5.9,
@@ -10741,12 +10741,12 @@
    "quality": "C",
    "returns": {
     "1": 0.37,
-    "5": null,
+    "5": -4.62,
     "20": null
    },
    "excess": {
     "1": 0.32,
-    "5": null,
+    "5": 0.32,
     "20": null
    },
    "size_pts": 3.1,
@@ -10773,12 +10773,12 @@
    "quality": "A",
    "returns": {
     "1": -8.61,
-    "5": null,
+    "5": -14.93,
     "20": null
    },
    "excess": {
     "1": -8.66,
-    "5": null,
+    "5": -9.99,
     "20": null
    },
    "size_pts": 2.2,
@@ -10805,12 +10805,12 @@
    "quality": "C",
    "returns": {
     "1": 0.38,
-    "5": null,
+    "5": -2.33,
     "20": null
    },
    "excess": {
     "1": 0.33,
-    "5": null,
+    "5": 2.61,
     "20": null
    },
    "size_pts": 2.6,
@@ -10837,12 +10837,12 @@
    "quality": "B",
    "returns": {
     "1": 3.82,
-    "5": null,
+    "5": 9.4,
     "20": null
    },
    "excess": {
     "1": 3.77,
-    "5": null,
+    "5": 14.34,
     "20": null
    },
    "size_pts": 5.2,
@@ -10869,12 +10869,12 @@
    "quality": "A",
    "returns": {
     "1": 0.84,
-    "5": null,
+    "5": -0.19,
     "20": null
    },
    "excess": {
     "1": 0.79,
-    "5": null,
+    "5": 4.75,
     "20": null
    },
    "size_pts": 10.0,
@@ -10901,12 +10901,12 @@
    "quality": "A",
    "returns": {
     "1": -4.74,
-    "5": null,
+    "5": -7.02,
     "20": null
    },
    "excess": {
     "1": -4.79,
-    "5": null,
+    "5": -2.08,
     "20": null
    },
    "size_pts": 10.0,
@@ -10933,12 +10933,12 @@
    "quality": "B",
    "returns": {
     "1": 2.96,
-    "5": null,
+    "5": 3.05,
     "20": null
    },
    "excess": {
     "1": 2.91,
-    "5": null,
+    "5": 7.99,
     "20": null
    },
    "size_pts": 0.4,
@@ -10965,12 +10965,12 @@
    "quality": "A",
    "returns": {
     "1": -0.51,
-    "5": null,
+    "5": -5.57,
     "20": null
    },
    "excess": {
     "1": -0.56,
-    "5": null,
+    "5": -0.63,
     "20": null
    },
    "size_pts": 9.9,
@@ -10997,12 +10997,12 @@
    "quality": "B",
    "returns": {
     "1": -0.91,
-    "5": null,
+    "5": -7.18,
     "20": null
    },
    "excess": {
     "1": -0.96,
-    "5": null,
+    "5": -2.24,
     "20": null
    },
    "size_pts": 10.0,
@@ -11766,12 +11766,12 @@
    "thermo": 27,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 4.49,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 5.76,
     "5": null,
     "20": null
    }
@@ -11798,12 +11798,12 @@
    "thermo": 27,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -3.73,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -2.46,
     "5": null,
     "20": null
    }
@@ -11830,12 +11830,12 @@
    "thermo": 27,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 9.33,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 10.6,
     "5": null,
     "20": null
    }
@@ -11862,12 +11862,12 @@
    "thermo": 27,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -6.8,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -5.53,
     "5": null,
     "20": null
    }
@@ -11894,12 +11894,12 @@
    "thermo": 27,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 1.28,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 2.55,
     "5": null,
     "20": null
    }
@@ -11926,12 +11926,12 @@
    "thermo": 27,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -5.37,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -4.1,
     "5": null,
     "20": null
    }
@@ -11958,12 +11958,12 @@
    "thermo": 27,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -1.68,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -0.41,
     "5": null,
     "20": null
    }
@@ -11990,12 +11990,12 @@
    "thermo": 27,
    "quality": "A",
    "returns": {
-    "1": null,
+    "1": -2.61,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -1.34,
     "5": null,
     "20": null
    }
@@ -12022,12 +12022,12 @@
    "thermo": 27,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": -0.21,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 1.06,
     "5": null,
     "20": null
    }
@@ -12052,6 +12052,326 @@
    "avg_dollar_vol": 196.0,
    "spy_change": -1.11,
    "thermo": 27,
+   "quality": "C",
+   "returns": {
+    "1": 0.26,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": 1.53,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "RLAY",
+   "name": "Relay Therapeutics, Inc.",
+   "rank": 1,
+   "score": 56.8,
+   "price": 22.81,
+   "change_pct": 16.5,
+   "rvol": 4.44,
+   "catalyst": "fda",
+   "catalyst_label": "Biotech / FDA / ensayo",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -64.56,
+   "close_strength": 0.82,
+   "day_gap": 9.81,
+   "size_pts": 3.5,
+   "avg_dollar_vol": 68.1,
+   "spy_change": -1.27,
+   "thermo": 24,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "IQMX",
+   "name": "IQM Quantum Computers Oyj",
+   "rank": 2,
+   "score": 53.2,
+   "price": 12.3,
+   "change_pct": 9.33,
+   "rvol": 4.75,
+   "catalyst": "contract",
+   "catalyst_label": "Contrato / alianza",
+   "appearance": 2,
+   "ath_status": "mid",
+   "pct_from_ath": -18.54,
+   "close_strength": 0.82,
+   "day_gap": -0.27,
+   "size_pts": 2.0,
+   "avg_dollar_vol": 5.1,
+   "spy_change": -1.27,
+   "thermo": 24,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "NET",
+   "name": "Cloudflare, Inc.",
+   "rank": 3,
+   "score": 49.6,
+   "price": 343.54,
+   "change_pct": 10.27,
+   "rvol": 2.85,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -11.69,
+   "close_strength": 0.83,
+   "day_gap": 6.02,
+   "size_pts": 10.0,
+   "avg_dollar_vol": 1440.8,
+   "spy_change": -1.27,
+   "thermo": 24,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ORCL",
+   "name": "Oracle Corporation",
+   "rank": 4,
+   "score": 48.1,
+   "price": 108.32,
+   "change_pct": 9.86,
+   "rvol": 2.77,
+   "catalyst": "contract",
+   "catalyst_label": "Contrato / alianza",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -68.67,
+   "close_strength": 0.77,
+   "day_gap": 4.49,
+   "size_pts": 10.0,
+   "avg_dollar_vol": 3795.6,
+   "spy_change": -1.27,
+   "thermo": 24,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "MANE",
+   "name": "Veradermics, Incorporated",
+   "rank": 5,
+   "score": 41.0,
+   "price": 147.17,
+   "change_pct": 14.31,
+   "rvol": 1.85,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -6.04,
+   "close_strength": 0.84,
+   "day_gap": 5.16,
+   "size_pts": 4.0,
+   "avg_dollar_vol": 106.3,
+   "spy_change": -1.27,
+   "thermo": 24,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "ABVX",
+   "name": "ABIVAX Société Anonyme",
+   "rank": 6,
+   "score": 37.5,
+   "price": 77.31,
+   "change_pct": 8.47,
+   "rvol": 1.76,
+   "catalyst": "earnings",
+   "catalyst_label": "Resultados trimestrales",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -48.05,
+   "close_strength": 0.36,
+   "day_gap": 6.29,
+   "size_pts": 4.2,
+   "avg_dollar_vol": 111.5,
+   "spy_change": -1.27,
+   "thermo": 24,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "LMND",
+   "name": "Lemonade, Inc.",
+   "rank": 7,
+   "score": 32.4,
+   "price": 37.81,
+   "change_pct": 8.52,
+   "rvol": 1.53,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -79.92,
+   "close_strength": 0.94,
+   "day_gap": 0.2,
+   "size_pts": 2.3,
+   "avg_dollar_vol": 49.9,
+   "spy_change": -1.27,
+   "thermo": 24,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "OCUL",
+   "name": "Ocular Therapeutix, Inc.",
+   "rank": 8,
+   "score": 26.7,
+   "price": 5.69,
+   "change_pct": 8.8,
+   "rvol": 1.52,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -87.12,
+   "close_strength": 0.53,
+   "day_gap": 4.4,
+   "size_pts": 0.5,
+   "avg_dollar_vol": 19.0,
+   "spy_change": -1.27,
+   "thermo": 24,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "DDOG",
+   "name": "Datadog, Inc.",
+   "rank": 9,
+   "score": 20.6,
+   "price": 187.03,
+   "change_pct": 6.27,
+   "rvol": 1.51,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -37.8,
+   "close_strength": 0.81,
+   "day_gap": 1.34,
+   "size_pts": 9.1,
+   "avg_dollar_vol": 824.9,
+   "spy_change": -1.27,
+   "thermo": 24,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "BBNX",
+   "name": "Beta Bionics, Inc.",
+   "rank": 10,
+   "score": 19.9,
+   "price": 24.18,
+   "change_pct": 11.12,
+   "rvol": 1.75,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -26.08,
+   "close_strength": 0.95,
+   "day_gap": 1.01,
+   "size_pts": 0.6,
+   "avg_dollar_vol": 31.6,
+   "spy_change": -1.27,
+   "thermo": 24,
    "quality": "C",
    "returns": {
     "1": null,
