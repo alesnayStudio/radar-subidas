@@ -31,7 +31,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # Rama al día en el momento de arrancar (no el commit del momento del disparo): si dos intentos
+      # coinciden (15-dic: horario de GitHub + cron-job.org a la vez), el segundo espera en la cola y
+      # debe ver la sesión que publicó el primero para no repetirla y chocar al subir.
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
@@ -53,6 +58,16 @@ jobs:
           else
             # Fecha de la sesión escaneada (no la del reloj: el robot puede acabar pasada la medianoche UTC)
             git commit -m "Datos $(python -c "import json; print(json.load(open('docs/data/latest.json'))['date'])")"
-            git pull --rebase   # por si alguien subió cambios mientras se ejecutaba
+            # Por si alguien subió cambios mientras se ejecutaba. Si la misma sesión ya la publicó
+            # otro intento, sus datos chocan: se descartan los nuestros y se termina sin error.
+            if ! git pull --rebase; then
+              git rebase --abort
+              if [ "$(git show "origin/${{ github.ref_name }}:docs/data/latest.json" 2>/dev/null | python -c "import json,sys; print(json.load(sys.stdin)['date'])")" = \
+                   "$(python -c "import json; print(json.load(open('docs/data/latest.json'))['date'])")" ]; then
+                echo "Otro intento ya publicó esta sesión: no se sube nada"
+                exit 0
+              fi
+              exit 1
+            fi
             git push
           fi
