@@ -107,9 +107,13 @@ function labLoadFromUrl() {
    Se guardan en cada navegador (localStorage): el móvil y el PC no las comparten. El enlace
    #reglas=... lleva las 3 ranuras (nombre, regla, fecha de guardado y resultado al guardarla) y,
    al abrirlo en el otro dispositivo, pide confirmación y las copia tal cual. */
+// base64url (A-Z a-z 0-9 - _): enlace más corto que con %22... y que WhatsApp/correo no cortan
+const b64url = (str) => btoa(String.fromCharCode(...new TextEncoder().encode(str))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+const unb64url = (b) => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0)));
+
 function labExportLink() {
-  const slots = labSlots().map((x) => x && { name: x.name, rule: x.rule, savedAt: x.savedAt, stats: x.stats });
-  return location.origin + location.pathname + "#reglas=" + encodeURIComponent(JSON.stringify(slots));
+  const slots = labSlots().map((x) => x && { name: x.name, rule: x.rule, desc: x.desc, savedAt: x.savedAt, stats: x.stats });
+  return location.origin + location.pathname + "#reglas=" + b64url(JSON.stringify(slots));
 }
 
 async function labExportSlots() {
@@ -122,37 +126,75 @@ async function labExportSlots() {
   if (!how) {
     try { await navigator.clipboard.writeText(url); how = "✅ Enlace copiado."; } catch { how = "Copia este enlace:"; }
   }
-  box.innerHTML = `<p class="small"><b>${how}</b> Envíatelo (WhatsApp, correo…) y ábrelo en el otro dispositivo:
-    te preguntará si quieres sustituir sus reglas por estas. Si cambias una regla más adelante, vuelve a pasarlo.</p>
+  box.innerHTML = `<p class="small"><b>${how}</b> Envíatelo (WhatsApp, correo…) y ábrelo en el otro dispositivo
+    <b>con el mismo navegador donde usas el radar</b> (si se abre dentro de WhatsApp, menú ⋮ → «Abrir en Chrome»):
+    arriba saldrá un aviso para sustituir sus reglas por estas. Si cambias una regla más adelante, vuelve a pasarlo.</p>
     <input type="text" readonly class="export-link" value="${esc(url)}">`;
   box.hidden = false;
   const inp = box.querySelector("input");
   inp.addEventListener("focus", () => inp.select());
 }
 
+// labDescribe necesita los datos del Laboratorio (nombres de catalizadores), que al abrir el enlace
+// aún no están cargados (17-dic: el error cortaba la importación): se usa la descripción que trae el enlace
+function labSafeDescribe(x) {
+  try { if (LAB) return labDescribe({ ...LAB_DEFAULT, ...x.rule }); } catch { /* sin datos aún */ }
+  return typeof x.desc === "string" ? x.desc.slice(0, 400) : "";
+}
+
+function labParseLink(code) {
+  let raw = null;
+  for (const dec of [unb64url, decodeURIComponent]) {  // base64url (actual) o JSON escapado (primer enlace del 17-dic)
+    try { raw = JSON.parse(dec(code)); break; } catch { /* probar el otro formato */ }
+  }
+  const ok = (x) => x && typeof x === "object" && x.rule && typeof x.rule === "object" && typeof x.savedAt === "string";
+  if (!Array.isArray(raw) || !raw.some(ok)) return null;
+  return Array.from({ length: SLOTS }, (_, i) => {
+    const x = raw[i];
+    if (!ok(x)) return null;
+    return { name: String(x.name || `Regla ${i + 1}`).slice(0, 40), rule: { ...x.rule },
+      desc: labSafeDescribe(x), savedAt: x.savedAt, stats: x.stats || null };
+  });
+}
+
+/* Aviso dentro de la página (no confirm(): los navegadores internos de WhatsApp, Gmail… lo bloquean
+   sin avisar). Se mira al cargar y también al cambiar la dirección con la página ya abierta. */
 function labImportFromLink() {
   const m = location.hash.match(/^#reglas=(.+)$/);
   if (!m) return;
   history.replaceState(null, "", location.pathname + location.search + "#lab");
-  let raw;
-  try { raw = JSON.parse(decodeURIComponent(m[1])); } catch { raw = null; }
-  const ok = (x) => x && typeof x === "object" && x.rule && typeof x.rule === "object" && typeof x.savedAt === "string";
-  if (!Array.isArray(raw) || !raw.some(ok)) { alert("El enlace de reglas no es válido (¿se copió entero?)."); return; }
-  const slots = Array.from({ length: SLOTS }, (_, i) => {
-    const x = raw[i];
-    if (!ok(x)) return null;
-    const rule = { ...x.rule };
-    return { name: String(x.name || `Regla ${i + 1}`).slice(0, 40), rule, desc: labDescribe({ ...LAB_DEFAULT, ...rule }),
-      savedAt: x.savedAt, stats: x.stats || null };
+  document.querySelector(".import-banner")?.remove();
+  const slots = labParseLink(m[1]);
+  const banner = document.createElement("div");
+  banner.className = "import-banner";
+  const li = (arr) => arr.map((x, i) => `<li>⭐${i + 1} ${x ? esc(x.name) : '<span class="dim">(vacío)</span>'}</li>`).join("");
+  if (!slots) {
+    banner.innerHTML = `<b>El enlace de reglas no es válido</b> (¿se copió entero?). Vuelve a pulsar «📲 Pasar mis reglas» en el otro dispositivo.
+      <div class="import-btns"><button type="button" data-imp="no">Cerrar</button></div>`;
+  } else {
+    const mine = labSlots();
+    banner.innerHTML = `<b>📲 ¿Copiar estas reglas en este dispositivo?</b><ul>${li(slots)}</ul>
+      ${mine.some(Boolean) ? `<div class="small">Sustituyen a las que tienes aquí ahora:</div><ul class="dim">${li(mine)}</ul>` : '<div class="small">Aquí no tienes ninguna guardada.</div>'}
+      <div class="import-btns"><button type="button" class="primary" data-imp="yes">Sí, copiarlas</button> <button type="button" data-imp="no">No</button></div>`;
+  }
+  banner.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-imp]");
+    if (!b) return;
+    if (b.dataset.imp === "yes") {
+      if (!labWriteSlots(slots)) { banner.innerHTML = "Tu navegador no permite guardar datos en esta página (¿modo privado?)."; return; }
+      banner.innerHTML = "<b>✅ Reglas copiadas.</b> Recargando…";
+      setTimeout(() => location.reload(), 700);  // para que el Top y el Laboratorio las usen ya
+    } else banner.remove();
   });
-  const list = (arr) => arr.map((x, i) => (x ? `⭐${i + 1} ${x.name}` : `⭐${i + 1} (vacío)`)).join("\n");
-  const mine = labSlots();
-  const msg = `¿Copiar estas reglas en este dispositivo?\n\n${list(slots)}\n\n` +
-    (mine.some(Boolean) ? `Sustituyen a las que tienes aquí ahora:\n${list(mine)}` : "Aquí no tienes ninguna guardada.");
-  if (!confirm(msg)) return;
-  alert(labWriteSlots(slots) ? "✅ Reglas copiadas. Las tarjetas del Top ya las marcan." :
-    "Tu navegador no permite guardar datos en esta página (¿modo privado?).");
+  document.body.prepend(banner);
+  window.scrollTo(0, 0);
 }
+
+window.addEventListener("hashchange", () => {
+  if (!location.hash.startsWith("#reglas=")) return;
+  labImportFromLink();
+  document.querySelector('.tabs button[data-tab="lab"]').click();
+});
 
 /* ---------- Filtro y simulación ---------- */
 
@@ -959,6 +1001,10 @@ async function loadLab() {
     LAB.recThr = v > 0 ? v : null;
     labRender();
   });
+
+  // Reglas importadas por enlace sin descripción: se completa ahora que hay datos
+  const sl = labSlots();
+  if (sl.some((x) => x && !x.desc)) labWriteSlots(sl.map((x) => x && { ...x, desc: x.desc || labDescribe({ ...LAB_DEFAULT, ...x.rule }) }));
 
   labRuleToForm(labLoadFromUrl());
   labRender();
