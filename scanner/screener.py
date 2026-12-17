@@ -1,5 +1,6 @@
 """Descarga las acciones de EE.UU. que más suben hoy (screener gratuito de Yahoo) y aplica filtros de calidad."""
 import math
+import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -21,12 +22,25 @@ def _query():
     ])
 
 
+def _screen_retry(offset: int, page: int, tries: int = 4) -> dict:
+    """Yahoo a veces corta o devuelve error puntual (17-dic 03:32 UTC el robot falló aquí):
+    se reintenta con espera creciente antes de rendirse."""
+    for i in range(tries):
+        try:
+            return yf.screen(_query(), sortField="percentchange", sortAsc=False, size=page, offset=offset)
+        except Exception as e:  # noqa: BLE001 - cualquier fallo de red/servidor
+            if i == tries - 1:
+                raise
+            print(f"  Yahoo falló ({e!r}); reintento {i + 1}/{tries - 1} en {15 * (i + 1)} s")
+            time.sleep(15 * (i + 1))
+
+
 def fetch_raw(page: int = 250, max_results: int = 1500) -> list[dict]:
     """Todas las subidas que cumplen la consulta, por páginas. Yahoo devuelve como mucho 250 por
     petición: el 4-nov hubo más de 250 y con una sola petición se perdían las de menos subida."""
     quotes, offset = [], 0
     while offset < max_results:
-        res = yf.screen(_query(), sortField="percentchange", sortAsc=False, size=page, offset=offset)
+        res = _screen_retry(offset, page)
         batch = res.get("quotes", [])
         quotes += batch
         if len(batch) < page or offset + page >= (res.get("total") or 0):
