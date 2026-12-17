@@ -1,0 +1,1820 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T21:41:42+00:00",
+ "market_state": "POST",
+ "filters": {
+  "min_change_pct": 6.0,
+  "min_market_cap": 1000000000,
+  "min_price": 5.0,
+  "min_dollar_volume": 10000000,
+  "min_rvol": 1.5
+ },
+ "universe": {
+  "raw_gainers": 223,
+  "passed_filters": 42
+ },
+ "market": {
+  "SPY": {
+   "label": "S&P 500",
+   "change_pct": 3.3
+  },
+  "QQQ": {
+   "label": "Nasdaq 100",
+   "change_pct": 4.45
+  },
+  "IWM": {
+   "label": "Russell 2000",
+   "change_pct": 2.47
+  }
+ },
+ "sentiment": {
+  "score": 63,
+  "label": "Bueno",
+  "icon": "🌤️",
+  "parts": [
+   {
+    "key": "trend",
+    "label": "Tendencia",
+    "score": 34,
+    "text": "S&P 500 +0.2% vs media 20 sesiones, -3.2% vs media 50"
+   },
+   {
+    "key": "momentum",
+    "label": "Impulso",
+    "score": 78,
+    "text": "S&P 500 +2.2% en 5 sesiones"
+   },
+   {
+    "key": "fear",
+    "label": "Calma (VIX)",
+    "score": 57,
+    "text": "VIX 20.4 (menos de 15 = calma, más de 25 = miedo)"
+   },
+   {
+    "key": "breadth",
+    "label": "Amplitud",
+    "score": 97,
+    "text": "223 acciones subieron más del 6%"
+   },
+   {
+    "key": "follow",
+    "label": "Seguimiento",
+    "score": 47,
+    "text": "Las selecciones de las últimas 5 sesiones: -0.2% de media al día siguiente (43)"
+   }
+  ]
+ },
+ "score_weights": {
+  "move": 20,
+  "rvol": 30,
+  "catalyst": 30,
+  "close": 10,
+  "size": 10
+ },
+ "top": [
+  {
+   "symbol": "WOLF",
+   "name": "Wolfspeed, Inc.",
+   "exchange": "NYSE",
+   "price": 29.58,
+   "day_high": 29.87,
+   "prev_close": 21.64,
+   "change_pct": 36.69,
+   "gap_pct": 28.93,
+   "close_strength": 0.92,
+   "volume": 14363582,
+   "avg_volume": 3428349,
+   "rvol": 4.19,
+   "dollar_volume": 424874756,
+   "market_cap": 1584952064,
+   "pe": null,
+   "pct_from_52w_high": -63.4,
+   "above_sma50": true,
+   "above_sma200": false,
+   "earnings_ts": 1801688400,
+   "market_time": 1797541344,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 66.1,
+   "news": [
+    {
+     "title": "Micron and Wolfspeed Announce $600 Million Strategic Collaboration, Including $200 Million Equity Investment",
+     "source": "citybiz",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUmdQek9Qd1Z1aFc0VTR6SFNudEt1OVlGb0RnZEJyTEpBRGM2blppeXRHNHZ1bVJqeU5qaURrY25MWmFCVDdpVUtaWm5NcEt2emN5SGJKUjhRVmFCWS1aUHFHZzlScXB5dGNLQWxkMTFacm9RQUFURWNsRkNERU5oWF9qbzJDVW5VNzdIYUdaN0xSYVRUMi1vdG9Zb3N4eXNTV1NKWmpmcjhfNW5fRlpVckZQeDFxcWVJTjFEMTh6QkZQYjg0UTJxYlVtRDVDd205OWZvUW1fbDl4N1d3?oc=5",
+     "published": "2026-12-17T19:15:25+00:00"
+    },
+    {
+     "title": "MICRON AND WOLFSPEED ANNOUNCE $600 MILLION STRATEGIC COLLABORATION",
+     "source": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmR0RVlJYUpiOVFCMktuZUo1N0x3UDZUZVR1SjU3ZlF6c1dkaWFXYVhvTm5pc3lkWlNZREtvcmZpV0ZVTUNyM1RBZ3J3QjdtUXY3UXFiak83Mkk0TGRVU0ZjaVRlWC15Z2t2VW1jOGZ4d1ByZW43V3NnbTZUQnVIYlRQaGF4SEpuTzRJeW9nRGxmQkZEclFCajhYX0J5d3lUZ3NJdDJ5em5PeUloTGtv?oc=5",
+     "published": "2026-12-17T18:19:59+00:00"
+    },
+    {
+     "title": "Micron Commits $600 Million to Wolfspeed, WOLF Stock Attempts A Breakout",
+     "source": "FXLeaders",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVF3bHptUHpFcGlicEN0RG11U3dsbzd2bFZ0R3ZSQXNuanRfOS1GVmZRQm9hZ0R2djA0X001Qk82eWtnSGhfUUxEeEtjRDQ4d2VWSWF6bkl3Unc5WTZXREVOZ0h4RWxoWlpzaU9sUVN5ZXJacnV0T0N6U2U2dHd3bngwMTR6RVpGR1NMbUk5LWg1WFc3cDNRTVc5M0ZydlRnSDBjaTFkOTNuVE53QnU4R1Y0VQ?oc=5",
+     "published": "2026-12-17T21:01:03+00:00"
+    },
+    {
+     "title": "Micron Advances on Wolfspeed Deal as AppLovin Gains Support",
+     "source": "www.suaralandak.co.id",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ETThaamswd1NQQ3pyaXEyMTVDZGlvR0N6M3RjUVBiemQ0ZkstRmxPdnFaUzRUako5aDhPUnB2cWlTT0VJTHQ5ejR4d19iWGpqczlVX05NV2VEQ3VNem5WVmN3OVd6RDJsS05PZEg0UGFMQWhRQlBF?oc=5",
+     "published": "2026-12-17T19:34:00+00:00"
+    },
+    {
+     "title": "Stock Market Today: Wolfspeed, Micron and AI Power",
+     "source": "STL.News",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YVVdWYVpqdGpBNF9MR3J2ZmYzUlJ6dXRzbnVqbVlyMk9Pcktwd2hTcmVmNHNzdktueHUxWnBJRS1CbnhKT1ZfVEZFSkpfSEhROG5hdDZsRnFLdVkzcVNqMzZ3MjRKVDIwYm15U3hWTnBmaDdvaWpuSTkyalo4NE0?oc=5",
+     "published": "2026-12-17T18:40:16+00:00"
+    },
+    {
+     "title": "Wolfspeed soars 35% on $600M Micron deal",
+     "source": "Breakingthenews.net",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjVDUzhqUXBWVVU2cXNQVnBDM2x6TFVlU2tlYk12bjZ2VkJDYzUwOVFzY3NRN1B5TE9ka3B4MmN0NGM5QnVoUnBXeEN5T2FSRFRPeU9jdVZkLUJJNGgyVWdDbEd6THhlZ2hJdllJYnNkNWJ0VzZqOGEwaWktbGI0QUZxc3VUQ0dpeV83VXpjQUhMZUk?oc=5",
+     "published": "2026-12-17T18:28:00+00:00"
+    },
+    {
+     "title": "Wolfspeed shares jumped 37% after Micron agreed to invest $200 million in a $600 million chip deal.",
+     "source": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnJMM1lHYmxDZzVWUktySWgyZkxBUENIQjhoU2xpamdYWTRTTjV3bjFrdUV6OUctWmcwcmIwTE5fXzFfYllZT2RXSVo4TU9WNC1lNXR1T2xyUkR4Slg1QVNDZnpTcVJTTWM0b2xBZ2M2Qmo1NG5LMHQyV05odGNuMjZ1VXp0QWVGQ1lIaVREZ1IxamZ2aTBKSnZiMTRVOWJGcWxOcU5PY0FIaFBVdXRV?oc=5",
+     "published": "2026-12-17T18:05:48+00:00"
+    },
+    {
+     "title": "Can a USD 600 Million Micron Tie-Up Keep Wolfspeed (NYSE:WOLF) Climbing After Its Debt-Cutting Jump?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU3p1UmdSVUlJcTNCMjg4MFVtS0FWT2RHYmllNHhtRV9YVHpDM2RMeVc0dU9pZ096UkJiME41MHE5Ulk0T3I1SlFVNUhJb0hCbmhQOW9FTjNZVm5rMzVZYk8zM2RSdzAtYl9QSEZmeXZTZEtqZnpkU3VySURnNzZadXByQWk5VFkyeFhVLTBnOUZtS1ZIYVA0WEZreTBCVk56QWx2OVE4bUJJWWZITl9MWTRsYU1ZV2YwX3ZvWm5wWEtIT2dFcVV5OE9jcw?oc=5",
+     "published": "2026-12-17T17:46:00+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "contract",
+    "label": "Contrato / alianza",
+    "quality": 0.6,
+    "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
+    "confidence": 0.5
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 20.0,
+    "rvol": 17.9,
+    "catalyst": 18.0,
+    "close": 9.2,
+    "size": 1.0
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -63.4,
+    "ath": 80.82,
+    "ath_date": "2026-05-22",
+    "prior_ath": 80.82,
+    "listed_since": "2025-09-29",
+    "short_history": true
+   },
+   "quality": {
+    "grade": "C",
+    "points": 0,
+    "max": 6,
+    "piotroski": "1/4"
+   }
+  },
+  {
+   "symbol": "KMX",
+   "name": "CarMax, Inc.",
+   "exchange": "NYSE",
+   "price": 56.29,
+   "day_high": 58.3,
+   "prev_close": 49.42,
+   "change_pct": 13.9,
+   "gap_pct": 7.24,
+   "close_strength": 0.72,
+   "volume": 7537600,
+   "avg_volume": 2870128,
+   "rvol": 2.63,
+   "dollar_volume": 424291504,
+   "market_cap": 7989960192,
+   "pe": 26.677727,
+   "pct_from_52w_high": -13.77,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": 1797514200,
+   "market_time": 1797541202,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 52.6,
+   "news": [
+    {
+     "title": "CarMax Jumps After Strong Quarterly Earnings Beat and Used-Vehicle Sales Growth",
+     "source": "Quiver Quantitative",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUUstX2g1RTFzRHpQUV9fN0Fqd1pHR25rTURQZTFieTE0eGNQVkwwODE0SnNCYlcwYmlOSU54YXhRVER4TzZnaXVUZDhWVnFqZU12VE8xOWJmRWNPVUQ3NHdMcU1ZWmlpallLcjR0SUlSNU9IX0E1QXJYdjBnVFRFTWdhQ2NNbVV4WF9fYjR6OEFGUnotam14RVc3SklJOFhXQ2FETGhrdmpoODVKRDExUVFn?oc=5",
+     "published": "2026-12-17T21:20:00+00:00"
+    },
+    {
+     "title": "CarMax earnings analysis: questions answered and next catalysts",
+     "source": "Investing.com",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/carmax-earnings-analysis-questions-answered-204038462.html",
+     "published": "2026-12-17T20:40:38+00:00"
+    },
+    {
+     "title": "CarMax earnings analysis: questions answered and next catalysts By Investing.com",
+     "source": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX05WT1dOMHF1SExidmNLU3NfQkJOOUVoY2F0a3VSMWphbzAxdFJWT0pQTEJIZ1cwemM4NEI0VGVmWV84MlBwRmxCLWx5aGpvQjByTExQNEQxbEJ5bWY0djJfbTJaaTA0R2UyNzc1R05xYlVLZVd5SkRrYWRBdlY5bUl2T0RFWTdyQmgxZ1FlYklmSW1mRDZXcmkzOVVmQU9oRXM1WmJCaVpjbzRMdEJGNXJuYklwaEF3MmFxQWRqcm4?oc=5",
+     "published": "2026-12-17T20:30:56+00:00"
+    },
+    {
+     "title": "CarMax (KMX) Q3 Results: Used-Car Volume Rebounds, Buybacks Resume",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS1lha2dMNWxVVV9xMkpmR2dad3JiOG9nU1FXcTlDQXJVeTdDRjJkQzhGRHI0aWRDaWRYWEJqdVJsRnBkSWVjME9jLUpqRmJzZGRjbDhaWV9ZTl9vd1ozQ3d2YVEtQ2lCOGdlM1Z4YnR2eG14QW5TN25VV21aTDItbzlQT3hOZkNDV2VaZ25nRUt6djN2aHZhR0pydGtCc0dtWmc?oc=5",
+     "published": "2026-12-17T20:17:09+00:00"
+    },
+    {
+     "title": "CarMax, Inc. 2027 Q3 - Results - Earnings Call Presentation (KMX) 2026-12-17",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWF6ak51T0xsRFRXVjVvUDNfZ0c2U2RJazV5dkNkZUNyRHQ5YkhXc094RFBzMlhUaV9ldHBZUW5FSjdJR3pDZHR0RmxIbzJ2QlU2Y3VWcmowa1BNcXpEVE10WEI4dWFnQTZmMkZUV3BMY2NXS1VVdG5WQ2lCdUhvam0wV0RFZ1dmSEVkVFJ4ejBSUS05YXVULVdR?oc=5",
+     "published": "2026-12-17T19:30:49+00:00"
+    },
+    {
+     "title": "Why Did CarMax (NYSE:KMX) Beat on Adjusted EPS but Miss on Revenue in the Third Quarter?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMjA0alBMeTVJWjdNOTNDZ2MzNmJPRTBtQ0hZTTVLWHlJZ1U5M1FjaGNDb1FsYkFKR0dGY04wYkxqZF9Ud19rdDZNQTRweXBNRkpzbnFDMkNvTkhMTEdHVWNaTmVhSndISVYtZ2lnYWMtVUI4dnVIRmE4Ym1SU1BqbjVVaVhXOWQtOTBvT0tUSUxpS21yb1JWUXYtVTVXZk5VWWROSjMzLVpXR3E0Y2lLQk9HbUYtZw?oc=5",
+     "published": "2026-12-17T19:23:00+00:00"
+    },
+    {
+     "title": "CarMax Uses Carvana's Own Playbook To Gain Share; KMX Stock Soars",
+     "source": "Investor's Business Daily",
+     "link": "https://finance.yahoo.com/m/16a82376-1747-383d-969b-7c031b00ce06/carmax-uses-carvana%27s-own.html",
+     "published": "2026-12-17T21:13:29+00:00"
+    },
+    {
+     "title": "CarMax Profit Improves, but Lending Income Takes a Hit",
+     "source": "finchannel",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSzRZN2hmY2kxWVNIZTdTOGJ5eDcyUWRJbXRRYjBIaTFwek5HY2huWHJNWkcwbkVUdmYyRVpoTm5XeGlILUNVWTF4b3BscDFIejNlX0FPNnI2R2NZRVdHU21MTUU1WXhQWk9KZnhMX25nNVBnRkhZMEowR0tSQl9qWDdja1p0Z1M2cThUbWVPVnNZeFBBV1NlWkNlLWtRN29BX1VyT183V1JXck42N1QyeTgwbm5ZUkJw?oc=5",
+     "published": "2026-12-17T19:23:22+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "earnings",
+    "label": "Resultados trimestrales",
+    "quality": 0.85,
+    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
+    "confidence": 1
+   },
+   "earnings_event": {
+    "timing": "reported",
+    "at": "2026-12-17T08:30:00-05:00"
+   },
+   "score_parts": {
+    "move": 7.9,
+    "rvol": 7.5,
+    "catalyst": 25.5,
+    "close": 7.2,
+    "size": 4.5
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -63.91,
+    "ath": 155.98,
+    "ath_date": "2021-11-08",
+    "prior_ath": 155.98,
+    "listed_since": "1997-02-04",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 3,
+    "max": 9,
+    "piotroski": "6/9"
+   }
+  },
+  {
+   "symbol": "JBL",
+   "name": "Jabil Inc.",
+   "exchange": "NYSE",
+   "price": 308.0,
+   "day_high": 311.41,
+   "prev_close": 287.42,
+   "change_pct": 7.16,
+   "gap_pct": 1.25,
+   "close_strength": 0.85,
+   "volume": 3082953,
+   "avg_volume": 1408365,
+   "rvol": 2.19,
+   "dollar_volume": 949549524,
+   "market_cap": 31613659136,
+   "pe": 25.061026,
+   "pct_from_52w_high": -28.19,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": 1805286600,
+   "market_time": 1797541272,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 51.8,
+   "news": [
+    {
+     "title": "Why Did Jabil (NYSE:JBL) Raise Its Fiscal 2027 Outlook After Core EPS Hit USD 4.96?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXlUV1U5Mmg1b2xVNjBwWjJzdjZXZkN4bko1SC1pd3d0WVlSMkZ6RGZydkZWWlpUOEtXNVpUM243UUh0RjJycDUwVkprRjlSeUFYaUFjeU5YUmVxc1NlcGRqMjZSYVFwTEp2dGhlaUVnanQ3cmdrU19KSnBQQjdac09MbFhHWEJpU2pzQTAxZDJyOGZPaWZnVlJMSmo4NnZzZ1BOSVlub05rQkxDZFAzWXNlUQ?oc=5",
+     "published": "2026-12-17T19:23:00+00:00"
+    },
+    {
+     "title": "Jabil Raises AI Revenue Forecast to $27.6B",
+     "source": "Briefs Finance",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYm9JR2RweGV3M0FJNGtYOXBIeGR6cU5jUlpyejlVRmZGaHNwV0VQUkM5dmJNcGp6eDltY2djeVdmREkyXzktUmZyV1lzQ21lOUgwVi1lV3ZNVzVDcEdQMGZtVTYzdlJUTUhuaVBQaEI2eXRuTTI5XzRCWGZrNzJmT3FB?oc=5",
+     "published": "2026-12-17T18:27:00+00:00"
+    },
+    {
+     "title": "Jabil (JBL) Downgraded to Neutral by Baird After Earnings Rally",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0JHa2NmcHo4N1dSUW10ZEZtdlRldjg2WU9MaUFYU0xRWVJVOXBJYlhVMVZheXFrVHVoQ1BxT3gwd012V0FvX0hfc2duMHBNNWloSnR5WjBTN1hpUzEtNnl4WTczTHNiSVhhVDNROFBSRGF4MUhHcXl2Z2JlRXBwWlJ3T2MxM0VXaUk5a0ZSTU9mTU9kRFhuSWJHQmZlS3BvZUE?oc=5",
+     "published": "2026-12-17T17:47:43+00:00"
+    },
+    {
+     "title": "Jabil Stock Soars 21% in Its Best Day Since 2009",
+     "source": "24/7 Wall St.",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/jabil-stock-soars-21-best-210238028.html",
+     "published": "2026-12-17T21:02:38+00:00"
+    },
+    {
+     "title": "Why Did this Jabil Analyst Cut the Price Target? - Jabil (NYSE:JBL)",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZUxYdXJPUXFLZTM2QUpzS01sMGp0UGZVeENDVEpIQmpsRUtUalplaTFTbDNHQ08zYVNGa0NHc0tkTUdJaVpMUjFBRUpVR1JvME1tbV92MmlzTkZPc0tyLWU5RTlGSWFzRjBRZ0k0eVEwR29udkZWVlB3S3l0azlCTDZZT1FuNzdEX2FqTVNXZEtvV0RZUjFOMkVtNUFWUW1aQVQ0dGNScVhiSmVMWkdiYlRHMklWUFFHRHdzMFlyRms5SVFkUGh2Z0tKd2hQNjZ3UEFtX2NWb3dRVFdnRGMzb2VZOU5nYzZsUXZSSUtxakl3Zml4VFZmZ1l2RQ?oc=5",
+     "published": "2026-12-17T18:37:48+00:00"
+    },
+    {
+     "title": "Jabil’s AI sales are set to nearly double as its customer base widens",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUZoQnVQc29udEZDUHdVLXJVTllwWlF5X2JYMVF4RURGV2txTXdVLUdWRngxZkhxRlMzeWd2MnZHRnB3QWNTM1hkZ2pSemRuRTk1MmRyTVFBTVBydEVscjVUVHAzMmI3eS1UZlpqdS0xalhTcy1RWXUyZjZNbUI5N3F5bVVkVEZtUjZxRERLRFpELVE?oc=5",
+     "published": "2026-12-17T18:06:00+00:00"
+    },
+    {
+     "title": "JP Morgan maintains Jabil at Overweight, raises price target to $440 from $430",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUWQzWk96bG9IY0Y4TmJKYV9uc0t3dkJfQ05MbDJqdEpRS3pLUmozQTl0a2dGNUpvb2lwb3VOdHl0NmxRaHNwT0w0Vzd2dXJVeEpOREI2UTlVUkpEblQ3WkkteTBjaUtsXzNPVHJCTS1TUnZOVjVpWW9oWnFlTDZ6UklMTkwyZFhSWndFYV82WnRKYll6UWhaRHZadS0zbmRMSEJBR1I2Q1BhVEhiRDM3WDJlUVJscTR3eDhpaXQ3bHBvMkdGS0llR3BLcEdkYW9BRU5r?oc=5",
+     "published": "2026-12-17T18:05:35+00:00"
+    },
+    {
+     "title": "Jabil Stocks Climb 6.8% as Raised $50.4 Billion Outlook Keeps Buyers Coming",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc2FXeUlNUmVRbFM1YUg2RHpiNkxPNDJNYS01VlZHTlFQVHR6em1ROTJhWk9Ic195NnE3YXdMZFpTeEJ4dzhqT1NtY21ZNGlQSDUtbXY5SXhHQUVzb0JlSTZramZyWlN4QV9TT19OaUdBM0dtd1ZXZnFpdUJ6V1p4MEpHUm1xNGo1OE5IZWIzY29ZcFhEMUo3WXVUbVBfeGVNMzFTMlJQV05JMkNtdUJIMG1LdGI3UVMxMExjdXBhTklrbkFGYkdPSUp1QklIUQ?oc=5",
+     "published": "2026-12-17T17:55:56+00:00"
+    }
+   ],
+   "last_earnings": "2026-12-16T07:00:00-05:00",
+   "catalyst": {
+    "type": "earnings_guidance",
+    "label": "Resultados + mejora de previsiones",
+    "quality": 1.0,
+    "note": "El catalizador con más continuidad histórica (post-earnings drift).",
+    "confidence": 0.5
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 1.2,
+    "rvol": 4.6,
+    "catalyst": 30.0,
+    "close": 8.5,
+    "size": 7.5
+   },
+   "appearance": {
+    "count": 2,
+    "previous": [
+     "2026-12-16"
+    ],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -28.19,
+    "ath": 428.93,
+    "ath_date": "2026-06-17",
+    "prior_ath": 428.93,
+    "listed_since": "1993-05-03",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "A",
+    "points": 7,
+    "max": 9,
+    "piotroski": "7/9"
+   }
+  },
+  {
+   "symbol": "AGLT",
+   "name": "Agility Robotics, Inc.",
+   "exchange": "NasdaqGM",
+   "price": 12.73,
+   "day_high": 12.82,
+   "prev_close": 10.28,
+   "change_pct": 23.83,
+   "gap_pct": 0.0,
+   "close_strength": 0.97,
+   "volume": 8213780,
+   "avg_volume": 3498912,
+   "rvol": 2.35,
+   "dollar_volume": 104561419,
+   "market_cap": 3081804288,
+   "pe": null,
+   "pct_from_52w_high": -35.35,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": null,
+   "market_time": 1797541201,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 47.6,
+   "news": [
+    {
+     "title": "Top Movers: Agility Robotics Surges 24%, Crypto Plays Rally as GRAIL and Lennar Slide",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUDR1UDF6clVlVjF1VGpOTVRveEpzeWlHUG14dVZZREJXYUF1QUVfNjNrcXZfSDkzMTctOEVuczNyblhhVnBOT2NCVGROc3VibU1Td3VRZ1JpWEtqWG84aVFKRXdzZGlXTmk4aDNsX182S0hsOVlUcDFpR3RTZWxaRlJCZ3FSbkxtOEx4ckRyMi1NTjB1U09lb0NXUEwtWHNHWlVUdFhPQ1VkS1RHOXJ3ZnhQUWZ6b1kxMGlPS0xoclJSRHUzOVN3MVBqYXY0aTN5?oc=5",
+     "published": "2026-12-17T21:25:00+00:00"
+    },
+    {
+     "title": "Top 5 Space, Drone and Defence Tech Stocks Rising Thursday: AST SpaceMobile (NASDAQ:ASTS), Ondas (NASDAQ:ONDS), Unusual Machines (NYSEAMERICAN:UMAC), Infleqtion (NYSE:INFQ) and Agility Robotics (NASDAQ:AGLT), Which One Leads?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQNXE1SlRZVkxzSmtwZGtVZllHT3h6WnBsWXVQMGtrRWxBNVhyT2NXalJyQzNqUkY0U09vdVZ0ZHF3dkNNcmsxSXlFLUNMbzQ4WWxkdmxvcElRQjRRWWV3NEFhRjN6dDluS2xmUmtoempUVEw2bU1LN1lTbHItd2VhVWg3OUxTQTZrakpGbFV3Y1ZzNW5USHFMTUJ6TEI1bG5oRjh2dnhYU18tbWxVVXROUUg1ODVMeTBxUzB3bnhqWXR5YlQ4bFBlSzRzWjU4UEVhS29WanpkM2x2R2JMelFQekxwb283T2lTZzBmNWd6S2JiaWFPZXdVemlKQWg5ZzVUdEtjQ2pkSjA0dkZxNGEwQ1NvRGFoVnlEbVV1b3ZSN0NSNkNiRzlLUGlmU3dtVDEwSXE1QnMzVG5hTGRDc1RncjFJVlBUczZDVWxKN2pzeXdHbEpZV3Bsa3JBOA?oc=5",
+     "published": "2026-12-17T18:57:47+00:00"
+    },
+    {
+     "title": "Agility Robotics (AGLT) Stock Jumps 22% After Citi Reiterates Buy",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRnJnVHl1enJLZU5TLUlVeVVkbjRpaEloWHZ1ZlFIaFdwYmU5TnV6LXpqdGZJekwwQzk1RDRTRExxUlM5Z0VpVFo1VkdjZFZGckw0UWFKSGFNNzg5Q1ZheUhrTkpqUDVmNlZSeXZmbjUzS0ZUNkZvdGdZSTBoZnpTekVJZndZTFZTVERCVFNvRGg0VmtoN25GTDhkYlpWeHVDLVVJ?oc=5",
+     "published": "2026-12-17T20:17:09+00:00"
+    },
+    {
+     "title": "Why is Agility Robotics stock surging today?",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGFuYXA0X1lGeU93c0ItZy13eHN2bXM2bWxKblU2RVNRRWczNFZrVnRFeTdKX3pNTWhkbl9OOUY3QllKSTI4WXR0T21HMU9VTXFjRno5Vnp4WWhqZXJuYlFMcVhqRTJITG9QSnFSNU92LWt4NEo4NUJvQ1pMYVpReFhIaWhPVUExMHlLX3RrZzRBXy1zZ1l0T3ZhbGRlLV80aFVuQ0cxbHc?oc=5",
+     "published": "2026-12-17T19:36:25+00:00"
+    },
+    {
+     "title": "Agility Stock Soars on a $9 Billion Case for Humanoid Robots",
+     "source": "Barrons.com",
+     "link": "https://finance.yahoo.com/m/45c51534-fd91-3152-9277-7cbd1840200b/agility-stock-soars-on-a-%249.html",
+     "published": "2026-12-17T19:19:00+00:00"
+    },
+    {
+     "title": "Top 3 Robotics, Quantum and Optics Small Caps Moving Today: Agility Robotics (NASDAQ:AGLT), Infleqtion (NYSE:INFQ) and Syntec Optics Holdings (NASDAQ:OPTX), Which Gained Most?",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOUmZBZ3cyNUNCVHBqVDE3XzVMbUlER1V2U3JEa0pzVjhvekhadEd6bXJxYWthamd4elQ0V3BWWWhNRWM4NTlvZE9iWGJzVjQwYldqaUx0S2VRTi1zdldCZEdEd0lvRGg4NC12Rl9lVUpYQ05XSnhjbDA1RlB2MzdDOFN2emRxLVVLbTRhbWxpQ0E0UDcxQ2hRNzRNa3hERkRKczg4N2k2d185ZlJyc1ZXOG9saEgtbk1NYUdpb1pMUzhyMUJfTF9kOHFTYUFnbUVJYk1SWXltYWxPeE9Pa3B0T19rMVpGbGtYWDZwNmJlMVdoZ2VSVThtTmEtSkNJWkNjTlM1U281VmwyMHpGOGthbmhfQVBoNF9qLTVMRUFWdmhmQQ?oc=5",
+     "published": "2026-12-17T18:58:44+00:00"
+    },
+    {
+     "title": "Agility Robotics (AGLT) Stock Jumps 15% on Digit 5 Progress and Battery Work",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLXNjdjJpaVpBeGwwbVBqZm5zVkl3U1luTWVCS3R5QU10TDdtcUxZWGV3Z2NwUkphRVZnOUZnVl8yTGthSWQ5OGdUVjhxYXBSbG4yM2pQUVVKTWNFYnhZaExkbE9jbWswdFg1WWJFV2hqWEFIZ091cG1vUW1MWDNfcTdtOWFvVXFXSXdMZy1XR2VlUzNUclpvYzZtdTdXcl91ZUdONXdSLURldklNT3A1Wll3?oc=5",
+     "published": "2026-12-17T18:17:57+00:00"
+    },
+    {
+     "title": "Agility Robotics Shares Hit Record High as Humanoid Robot Orders Top $300 Million",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdS14N01wU0E2MGJZbkhEX2dHdk1KTnpvOWJhNnJBRVhYZENLVTFSaVZaQmczUjNZTG4wcG5kMU1FSVB2MHRkSDdPSU1MTFVnNmhWaC1GRHpDc0xUdlFyN2c1TVVuaVJ4bFAwUnQzbWtDelJBQnc?oc=5",
+     "published": "2026-12-17T18:05:00+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.3
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 17.8,
+    "rvol": 5.7,
+    "catalyst": 12.0,
+    "close": 9.7,
+    "size": 2.4
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -35.35,
+    "ath": 19.69,
+    "ath_date": "2026-07-06",
+    "prior_ath": 19.69,
+    "listed_since": "2026-02-09",
+    "short_history": true
+   },
+   "quality": {
+    "grade": "C",
+    "points": 3,
+    "max": 8,
+    "piotroski": "5/9"
+   }
+  },
+  {
+   "symbol": "SPTX",
+   "name": "Seaport Therapeutics, Inc.",
+   "exchange": "NasdaqGS",
+   "price": 22.37,
+   "day_high": 23.15,
+   "prev_close": 19.59,
+   "change_pct": 14.19,
+   "gap_pct": 1.02,
+   "close_strength": 0.79,
+   "volume": 886727,
+   "avg_volume": 296287,
+   "rvol": 2.99,
+   "dollar_volume": 19836083,
+   "market_cap": 1197478528,
+   "pe": null,
+   "pct_from_52w_high": -21.18,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": 1805373000,
+   "market_time": 1797541200,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 41.4,
+   "news": [
+    {
+     "title": "Seaport’s Depression Study Update Offers Investors a Fresh Look at SPTX’s Clinical Pipeline",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOczZ6SnZjd2JPaTE1Tl8zY21vWWQzRTctOUFTQ25aYUU4M1A4TnpnNUF5ekxST1BUTWhXQVRhd1F5MFZHRENOZWlaVGV1THpJTmR2VS1GVFFVcldFXzJDR0ZoZVh4NVoyYXQtbGhsYURieXhiT3pvXzBiVDNaUXhoM0hxZ1BwMGxFcXRfeXpYTHFuRVNtaWQzeENLN2hsaDBhYzVmQW9rOHFmLU5OVVRFTVA4eUhoZXZCTnFSelZaRkdaS3Q3UEZBOEdaSGxnV2J1V1J5OHc0cEI?oc=5",
+     "published": "2026-12-15T16:31:14+00:00"
+    },
+    {
+     "title": "Seaport Therapeutics (NASDAQ:SPTX) Shares Up 11.9% - Time to Buy?",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT1A3UzhCYWY3RTZ3azUxVWc3bnVha3RtVE1sLXJFTTZlT2FQUnVxa1dKNnpEa0FEbGYyX2dibU5faHBFMk1laE03UjV5SnNoYWlQeXlDRzJrcE00LXhkUnU5UHNQQkpBQ3BfY3lUT0IwMjRZNlpVM29JazFxajJmV0xDcDFxN28wYWRLb1JTOEV4SWJySWlXR3Q2YUpKYmY3aW9ON25wX2lna2xqN2JkVjgydDV1d2JjWHc?oc=5",
+     "published": "2026-12-17T17:29:50+00:00"
+    },
+    {
+     "title": "Seaport Therapeutics (SPTX) Stock Jumps 12.6% Today",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONU1CbEI5d0ZwSjRYeEphMEp0ZUtKN0h3QmMzd1JVSmptS2dfV0hjVDlCdXR5UTNERi00QmU4ZG96V1V3S09GbkFuMWFrSVQ1cWFyd0M4NW1FUnY5M1J0MkItV1NJR0FWUTJEN0VfdnZKblhZM2NVN01UMDhsSHJTU3lhYmZibnRjZ29GQzBvYw?oc=5",
+     "published": "2026-12-17T16:49:29+00:00"
+    },
+    {
+     "title": "Seaport Therapeutics gains 14% as shares rebound from three-day slide (SPTX)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXdnMnJhUTh6NmlyMnlmd0ZPMjdYWWlpcjAwcjFuVlhlN0hUQjlTUE53WUhWMEd3YjBEbFIxMmVBRnVCQkNlQUZ1c29LeExrS3NTVTFTaVFqTVRtdWR4a3c5QjhtTU1rcWlZMUJnNkdpdW9iaVVwREU2MlJtLVhHZGVqR1JPd2Q4b1pvV1ZkYUxuNTZ4bGpSc1FCVnFPV1JPQ0RqVXFmbkVQUQ?oc=5",
+     "published": "2026-12-17T16:39:12+00:00"
+    },
+    {
+     "title": "Seaport Advances SPT-300 Depression Study as Investors Await Results",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFdCM1lLekowY1cyMF9iX2U2WUR3NE4td2dKSFRROXFuc05nRzJCVVFnV1p6T0lwdHFFaEVtR0NEWHFkNTA4ZkdjSGRzeUpMbFJzMmJNajI1bFJKd3NNU0hkLUtkTHA4NUFPNmdtbG5PYVlpSU0yQ2dvdHdzWl9vWmJDdU15ck9Xb1l4MnV1RHlwZXhhSmJycDF1MG54TGg2eF9WWHFrY2FVTk01d0IxcFpBM0NsX3VuaDVUVg?oc=5",
+     "published": "2026-12-15T16:31:24+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "fda",
+    "label": "Biotech / FDA / ensayo",
+    "quality": 0.5,
+    "note": "Muy volátil: puede revertir con fuerza.",
+    "confidence": 0.2
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 8.2,
+    "rvol": 9.9,
+    "catalyst": 15.0,
+    "close": 7.9,
+    "size": 0.4
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -21.18,
+    "ath": 28.38,
+    "ath_date": "2026-08-27",
+    "prior_ath": 28.38,
+    "listed_since": "2026-05-01",
+    "short_history": true
+   },
+   "quality": {
+    "grade": "C",
+    "points": 1,
+    "max": 5,
+    "piotroski": "2/8"
+   }
+  },
+  {
+   "symbol": "ABSI",
+   "name": "Absci Corporation",
+   "exchange": "NasdaqGS",
+   "price": 8.88,
+   "day_high": 8.98,
+   "prev_close": 7.87,
+   "change_pct": 12.83,
+   "gap_pct": 7.62,
+   "close_strength": 0.91,
+   "volume": 16580593,
+   "avg_volume": 6101874,
+   "rvol": 2.72,
+   "dollar_volume": 147235666,
+   "market_cap": 1533982848,
+   "pe": null,
+   "pct_from_52w_high": -29.21,
+   "above_sma50": false,
+   "above_sma200": true,
+   "earnings_ts": 1805805000,
+   "market_time": 1797541201,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 39.9,
+   "news": [
+    {
+     "title": "Guggenheim raises Absci stock price target to $19 on trial data",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMHYtVnhibmxReFRnVjd6ak51UzE3N2tZWGJudExmRi1QcTNHUXAtQnhYeGsxWlZUUGVNNnZPQVBRUHhVbmt0czd4TUFIbnBzWnlLT2R2S1I5d2lUeFRMZlNOeTRwYmd1UkxJeTBoSzRQbGM3ejlxSGFyTWdpTTY3VVNtVWNCVlY1aVZ4X0Q1SFJVMHljckgxMzEwYnN0Mjg1VklseENmdVJKM09GTkxFTDJWU0I2TWZNQXlFWkFMSQ?oc=5",
+     "published": "2026-12-17T13:01:14+00:00"
+    },
+    {
+     "title": "Absci: An AI-Designed Hair-Loss Drug",
+     "source": "Smartkarma",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWl9JbFVPWUk5VUFNelVIbzFqbjE0cUc2b1pycGJjRTVIMk51bnRXYlR3ZGUxc2UtQzN0Vmd6TWxhV052dzBpVE5PRGxDVFJGQ1JMVzZHRm55NWNLcUY2UHZ2elQ1dXZqUmN0T2NDVVIyNlBrMEdkbUNFQ0E5UmpfeVVfbDBuaExucXZ4bHdjekRHOF9IWXlBX2V2eVVieWU4MGZ0TQ?oc=5",
+     "published": "2026-12-17T19:01:32+00:00"
+    },
+    {
+     "title": "Absci enters the research spotlight as AI-enabled drug discovery seeks commercial validation",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGNvcFFSeWpEMG1NaWw1Wnk4UkpaNEgtT2RkZklfNWkteTlRWHFleUpneFVDTFJRZVV5U0hnVmNhSE1lc1lEeUtZd0Q0bVB2Mks5cjFESVk3TWphRVd2WTQ4aGM5MUI4emZ6TXk1aFlKQi1SU1lDbzQ2TlVZcnhLUWZjYkNIaDdrb3E3aWtMUkswbjdBUXRIaUZ2MjlYSm9jUkN3TkRzeThqRmd0akk5Y1Y1RTFqcUt5QUxsYXk4UkpCbS0wVndiUg?oc=5",
+     "published": "2026-12-17T17:41:00+00:00"
+    },
+    {
+     "title": "Absci (NASDAQ:ABSI) PT Set at $19.00 by Guggenheim",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdW4zdTZpaUozekdhRGV4Ymt6RHpGb3dJQ3AtanVyeUlsVE5FUVNEVWRjekNwc3hpMkMtVjduZHZrajBSNTEzUDRSNXhSSVlpX2Vhc1dFM00zR1BRZldWNVU5STF5VC0xVHh5YUE4ZzdXYTNwcEh4MUNUamJSa21QSkMtUWlOWFlyUWNVczlic0dSdU5hb3Bidk11OXRBNE9lQXZQbEZLSURpdTYw?oc=5",
+     "published": "2026-12-17T16:23:44+00:00"
+    },
+    {
+     "title": "AI in Antibody Discovery Market Forecast to Grow from $0.62 Billion (2026) to $1.88 Billion by 2031, Profiling AbCellera, Absci, Generate:Biomedicines & 15 Other Key Players",
+     "source": "GlobeNewswire",
+     "link": "https://finance.yahoo.com/healthcare/articles/ai-antibody-discovery-market-forecast-153300156.html",
+     "published": "2026-12-17T15:33:00+00:00"
+    },
+    {
+     "title": "Absci (NASDAQ:ABSI) Shares Gap Up After Insider Buying Activity",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSDdfMXljUUIxMWVVX3BDRUh0VVlUWU1tWEx4MFhHd1ptQTBxWmV3d2FEaV9GOG5iVk1WcVQwdGVPMFFERFpENm1NNGlxMVdtcWl5aWJJcTJuLUNVbkxIQVFhSXVrZFl0dlFQTVNtU0hKdVhyblhzVWl2b1IxaGJleWxLX0VuR2dyaW9iNmVDR0RNcDBzUzR0OEJ3bmJBa0hMS0t5OGFGM0JSdDNSd0lvbEtCMnl6SUQ5dTJ6M25R?oc=5",
+     "published": "2026-12-17T15:31:20+00:00"
+    },
+    {
+     "title": "Cathie Wood Just Bought $9 Million of Absci Across 2 ARK Funds",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSWtHa2xhWGlnbFgzLVZjWWpCMjA0MHAzazR5ejIxdTFKRVpFODNnNzFHbjV1UnkycnU4THdYNWZKUUF6QWhQSnd5anpucVUwbVJCNmRTMHhXczU5RnlTUUV0Q2VWV2pHMnhtVXhyQllsUFoycFV5UWtLTl81d0lWdFZ3WGlWSmlZS20tNkZTNHZQdw?oc=5",
+     "published": "2026-12-17T14:03:27+00:00"
+    },
+    {
+     "title": "Form 4 Absci Corp: Frans van Houten (Director) For: 16 December",
+     "source": "Investing.com Nigeria",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOFJxV1RjNmFhWFRDQjZZaGxUNWFPeUZ2OHlEc0VGQUdiM3F4aHdhV0hyTmlpYUJLa0FfRDFicG05S0FVam1VRmdkaTlxdnlXSEw0VzhYc3ZYVlRSSlVxS2dqdzY4ZDl3WnExb1BySGk0QWZSU1lUU1dlMkYzUUJPSDRPeXpTYlZpUEpmbE5IdXdOQkFaMWs0dE9JZFQ1cldEOWF2TkRCT3BZd1BJRTRwLW1SOC1PdlpxT3VfYQ?oc=5",
+     "published": "2026-12-17T07:04:09+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "fda",
+    "label": "Biotech / FDA / ensayo",
+    "quality": 0.5,
+    "note": "Muy volátil: puede revertir con fuerza.",
+    "confidence": 0.2
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 6.8,
+    "rvol": 8.1,
+    "catalyst": 15.0,
+    "close": 9.1,
+    "size": 0.9
+   },
+   "appearance": {
+    "count": 2,
+    "previous": [
+     "2026-12-16"
+    ],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -71.84,
+    "ath": 31.53,
+    "ath_date": "2021-08-04",
+    "prior_ath": 31.53,
+    "listed_since": "2021-07-22",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 1,
+    "max": 8,
+    "piotroski": "3/8"
+   }
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "exchange": "NasdaqGS",
+   "price": 137.77,
+   "day_high": 138.46,
+   "prev_close": 123.28,
+   "change_pct": 11.75,
+   "gap_pct": 5.78,
+   "close_strength": 0.91,
+   "volume": 377727057,
+   "avg_volume": 218611239,
+   "rvol": 1.73,
+   "dollar_volume": 52039456643,
+   "market_cap": 3306480205824,
+   "pe": 14.798066,
+   "pct_from_52w_high": -43.39,
+   "above_sma50": false,
+   "above_sma200": false,
+   "earnings_ts": 1803502800,
+   "market_time": 1797541200,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 38.4,
+   "news": [
+    {
+     "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+     "published": "2026-12-17T21:07:03+00:00"
+    },
+    {
+     "title": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
+     "source": "International Business Times",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ai-trade-gaining-steam-again-210534167.html",
+     "published": "2026-12-17T21:05:34+00:00"
+    },
+    {
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "published": "2026-12-17T21:03:25+00:00"
+    },
+    {
+     "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TMXVHMVdjVXg3MDYwNHUwN1k3UmhjTnY0MFVKZzBueDRPbG9JMTRFYl9Nd1hhYzdjY2FLd20wNWwwYXpNSFJPSk02NF9oTGpGNVF3WDM4SEhFcFVRR0RKX2ptbW8?oc=5",
+     "published": "2026-12-17T21:22:00+00:00"
+    },
+    {
+     "title": "Nvidia's dependence on Jensen Huang is becoming a liability",
+     "source": "TheStreet",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-dependence-jensen-huang-becoming-210700925.html",
+     "published": "2026-12-17T21:07:00+00:00"
+    },
+    {
+     "title": "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
+     "source": "TheStreet",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjZZZGpnSVBGODdmZFBpN1kxOEJBQ3owbTRwQXA0SnFjTEhIeGxyNnB6X1FjUXZwT2lKdVZOY1ZTa09qYUQ0cW43T3FEdzczWTA3YjF6SGtBLWpmdmJWdU1jM21oMEFuYjIzYUI5alpHS3BXSkhKX29HQ1RuSkFKalgwZ3pfdDFVa1pyUXV3U0FFTmk3bnQwTA?oc=5",
+     "published": "2026-12-17T21:00:00+00:00"
+    },
+    {
+     "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
+     "source": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXp3ek9uZXdVbElkbW1wNHBiNU5MTklvLTRiTXcyM0w4WERSeUFyYzlkOUVXbkV1ZjRmZ1FIYW9HZ0RTcEw1bzVqUXFBX3EyeVV1Q1o4SE1tLTcxTnlIVG5zX181bXhxc3M4bnUxa0M4LXJ4U0pPbXZlay1ZRjRDSDZIck9GT3lYT1ZmRTRMZjdNTTY4dF9vS3luVlhhNXlMbnRZQmllWnpBS1FaZ1E?oc=5",
+     "published": "2026-12-17T20:36:00+00:00"
+    },
+    {
+     "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+     "source": "AP News",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+     "published": "2026-12-17T20:35:00+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.42
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 5.8,
+    "rvol": 1.5,
+    "catalyst": 12.0,
+    "close": 9.1,
+    "size": 10.0
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -43.39,
+    "ath": 243.37,
+    "ath_date": "2026-10-06",
+    "prior_ath": 243.37,
+    "listed_since": "1999-01-22",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "A",
+    "points": 7,
+    "max": 9,
+    "piotroski": "4/9"
+   }
+  },
+  {
+   "symbol": "CMPS",
+   "name": "COMPASS Pathways plc",
+   "exchange": "NasdaqGS",
+   "price": 11.21,
+   "day_high": 11.25,
+   "prev_close": 9.61,
+   "change_pct": 16.65,
+   "gap_pct": 2.5,
+   "close_strength": 0.97,
+   "volume": 5502809,
+   "avg_volume": 3163500,
+   "rvol": 1.74,
+   "dollar_volume": 61686489,
+   "market_cap": 1588573056,
+   "pe": null,
+   "pct_from_52w_high": -29.36,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": 1805805000,
+   "market_time": 1797541201,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 37.9,
+   "news": [
+    {
+     "title": "Compass Pathways Plans To Donate Yet-To-Be-Approved Depression Treatment To Veterans – Retail Says Move Sets The Stage For FDA Approval",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOcWd0V1lRV1pzUDNpaDZ4RnNicjE5TzdPMU9qQ2h3clpZRTl1M19KbjdyNmZBT01NVHZJZkgzaUJOZ1F6dkJHRTVFVzBRTHpxR3RHUVBhc2Q4YTVreEJuTEtKYjFqYWYwQVpGUkZVMnFiWW11MzJ0ZjRLSC1NS2ttVV9JbkdfSE5tVzQzVXhfQ2trc1h6NzhVX0RtN3hQZVpnbTE0T25VeGJLVGRyVjdJYXo5VXZMcWF3QmN0WTRXWWthQ0g2WHd5al9jRlo5aVIxSkdzWFdtTGZ6MENWRGVuZzBSRFVxTlctTElEMWFrR0IxcWxMTk9Vb0g1QzhqbWhpRDV4WW9JWTlPWE91aHN5Y3RINE1uall3WmRXRk05OA?oc=5",
+     "published": "2026-12-17T16:53:19+00:00"
+    },
+    {
+     "title": "Compass Pathways (CMPS) Plans VA Donation of COMP360 Psilocybin Under FDA Review",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUGthTU00WWg5UldhMmNSNGlWeExUcV8yUVptV0pJemsxUmhObHZKWElyNEloZ19mMnJTX3Q3dGxJdk9TZkJQOUR4UHlKU0xQTFdTaW50MFlQZDFXRTBVUENONUdjQWdZN21kclVxeC12VEZlMXo4cWJPOTZZTHBFU0FfN296QWRuREtQMFJ1ZjBKUElLR0oyd0RSc1dQNVZzTXkzVTZoUEpNMnJWM2V4SDlmY29LVkRG?oc=5",
+     "published": "2026-12-17T13:32:50+00:00"
+    },
+    {
+     "title": "COMPASS Pathways (CMPS) Jumps 14% on Plan to Donate COMP360 to VA",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXNWYXlGSXl5dnY0WW1YeUMwckpzalJyaC1WcFBLdWNrTjJ0ZHU3X05BQlJOVXNCbDBHWXZreVJ3SHpUeVYyamhNa3J5N2pzdHJDcTBBSnRvajgtWGZUQ0paNU9ycHpaOWhrbThyZ3Z6aXpnUlFMbEZTc2R6VG9GVFVxNDZ4UklHS0JWU1U0UmtqSUlOZHp3WkFCMEkzMzI2VTdn?oc=5",
+     "published": "2026-12-17T18:17:57+00:00"
+    },
+    {
+     "title": "Compass Pathways stock gets Buy reiteration on VA donation plan from BTIG",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXpBSUtPRGZHUUUxM09HUktidWNVY3hRZkQzLVdUMnJQbFdHbUg0QlY5UlFzOVJvVkZTb3RIQVB5NGo1NElRR2hNc0pEZll5elNIWGtfaER6Wm8yZFB2cmlWMi13aEFia1BSamNvVHFnM3ExeHZtcngyRG11b1V1emtrS3lESFU0MHE0VUxjTlA5REM4SVZKSGVuaHVqN2RiSFRkNzQ0YXFnVGF5ZXhOYVFab2NoQ05ESmFVb2hkZlF3SG4tMU1GUHczeENvdw?oc=5",
+     "published": "2026-12-17T17:31:41+00:00"
+    },
+    {
+     "title": "COMPASS Pathways Shares Jump 14% After VA Therapy Donation Plan",
+     "source": "www.tokenpost.com",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tM2xUaUQwZ3NYNXdvVnM3VXBYcU5IbVkwSWZTNF9YNDdsZkpoZlM0SXhrZk52QW1jd0dPLXlYNUx4UHNrOUxpZGtkd3JCUnBkN25hRjJTX1l4QQ?oc=5",
+     "published": "2026-12-17T16:54:16+00:00"
+    },
+    {
+     "title": "COMPASS Pathways gains 14% amid planned VA therapy donation (CMPS)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWNjXzFfT2JKZlZYR0VndXZQMmpVeF9RSGVmVnpRWmpOM1gzdWZCekdzaXRHUlhKT1hDZ201V1lpRi1LQWxHX080OHU3ZUxPYzM0VlJQbmtROF9SZlVGbi1XR2t1Z0RWdVNjSmpuTjlDdE1DalpkdUpJUHlTWjNrUnRFMkVYdWtfb1o4Z01vcy1KV1JKTGl6OW1XLXVpd016cVM4N2M3TQ?oc=5",
+     "published": "2026-12-17T16:48:57+00:00"
+    },
+    {
+     "title": "BTIG maintains Compass Pathways at Buy, keeps price target at $25",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTE4ZTlSWjFYMkRUbXBWTTRRaDZab1l5UktidVBVejRYbGVaOGtSLTZlWEtkd1YzdVB0R1B3eVJPOXExRTdwb2xGa053dnp3X3UwdXJwRExvZnVxbnA1dWRINnlXZ1pMY2pWcVlHLVRLYjVSMTlBTlFlWFMtLTFNUDFqdkNSN3dHVjhqZTYzY1lPYWtsN3NiWHNOb3JJdjJZbGEwVjZxU1lDZDJVc09IeWRwc0xfeXliMzJTUG5QTldFV1U?oc=5",
+     "published": "2026-12-17T16:34:27+00:00"
+    },
+    {
+     "title": "Compass Pathways Plans Free Psychedelic Therapy for Veterans",
+     "source": "BeritaJejaring.co.id",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xYmpicF9lRmdERnNLalk4X2p3N0xSR1ZJenNURUkxU1JlS2o0X2VLbzg0OXdHR1VTNXhqWkxIS01HS3hzVVQwVDdIeHJTZW1DQ1dQTGhrdkxRaHptbHdHeHJjeXZSeGoxMnJUdTFMNjdVRy03NXdyTw?oc=5",
+     "published": "2026-12-17T13:41:09+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "fda",
+    "label": "Biotech / FDA / ensayo",
+    "quality": 0.5,
+    "note": "Muy volátil: puede revertir con fuerza.",
+    "confidence": 0.4
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 10.6,
+    "rvol": 1.6,
+    "catalyst": 15.0,
+    "close": 9.7,
+    "size": 1.0
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -81.83,
+    "ath": 61.69,
+    "ath_date": "2020-12-14",
+    "prior_ath": 61.69,
+    "listed_since": "2020-09-18",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 1,
+    "max": 5,
+    "piotroski": "2/8"
+   }
+  },
+  {
+   "symbol": "MRNA",
+   "name": "Moderna, Inc.",
+   "exchange": "NasdaqGS",
+   "price": 242.05,
+   "day_high": 282.47,
+   "prev_close": 220.83,
+   "change_pct": 9.61,
+   "gap_pct": 18.63,
+   "close_strength": 0.06,
+   "volume": 37615253,
+   "avg_volume": 13855390,
+   "rvol": 2.71,
+   "dollar_volume": 9104771989,
+   "market_cap": 97938505728,
+   "pe": null,
+   "pct_from_52w_high": -14.31,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": 1802439000,
+   "market_time": 1797541201,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 37.3,
+   "news": [
+    {
+     "title": "Moderna (NASDAQ:MRNA) Stock Surges 15% as Promising Cancer Vaccine Trial Results Fuel Investor Optimism",
+     "source": "Stocks Down Under",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JdzNuWWZhTnJ3aHlVWlVNaENPM0g1Mk5sNlJDbzdBbmVXdVU0dEpRUWdWWmVIOURjdk91S0RJWWRPNDhKZlRNMFRCbHhDSFloWDZZNXBCUjdLN05WTjZBR0taMlNSYWd4VVVrQUxROTVsZlJVZGdxWGVB?oc=5",
+     "published": "2026-12-17T20:16:01+00:00"
+    },
+    {
+     "title": "Why Is Moderna Stock Up Today? Shares Jump 14.45% to $252.74 on Bladder Cancer Vaccine Trial Result",
+     "source": "Around Prague",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeElEc0c0ODlORmlwRFVZRVNiV0piaGJWS1FKanNyMnlkVnl4c1hnTkF1bl85cDFaczh5NHVkdzZyNFJNcFlmcFY3a3VKdjF4eGxOLXRxNUpDNjByMGJVb3BkRVE4Rm04Rll3SnM5eHdzY3ZQS1JzRW5MNDFxMHcxX1I2RThaaVljSTlLeFRhM3hBN2FoczVGODFPYU9qS2Z6NjhzYTZGalQtT21Pd1hj?oc=5",
+     "published": "2026-12-17T19:33:32+00:00"
+    },
+    {
+     "title": "Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TMXVHMVdjVXg3MDYwNHUwN1k3UmhjTnY0MFVKZzBueDRPbG9JMTRFYl9Nd1hhYzdjY2FLd20wNWwwYXpNSFJPSk02NF9oTGpGNVF3WDM4SEhFcFVRR0RKX2ptbW8?oc=5",
+     "published": "2026-12-17T21:22:00+00:00"
+    },
+    {
+     "title": "Moderna Shoots 10% Higher On Cancer Vaccine Data; But Analysts Have Questions",
+     "source": "Investor's Business Daily",
+     "link": "https://finance.yahoo.com/m/1be26f13-7249-3b6b-ad8a-9aaa7ca58228/moderna-shoots-10%25-higher-on.html",
+     "published": "2026-12-17T21:16:17+00:00"
+    },
+    {
+     "title": "Why Moderna Soared Today",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWjdMTXBrN1VFY2NKajAyOEhHazZ3QkpoRVlGZkhhTks3X2R4RzYwWjBGZ0Z5dHBPOFJhQW8xUUpaSm1vRmxvenlteFg2cmlWQndrRmduOUlENTFuZ0g4bjBlWVpPZ1J1QWdDclh2c3hVeFNlM1Job0J0cFlLRmpvNmpEOUdNQm9kUmJRZ3p6NEJCWWc?oc=5",
+     "published": "2026-12-17T21:05:20+00:00"
+    },
+    {
+     "title": "Stock Market Today: Dow Soars 900 Points; Micron, Moderna Lead Strong Gainers (Live Coverage)",
+     "source": "Investor's Business Daily",
+     "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-soars.html",
+     "published": "2026-12-17T20:15:14+00:00"
+    },
+    {
+     "title": "Moderna's stock has swung sharply on vaccine news since its 2018 IPO",
+     "source": "qz.com",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ25GZWZtQ25rZkoySjRJTmR0TUt0NU94VzB6akZhb2lubXpyM25fbWRydjBObzJ0aGxqbk5wTy1pWWZXcW1MMGp2Y0JrNF9pVFpGdTRwel9ITmFZbXczZXo5ZDFVT1liNk0wMFNBNnhvS2lCeVVkanhhSDdiWmV5NmZHejFpMXM?oc=5",
+     "published": "2026-12-17T20:11:56+00:00"
+    },
+    {
+     "title": "Moderna retreats as analysts curb expectations for cancer shot in bladder cancer",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTDh3ZHdmSURqbUNfOE4yVmEybG5hT3pPaUI3Q2p5UnlpTU9adUl0N2hfZVRDSVFsR19mLUtRTUI0dEd5UktYZHdZRjBrUnRsWkJEaTd2amxQNDN1R2JrNm9jaVNsd3hEd2tYcDFlNVE3c1hmRTNxSjFoWm1MUGNvWGh1bkM0X1NHSW1yNnJB?oc=5",
+     "published": "2026-12-17T19:29:28+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "fda",
+    "label": "Biotech / FDA / ensayo",
+    "quality": 0.5,
+    "note": "Muy volátil: puede revertir con fuerza.",
+    "confidence": 0.4
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 3.6,
+    "rvol": 8.1,
+    "catalyst": 15.0,
+    "close": 0.6,
+    "size": 10.0
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -51.35,
+    "ath": 497.49,
+    "ath_date": "2021-08-10",
+    "prior_ath": 497.49,
+    "listed_since": "2018-12-07",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 1,
+    "max": 9,
+    "piotroski": "2/9"
+   }
+  },
+  {
+   "symbol": "LSCC",
+   "name": "Lattice Semiconductor Corporation",
+   "exchange": "NasdaqGS",
+   "price": 181.36,
+   "day_high": 184.95,
+   "prev_close": 170.5,
+   "change_pct": 6.37,
+   "gap_pct": 3.12,
+   "close_strength": 0.71,
+   "volume": 6074387,
+   "avg_volume": 3083358,
+   "rvol": 1.97,
+   "dollar_volume": 1101650826,
+   "market_cap": 25794052096,
+   "pe": 585.0322,
+   "pct_from_52w_high": -1.94,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": 1802120400,
+   "market_time": 1797541201,
+   "market_date": "2026-12-17",
+   "market_state": "POST",
+   "score": 35.7,
+   "news": [
+    {
+     "title": "Lattice Semiconductor (LSCC) Jumps 10% to 52-Week High on BofA Upgrade",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRC00aUR6RkhjR0ozWFlSWlM0SC04T2huZ01wSnE5WEFMU01Qc0ZnOG11di1aYjVVc0U1U09zSkJuSEdCWTdXMW80b08xQXlsWlRYczBlZzY5RkVLTE1qNjk3dHFxWnRRTG12T1U0VHpzdzY4VzV4MnhUdklueGl4eTRMSW5vT2ZVYWl2WUZKd3BRX3lyMUUtdWtIZ19yYkNuX2xSQVRuQmg?oc=5",
+     "published": "2026-12-16T21:24:18+00:00"
+    },
+    {
+     "title": "Lattice (LSCC) Surges 8.5%: Is This an Indication of Further Gains?",
+     "source": "Zacks",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/lattice-lscc-surges-8-5-134500370.html",
+     "published": "2026-12-17T13:45:00+00:00"
+    },
+    {
+     "title": "Lattice Semiconductor Corporation (1LSCC.MI) Seasonal returns chart",
+     "source": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hckdpWmhOWUVJWWxmSmU1QUhsRTRDbTdRSFhDemV0NnhXaG9QSU12cUVGQTc5Rl9uRF8zcS1IaXVJU3A4Y044ZGJvSUxFLWlac19RaDljRDFNZlRiYXNaYV92X29QUHc?oc=5",
+     "published": "2026-12-17T07:25:23+00:00"
+    },
+    {
+     "title": "Lattice Semiconductor stock: Needham lifts target to $175",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzJuS3lKRG43c194NXFJVlFrQmRuNGpVMkc5bm9YYm1TNWZYb054ZzdtNUlkRUxlRUszMVUzbk54aFVwZjBJeHpWYmQxZlJGQk51ZzFWeTRlR2w0c1pmVlJGZGpMcmtyY093anRnTUFWTEIyLTk2cUlHdFYyR2J5dkhkR29BdEl1YzhmQnVIYW1ObE5FMFg3c1h5bXJldk1OM0wxb21OYjluVkRHWWNGSFZtOV8?oc=5",
+     "published": "2026-12-17T02:50:02+00:00"
+    },
+    {
+     "title": "This Unsung Semiconductor Stock Keeps Rallying Higher While the Market Falls",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYXQ4NG9WYjRFdFY2WXQ5bGM3VXNPMDJrUFBOR0l3UWZmWmd5SEhDcDltcWxISXl2WmM3QlpabFhHOHNWTTg5SjhWZ3k2azRLQ1c5WEhyMjFfNnVwRDhuejdXcmJmZFFSRHpjdmtRZW5nMXI5cnhRcHlnaUZCTERtS3lDb2pyeGZmZ3B0YUlUSFNqN3l4UHhRYnhWeTFTQndxMm1taTVXT1hOZDRGS0FjNTJTRUNMTjJacTVZQVBfZ04wYjdKeXB0dkFsaWIzMWVCT3E1MDN2WnNHeTNNMllVR00yV1FsNnRia0hlcmtOZjViNzdPX2c?oc=5",
+     "published": "2026-12-17T02:15:46+00:00"
+    },
+    {
+     "title": "Lattice Semiconductor Corporati (LSCC) Stock Forecasts",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORzR0dVJCWXRIcDhsaXJ0bmhxSXB6dExBUnlvVzhGZmM5N080b0YtaDBBZVRZVFZ3NmpUcWVoX1NKUmVDd1NfS3hNaGFjY1ZaaU5oampnWFVickF0b2ttQXFXa20xTjZldXJGRzVLSDZjSXZDZXZoY1Q2VG1kWnV6bGVFMzVfbGdTWWRQMTJzTFRxMGs?oc=5",
+     "published": "2026-12-17T00:21:51+00:00"
+    },
+    {
+     "title": "Lattice Semiconductor Revenue More Than Doubles on FPGA Demand",
+     "source": "TOKENPOST",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHZXIyQ3Z2Qm1sR1l6bnhCaFd6Y25wTGRZN0RKX29PNlB3SWNhb0x6VTI0dmNxTUl4ZzU1NzBCY21yTjlZZmxuYmZpdU1aVHNORHUzSE0wbFA?oc=5",
+     "published": "2026-12-16T20:43:16+00:00"
+    },
+    {
+     "title": "Lattice Semiconductor’s revenue more than doubl...",
+     "source": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdkV2bDU4X3pQUmV0TUVuMkg0T2xGYlk2UGMteEdFUXM2b1dEZFhSUFpKTEpuaVFlUnBUUFpLcmVyYVBnb1FNRmVIRU1xQkhiSmxwV3FZbzVRb1RpTnBqWEZsMTRpWjhseXlUU0hfM1lVakZoVnRLd1J1NDhGUnJCQzc5OWJlXzg1Z3BUaVpaV3B5ejk3STdEVjR1NnB4SXM3M1E?oc=5",
+     "published": "2026-12-16T20:34:30+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "analyst",
+    "label": "Mejora de analista",
+    "quality": 0.6,
+    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
+    "confidence": 0.2
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 0.4,
+    "rvol": 3.1,
+    "catalyst": 18.0,
+    "close": 7.1,
+    "size": 7.1
+   },
+   "appearance": {
+    "count": 4,
+    "previous": [
+     "2026-12-16",
+     "2026-12-11",
+     "2026-12-03"
+    ],
+    "window": 10
+   },
+   "ath": {
+    "status": "new_ath",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -1.94,
+    "ath": 184.95,
+    "ath_date": "2026-12-17",
+    "prior_ath": 173.06,
+    "listed_since": "1989-11-09",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "B",
+    "points": 5,
+    "max": 9,
+    "piotroski": "6/9"
+   }
+  }
+ ],
+ "holding_up": {
+  "tracked": 80,
+  "items": [
+   {
+    "symbol": "BLSH",
+    "name": "Bullish",
+    "picked_on": "2026-12-07",
+    "picked_price": 19.98,
+    "price": 24.03,
+    "change_since_pct": 20.27,
+    "from_peak_pct": 0.0,
+    "sessions_since": 8,
+    "last_rvol": 0.83,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "FRNM",
+    "name": "Freenome, Inc.",
+    "picked_on": "2026-12-10",
+    "picked_price": 9.31,
+    "price": 11.16,
+    "change_since_pct": 19.87,
+    "from_peak_pct": 0.0,
+    "sessions_since": 5,
+    "last_rvol": 2.34,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "BRVE",
+    "name": "Braveheart Bio, Inc.",
+    "picked_on": "2026-12-14",
+    "picked_price": 34.26,
+    "price": 39.92,
+    "change_since_pct": 16.52,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 0.99,
+    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "appearances": 1
+   },
+   {
+    "symbol": "MU",
+    "name": "Micron Technology, Inc.",
+    "picked_on": "2026-12-09",
+    "picked_price": 739.08,
+    "price": 859.81,
+    "change_since_pct": 16.34,
+    "from_peak_pct": 0.0,
+    "sessions_since": 6,
+    "last_rvol": 1.14,
+    "catalyst_label": "Financiación / recompra",
+    "appearances": 2
+   },
+   {
+    "symbol": "ABSI",
+    "name": "Absci Corporation",
+    "picked_on": "2026-12-16",
+    "picked_price": 7.87,
+    "price": 8.88,
+    "change_since_pct": 12.83,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.71,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "FFIV",
+    "name": "F5, Inc.",
+    "picked_on": "2026-12-03",
+    "picked_price": 391.9,
+    "price": 441.85,
+    "change_since_pct": 12.75,
+    "from_peak_pct": 0.0,
+    "sessions_since": 10,
+    "last_rvol": 1.19,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "PSQL",
+    "name": "Pasqal Holding SA",
+    "picked_on": "2026-12-14",
+    "picked_price": 6.24,
+    "price": 7.0,
+    "change_since_pct": 12.18,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 1.59,
+    "catalyst_label": "Contrato / alianza",
+    "appearances": 1
+   },
+   {
+    "symbol": "FRHC",
+    "name": "Freedom Holdings Corp.",
+    "picked_on": "2026-12-08",
+    "picked_price": 172.6,
+    "price": 192.8,
+    "change_since_pct": 11.7,
+    "from_peak_pct": 0.0,
+    "sessions_since": 7,
+    "last_rvol": 0.97,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 2
+   },
+   {
+    "symbol": "ICHR",
+    "name": "Ichor Holdings, Ltd.",
+    "picked_on": "2026-12-16",
+    "picked_price": 29.51,
+    "price": 32.85,
+    "change_since_pct": 11.32,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 2.04,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 350.8,
+    "price": 389.05,
+    "change_since_pct": 10.9,
+    "from_peak_pct": 0.0,
+    "sessions_since": 4,
+    "last_rvol": 1.22,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "RBLX",
+    "name": "Roblox Corporation",
+    "picked_on": "2026-12-07",
+    "picked_price": 64.5,
+    "price": 71.48,
+    "change_since_pct": 10.82,
+    "from_peak_pct": -0.24,
+    "sessions_since": 8,
+    "last_rvol": 0.81,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "ORCL",
+    "name": "Oracle Corporation",
+    "picked_on": "2026-12-15",
+    "picked_price": 108.32,
+    "price": 120.01,
+    "change_since_pct": 10.79,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.1,
+    "catalyst_label": "Contrato / alianza",
+    "appearances": 1
+   },
+   {
+    "symbol": "LIFE",
+    "name": "Ethos Technologies Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 38.32,
+    "price": 42.19,
+    "change_since_pct": 10.1,
+    "from_peak_pct": 0.0,
+    "sessions_since": 4,
+    "last_rvol": 1.24,
+    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "appearances": 1
+   },
+   {
+    "symbol": "AD",
+    "name": "Array Digital Infrastructure, Inc.",
+    "picked_on": "2026-12-07",
+    "picked_price": 34.14,
+    "price": 37.41,
+    "change_since_pct": 9.58,
+    "from_peak_pct": 0.0,
+    "sessions_since": 8,
+    "last_rvol": 1.41,
+    "catalyst_label": "OPA / la compran",
+    "appearances": 1
+   },
+   {
+    "symbol": "IQMX",
+    "name": "IQM Quantum Computers Oyj",
+    "picked_on": "2026-12-15",
+    "picked_price": 12.3,
+    "price": 13.43,
+    "change_since_pct": 9.19,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.57,
+    "catalyst_label": "Contrato / alianza",
+    "appearances": 2
+   },
+   {
+    "symbol": "SKYD",
+    "name": "Skydance Corporation",
+    "picked_on": "2026-12-14",
+    "picked_price": 7.74,
+    "price": 8.45,
+    "change_since_pct": 9.17,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 2.36,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "CRTO",
+    "name": "Criteo S.A.",
+    "picked_on": "2026-12-08",
+    "picked_price": 24.3,
+    "price": 26.47,
+    "change_since_pct": 8.93,
+    "from_peak_pct": -0.19,
+    "sessions_since": 7,
+    "last_rvol": 1.07,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 2
+   },
+   {
+    "symbol": "LMND",
+    "name": "Lemonade, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 37.81,
+    "price": 40.91,
+    "change_since_pct": 8.2,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 0.83,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "DDOG",
+    "name": "Datadog, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 187.03,
+    "price": 201.23,
+    "change_since_pct": 7.59,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 0.9,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "RLAY",
+    "name": "Relay Therapeutics, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 22.81,
+    "price": 24.5,
+    "change_since_pct": 7.41,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.56,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "JBL",
+    "name": "Jabil Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 287.42,
+    "price": 308.0,
+    "change_since_pct": 7.16,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 2.26,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "NET",
+    "name": "Cloudflare, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 343.54,
+    "price": 366.05,
+    "change_since_pct": 6.55,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 0.76,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "LSCC",
+    "name": "Lattice Semiconductor Corporation",
+    "picked_on": "2026-12-16",
+    "picked_price": 170.5,
+    "price": 181.36,
+    "change_since_pct": 6.37,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.35,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 3
+   },
+   {
+    "symbol": "XENE",
+    "name": "Xenon Pharmaceuticals Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 52.86,
+    "price": 56.17,
+    "change_since_pct": 6.26,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 2.13,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "DMRA",
+    "name": "Damora Therapeutics, Inc.",
+    "picked_on": "2026-12-14",
+    "picked_price": 31.98,
+    "price": 33.96,
+    "change_since_pct": 6.19,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 4.13,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "EXK",
+    "name": "Endeavour Silver Corp.",
+    "picked_on": "2026-12-16",
+    "picked_price": 7.79,
+    "price": 8.26,
+    "change_since_pct": 6.03,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 2.11,
+    "catalyst_label": "OPA / la compran",
+    "appearances": 1
+   },
+   {
+    "symbol": "VSXY",
+    "name": "Victorias Secret & Co.",
+    "picked_on": "2026-12-04",
+    "picked_price": 75.92,
+    "price": 79.79,
+    "change_since_pct": 5.1,
+    "from_peak_pct": -2.41,
+    "sessions_since": 9,
+    "last_rvol": 0.52,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "DNTH",
+    "name": "Dianthus Therapeutics, Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 100.71,
+    "price": 105.11,
+    "change_since_pct": 4.37,
+    "from_peak_pct": 0.0,
+    "sessions_since": 4,
+    "last_rvol": 0.52,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 2
+   },
+   {
+    "symbol": "PL",
+    "name": "Planet Labs PBC",
+    "picked_on": "2026-12-09",
+    "picked_price": 11.82,
+    "price": 12.29,
+    "change_since_pct": 3.98,
+    "from_peak_pct": -0.57,
+    "sessions_since": 6,
+    "last_rvol": 1.56,
+    "catalyst_label": "Contrato / alianza",
+    "appearances": 1
+   },
+   {
+    "symbol": "APP",
+    "name": "AppLovin Corporation",
+    "picked_on": "2026-12-08",
+    "picked_price": 433.38,
+    "price": 450.08,
+    "change_since_pct": 3.85,
+    "from_peak_pct": 0.0,
+    "sessions_since": 7,
+    "last_rvol": 0.81,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "QNT",
+    "name": "Quantinuum Inc.",
+    "picked_on": "2026-12-03",
+    "picked_price": 56.15,
+    "price": 58.24,
+    "change_since_pct": 3.72,
+    "from_peak_pct": 0.0,
+    "sessions_since": 10,
+    "last_rvol": 0.71,
+    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "appearances": 2
+   },
+   {
+    "symbol": "SNPS",
+    "name": "Synopsys, Inc.",
+    "picked_on": "2026-12-09",
+    "picked_price": 457.33,
+    "price": 474.32,
+    "change_since_pct": 3.72,
+    "from_peak_pct": 0.0,
+    "sessions_since": 6,
+    "last_rvol": 0.85,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "AFRM",
+    "name": "Affirm Holdings, Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 66.17,
+    "price": 68.5,
+    "change_since_pct": 3.52,
+    "from_peak_pct": 0.0,
+    "sessions_since": 4,
+    "last_rvol": 0.92,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "SHOP",
+    "name": "Shopify Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 161.28,
+    "price": 166.63,
+    "change_since_pct": 3.32,
+    "from_peak_pct": -1.12,
+    "sessions_since": 4,
+    "last_rvol": 1.96,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "XPEV",
+    "name": "XPeng Inc.",
+    "picked_on": "2026-12-10",
+    "picked_price": 8.54,
+    "price": 8.82,
+    "change_since_pct": 3.28,
+    "from_peak_pct": -4.34,
+    "sessions_since": 5,
+    "last_rvol": 0.88,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "VAC",
+    "name": "Marriott Vacations Worldwide Corporation",
+    "picked_on": "2026-12-09",
+    "picked_price": 120.66,
+    "price": 124.05,
+    "change_since_pct": 2.81,
+    "from_peak_pct": -2.6,
+    "sessions_since": 6,
+    "last_rvol": 1.01,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "ABVX",
+    "name": "ABIVAX Société Anonyme",
+    "picked_on": "2026-12-15",
+    "picked_price": 77.31,
+    "price": 79.27,
+    "change_since_pct": 2.54,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 0.5,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "BBNX",
+    "name": "Beta Bionics, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 24.18,
+    "price": 24.68,
+    "change_since_pct": 2.07,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 0.8,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "OCUL",
+    "name": "Ocular Therapeutix, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 5.69,
+    "price": 5.79,
+    "change_since_pct": 1.76,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.55,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "RPD",
+    "name": "Rapid7, Inc.",
+    "picked_on": "2026-12-14",
+    "picked_price": 18.62,
+    "price": 18.94,
+    "change_since_pct": 1.72,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 1.17,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "TRMB",
+    "name": "Trimble Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 55.48,
+    "price": 56.38,
+    "change_since_pct": 1.63,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.92,
+    "catalyst_label": "Contrato / alianza",
+    "appearances": 1
+   },
+   {
+    "symbol": "ALKS",
+    "name": "Alkermes plc",
+    "picked_on": "2026-12-16",
+    "picked_price": 67.91,
+    "price": 69.01,
+    "change_since_pct": 1.62,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.53,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "WOR",
+    "name": "Worthington Enterprises, Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 64.95,
+    "price": 65.98,
+    "change_since_pct": 1.59,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.75,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "MANE",
+    "name": "Veradermics, Incorporated",
+    "picked_on": "2026-12-15",
+    "picked_price": 147.17,
+    "price": 148.83,
+    "change_since_pct": 1.13,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.21,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "MOD",
+    "name": "Modexus Solutions, Inc.",
+    "picked_on": "2026-12-09",
+    "picked_price": 251.0,
+    "price": 253.21,
+    "change_since_pct": 0.88,
+    "from_peak_pct": 0.0,
+    "sessions_since": 6,
+    "last_rvol": 0.42,
+    "catalyst_label": "OPA / la compran",
+    "appearances": 2
+   },
+   {
+    "symbol": "RBRK",
+    "name": "Rubrik, Inc.",
+    "picked_on": "2026-12-03",
+    "picked_price": 118.74,
+    "price": 119.68,
+    "change_since_pct": 0.79,
+    "from_peak_pct": -2.42,
+    "sessions_since": 10,
+    "last_rvol": 0.72,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "MBX",
+    "name": "MBX Biosciences, Inc.",
+    "picked_on": "2026-12-09",
+    "picked_price": 80.38,
+    "price": 80.82,
+    "change_since_pct": 0.55,
+    "from_peak_pct": -3.2,
+    "sessions_since": 6,
+    "last_rvol": 0.89,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "S",
+    "name": "SentinelOne, Inc.",
+    "picked_on": "2026-12-04",
+    "picked_price": 31.89,
+    "price": 32.06,
+    "change_since_pct": 0.53,
+    "from_peak_pct": -4.81,
+    "sessions_since": 9,
+    "last_rvol": 0.68,
+    "catalyst_label": "Resultados + mejora de previsiones",
+    "appearances": 1
+   }
+  ],
+  "window": 10
+ }
+}
