@@ -103,6 +103,57 @@ function labLoadFromUrl() {
   try { return { ...LAB_DEFAULT, ...JSON.parse(decodeURIComponent(m[1])) }; } catch { return { ...LAB_DEFAULT }; }
 }
 
+/* ---------- Pasar las reglas guardadas a otro dispositivo ----------
+   Se guardan en cada navegador (localStorage): el móvil y el PC no las comparten. El enlace
+   #reglas=... lleva las 3 ranuras (nombre, regla, fecha de guardado y resultado al guardarla) y,
+   al abrirlo en el otro dispositivo, pide confirmación y las copia tal cual. */
+function labExportLink() {
+  const slots = labSlots().map((x) => x && { name: x.name, rule: x.rule, savedAt: x.savedAt, stats: x.stats });
+  return location.origin + location.pathname + "#reglas=" + encodeURIComponent(JSON.stringify(slots));
+}
+
+async function labExportSlots() {
+  const url = labExportLink(), box = $("#lab-export-box");
+  let how = "";
+  if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+    try { await navigator.share({ title: "Mis reglas del Radar de Subidas", url }); how = "Enlace enviado."; }
+    catch { /* cancelado: se muestra igualmente para copiarlo */ }
+  }
+  if (!how) {
+    try { await navigator.clipboard.writeText(url); how = "✅ Enlace copiado."; } catch { how = "Copia este enlace:"; }
+  }
+  box.innerHTML = `<p class="small"><b>${how}</b> Envíatelo (WhatsApp, correo…) y ábrelo en el otro dispositivo:
+    te preguntará si quieres sustituir sus reglas por estas. Si cambias una regla más adelante, vuelve a pasarlo.</p>
+    <input type="text" readonly class="export-link" value="${esc(url)}">`;
+  box.hidden = false;
+  const inp = box.querySelector("input");
+  inp.addEventListener("focus", () => inp.select());
+}
+
+function labImportFromLink() {
+  const m = location.hash.match(/^#reglas=(.+)$/);
+  if (!m) return;
+  history.replaceState(null, "", location.pathname + location.search + "#lab");
+  let raw;
+  try { raw = JSON.parse(decodeURIComponent(m[1])); } catch { raw = null; }
+  const ok = (x) => x && typeof x === "object" && x.rule && typeof x.rule === "object" && typeof x.savedAt === "string";
+  if (!Array.isArray(raw) || !raw.some(ok)) { alert("El enlace de reglas no es válido (¿se copió entero?)."); return; }
+  const slots = Array.from({ length: SLOTS }, (_, i) => {
+    const x = raw[i];
+    if (!ok(x)) return null;
+    const rule = { ...x.rule };
+    return { name: String(x.name || `Regla ${i + 1}`).slice(0, 40), rule, desc: labDescribe({ ...LAB_DEFAULT, ...rule }),
+      savedAt: x.savedAt, stats: x.stats || null };
+  });
+  const list = (arr) => arr.map((x, i) => (x ? `⭐${i + 1} ${x.name}` : `⭐${i + 1} (vacío)`)).join("\n");
+  const mine = labSlots();
+  const msg = `¿Copiar estas reglas en este dispositivo?\n\n${list(slots)}\n\n` +
+    (mine.some(Boolean) ? `Sustituyen a las que tienes aquí ahora:\n${list(mine)}` : "Aquí no tienes ninguna guardada.");
+  if (!confirm(msg)) return;
+  alert(labWriteSlots(slots) ? "✅ Reglas copiadas. Las tarjetas del Top ya las marcan." :
+    "Tu navegador no permite guardar datos en esta página (¿modo privado?).");
+}
+
 /* ---------- Filtro y simulación ---------- */
 
 function labFilter(p, r) {
@@ -630,7 +681,9 @@ function labSlotsHtml(r) {
   return `<section class="lab-slots">
     <div class="slots-head"><b>Tus reglas guardadas</b> <span class="dim">(hasta 3, en este navegador). Cada día, las tarjetas del Top marcan las acciones que cumplen cada una.</span>
       <label class="slot-name">Nombre al guardar <input type="text" id="lab-slot-name" maxlength="40" placeholder="p. ej. Resultados fuertes"></label></div>
-    <div class="slot-grid">${cards}</div></section>`;
+    <div class="slot-grid">${cards}</div>
+    ${slots.some(Boolean) ? `<div class="slot-export"><button type="button" data-slot-export="1">📲 Pasar mis reglas a otro dispositivo</button>
+      <div id="lab-export-box" hidden></div></div>` : ""}</section>`;
 }
 
 function labRender() {
@@ -717,6 +770,8 @@ function labResultsClick(e) {
     labRender();
   } else if (d.slotLoad != null) {
     labRuleToForm({ ...LAB_DEFAULT, ...labSlots()[+d.slotLoad].rule }); labRender();
+  } else if (d.slotExport != null) {
+    labExportSlots();
   } else if (d.slotClear != null) {
     const slots = labSlots();
     if (confirm(`¿Quitar la regla ⭐${+d.slotClear + 1} "${slots[+d.slotClear].name}"? Se pierde su seguimiento con datos nuevos.`)) {
@@ -909,5 +964,6 @@ async function loadLab() {
   labRender();
 }
 
+labImportFromLink();
 // Un enlace con una regla guardada (#lab=...) abre directamente el Laboratorio
 if (location.hash.startsWith("#lab")) document.querySelector('.tabs button[data-tab="lab"]').click();

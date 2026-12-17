@@ -334,3 +334,6 @@ tr:last-child td { border-bottom: 0; }
 .order-calc .calc-in { width: 96px; background: var(--panel-2); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 4px 6px; font: inherit; font-size: 14px; }
 .order-calc .calc-out { color: var(--muted); }
 .order-calc .calc-out b { font-size: 14px; }
+
+.slot-export { margin-top: .6rem; }
+.slot-export .export-link { width: 100%; font-size: .8rem; padding: .35rem; margin-top: .3rem; }
