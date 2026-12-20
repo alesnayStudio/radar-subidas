@@ -1028,7 +1028,8 @@
     "points": 2,
     "max": 9,
     "piotroski": "2/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "AGRO",

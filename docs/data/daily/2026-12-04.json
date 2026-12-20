@@ -208,8 +208,20 @@
    "market_time": 1796418001,
    "market_date": "2026-12-04",
    "market_state": "POSTPOST",
-   "score": 50.4,
+   "score": 57.9,
    "news": [
+    {
+     "title": "Docusign 4Q 2026: Revenue $896.91M, EPS $0.57 — 10-Q Summary",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLThyRnpIbjJHVjhtdDNNbTZPaXhrVWxWMEtGNWdPRXJKLXFQYVRWQm9XcVVHYUY0eFhiRzBzVzJ3UGxiamNKNE5RSDI5TVFsSl9DUWt2VXVLNDhURXZZYkRwYmZTeUN5S1pESXN5aXYwbjRnZ0hZYkUzR2V6RUhjZnZ6MVdrNlBhRWJLbW1NTzVWT0U3a2NOWlFwLU11TWFPT04ydURUZ240T1dBT015Zi0wb0ltS1E?oc=5",
+     "published": "2026-12-04T21:11:00+00:00"
+    },
+    {
+     "title": "Quarterly revenue rose 10% at Docusign (DOCU), and net income climbed too.",
+     "source": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONUp2RzlUeWMxZHd6a0NvamI2dG5sb0dWV2didlFCa0dxd3NTU0VncUg2U3JlcC03TWxSV1RPV2RiVWMxNm1kZWpJbUdfY1BvS1oxblRMTmxoODdlaHUxZzBnYUZfVG9hQnUwSk45R1gxaEhVbUkwd08zR24zNG9KU3BxcnRBbW5PMGcycFpXVDN0T2VkbG9MVHpyUjZyTWF0TUFVVFBJU0s?oc=5",
+     "published": "2026-12-04T21:09:14+00:00"
+    },
     {
      "title": "Docusign’s AI Reads Signed Contracts to Find Missed Savings",
      "source": "PYMNTS.com",
@@ -245,32 +257,20 @@
      "source": "Quantisnow",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13M0Y4SkFPTkxTWDFQX0QwM2U3ajhFRDRWT0I2OE01MHFVY2ptZVllb1NwdDg1RDd2S1FMVDRMTHVzTDFFWmd3OElCT2J1VzdKSXRwWmlId1F6SkhuZWg0dGhIZ2k0OXhMNlpkbWR1amFhRUQ0eG1LRU1TSjl3d1U?oc=5",
      "published": "2026-12-04T21:14:27+00:00"
-    },
-    {
-     "title": "Docusign 4Q 2026: Revenue $896.91M, EPS $0.57 — 10-Q Summary",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLThyRnpIbjJHVjhtdDNNbTZPaXhrVWxWMEtGNWdPRXJKLXFQYVRWQm9XcVVHYUY0eFhiRzBzVzJ3UGxiamNKNE5RSDI5TVFsSl9DUWt2VXVLNDhURXZZYkRwYmZTeUN5S1pESXN5aXYwbjRnZ0hZYkUzR2V6RUhjZnZ6MVdrNlBhRWJLbW1NTzVWT0U3a2NOWlFwLU11TWFPT04ydURUZ240T1dBT015Zi0wb0ltS1E?oc=5",
-     "published": "2026-12-04T21:11:00+00:00"
-    },
-    {
-     "title": "Quarterly revenue rose 10% at Docusign (DOCU), and net income climbed too.",
-     "source": "Stock Titan",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONUp2RzlUeWMxZHd6a0NvamI2dG5sb0dWV2didlFCa0dxd3NTU0VncUg2U3JlcC03TWxSV1RPV2RiVWMxNm1kZWpJbUdfY1BvS1oxblRMTmxoODdlaHUxZzBnYUZfVG9hQnUwSk45R1gxaEhVbUkwd08zR24zNG9KU3BxcnRBbW5PMGcycFpXVDN0T2VkbG9MVHpyUjZyTWF0TUFVVFBJU0s?oc=5",
-     "published": "2026-12-04T21:09:14+00:00"
     }
    ],
    "catalyst": {
-    "type": "contract",
-    "label": "Contrato / alianza",
-    "quality": 0.6,
-    "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
-    "confidence": 0.3
+    "type": "earnings",
+    "label": "Resultados trimestrales",
+    "quality": 0.85,
+    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
+    "confidence": 1.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 9.1,
     "rvol": 14.3,
-    "catalyst": 18.0,
+    "catalyst": 25.5,
     "close": 2.9,
     "size": 6.1
    },
@@ -295,7 +295,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": "2026-12-03T16:00:00-05:00"
   },
   {
    "symbol": "FTNT",
@@ -409,7 +410,8 @@
     "points": 8,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "VSXY",
@@ -521,7 +523,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "ATRC",
@@ -633,7 +636,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "WLTH",
@@ -858,7 +862,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "TYRA",
@@ -970,7 +975,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "2/8"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

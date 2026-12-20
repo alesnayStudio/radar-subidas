@@ -182,7 +182,8 @@
     "points": 1,
     "max": 9,
     "piotroski": "3/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "IRWD",
@@ -407,7 +408,8 @@
     "points": 8,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "LFTO",
@@ -519,7 +521,8 @@
     "points": 5,
     "max": 8,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "GTLB",
@@ -544,8 +547,14 @@
    "market_time": 1796230548,
    "market_date": "2026-12-02",
    "market_state": "POST",
-   "score": 61.5,
+   "score": 69.0,
    "news": [
+    {
+     "title": "GitLab ramps up revenue and ARR growth in Q3, while analysts await sustainability",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHgyVEd0dDEyRXJKbWdJTFJFUFlPRWYtTGpkc2J5U3E2X0xxbmJDRTdyZjVoSXJaYldNbUZJMW9sUHd5X2VrQll3WmkxY29sWkZtUEV6ZlhMWFdSRzQxM3JJV05tanFrTXdkcWktQmxQcEdpOHZRSTJWVkYxNDl0WmY5ODJQOUItTkkxQk11dnlja19obmtRUVFXNjN2VmtVYzZieFozVHFHT2FERUdoVXphME5jM2NHWXc?oc=5",
+     "published": "2026-12-02T16:09:32+00:00"
+    },
     {
      "title": "GitLab (NASDAQ:GTLB) Price Target Raised to $59.00",
      "source": "MarketBeat",
@@ -563,12 +572,6 @@
      "source": "Investing.com UK",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDQxbU1YSUN5eEYybHVYcGxEc0ItSjRaVnBJc3dndkZIQjhwZlk0NHpFM3NlUVdvZHIzQWtpMVZWSndDUnktMi1tMjZaQ0pZUnZyV2EtdU1URzJZUk5vSTR5N2FTbV84NmVYWmlzNmtlb2ZrNFB0c2huOGFmZTVka2FBTG93NndhQlFSaXg5ODYtTjZqQVhLV0owRFQ2TE1yLWVIVmZoLVV4VTdsU1k3cU9EUGZqN19hUkhEYU9uQzZGeTI1QXJzeEdUTXVUMDZMUWptdFhpdDdhNHM?oc=5",
      "published": "2026-12-02T16:14:00+00:00"
-    },
-    {
-     "title": "GitLab ramps up revenue and ARR growth in Q3, while analysts await sustainability",
-     "source": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHgyVEd0dDEyRXJKbWdJTFJFUFlPRWYtTGpkc2J5U3E2X0xxbmJDRTdyZjVoSXJaYldNbUZJMW9sUHd5X2VrQll3WmkxY29sWkZtUEV6ZlhMWFdSRzQxM3JJV05tanFrTXdkcWktQmxQcEdpOHZRSTJWVkYxNDl0WmY5ODJQOUItTkkxQk11dnlja19obmtRUVFXNjN2VmtVYzZieFozVHFHT2FERUdoVXphME5jM2NHWXc?oc=5",
-     "published": "2026-12-02T16:09:32+00:00"
     },
     {
      "title": "GTLB Stock Set For Biggest Single-Day Gain In Over Two Years — Wall Street Weighs Growth, Margin Risks",
@@ -596,17 +599,17 @@
     }
    ],
    "catalyst": {
-    "type": "analyst",
-    "label": "Mejora de analista",
-    "quality": 0.6,
-    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.6
+    "type": "earnings",
+    "label": "Resultados trimestrales",
+    "quality": 0.85,
+    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
+    "confidence": 0.8
    },
    "earnings_event": null,
    "score_parts": {
     "move": 6.9,
     "rvol": 27.1,
-    "catalyst": 18.0,
+    "catalyst": 25.5,
     "close": 4.8,
     "size": 4.7
    },
@@ -631,7 +634,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": "2026-12-01T16:00:00-05:00"
   },
   {
    "symbol": "SMMT",
@@ -745,7 +749,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "2/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "BOX",
@@ -1083,7 +1088,8 @@
     "points": 1,
     "max": 8,
     "piotroski": "4/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "MWH",
@@ -1195,7 +1201,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "9/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

@@ -63,7 +63,7 @@ PATTERNS = {
     "earnings_guidance": r"(raise[sd]?|lifts?|boosts?|hikes?|ups|upgrade[sd]?|increases?|upbeat|strong|above-consensus)\s+(its\s+)?([\w-]+\s+){0,2}(guidance|outlook|forecast)",  # "raises 2027 EBITDA outlook"
     "earnings": r"\bearnings\b|\bresults\b|\bquarterly\b|\bq[1-4]\b|\beps\b|\bbeats?\b|tops?\s+(estimates|expectations|forecasts)|same-store sales|(revenue|sales|profit)s?\s+(beat|jump|surge|soar|rise|top|climb)",
     # Objetivo de una OPA (la compran a ella): sube hasta el precio ofrecido y se queda ahí
-    "takeover": r"take[- ]private|go(ing|es)? private|to be (acquired|bought)|agrees? to be (acquired|bought)|acquired by|buyout (offer|deal|bid)|takeover (bid|offer)|tender offer|receives? .{0,30}(offer|bid|proposal)|explor\w+ (a )?sale"
+    "takeover": r"take[- ]private|go(ing|es)? private|to be (acquired|bought)|agrees? to be (acquired|bought)|acquired by|buyout (offer|deal|bid)|takeover (bid|offer)|tender offer|receives? .{0,30}(offer|bid|proposal)|explor\w+ (a )?sale|(reinstat|restart|resum)\w* .{0,15}sale process"
                 # "DoorDash Takeover Talks", "CD&R, GTCR Weigh Record-Scale Buyout", "Unlikely Buyout Offer"
                 r"|(takeover|acquisition|buyout|merger|sale) talks|(takeover|buyout) (interest|approach|proposal)"
                 r"|(weigh|explor|consider)\w* .{0,25}(buyout|takeover|take-private|sale of)|take-private bid|buyout offer"
@@ -72,12 +72,16 @@ PATTERNS = {
     # Ella compra a otra o se fusiona
     "acquisition": r"\bacquires?\b|\bto acquire\b|acquisition of|\bmerger\b|\bmerge\b|\bto buy\b|\bbuys\b",
     "capital": r"refinanc|credit (facilit|agreement)|amend\w* .{0,20}credit|term loan|\bbuyback\b|repurchase|special dividend|debt (deal|reduction|paydown)",
-    "fda": r"\bfda\b|approv(al|es|ed)|phase\s*(1|2|3|i{1,3})\b|\btrial\b|clinical|topline|breakthrough therapy|\bema\b",
+    "fda": r"\bfda\b|approv(al|es|ed)|phase\s*(1|2|3|i{1,3})\b|\btrial\b|clinical|topline|breakthrough therapy|\bema\b"
+           # "Shares Gain 15% on Psoriasis Data"
+           r"|\b(psoriasis|cancer|tumou?r|leukemia|lymphoma|obesity|depression|alzheimer\S*|hair-loss|asthma|eczema)\b.{0,20}\bdata\b",
     "analyst": r"\bupgrad(?!\w* (their |its )?(servers|systems|devices|hardware|infrastructure|networks?|pcs?|fleet)\b)|price target (raise|hike|boost)|raises? (price )?target|initiat\w* (coverage|at)|overweight|outperform|buy rating|bullish (call|on)|top (\d{4} )?picks?\b"
                # "Morgan Stanley Call Sends TeraWulf Stock Surging", "Goldman says ... mispriced"
                r"|\b(morgan stanley|goldman|jpmorgan|j\.?p\.? ?morgan|bank of america|bofa|citi(group)?|ubs|barclays|wells fargo|jefferies|bernstein|deutsche bank|evercore|piper sandler|raymond james|mizuho|btig|needham|wedbush|oppenheimer|cantor|truist|stifel|hsbc|kepler)\b.{0,40}\b(call|says|sees|names|picks|bullish|upgrade)",
-    "contract": r"contract|partnership|partners with|(?<!credit )agreement|collaborat|awarded|\border\b|deal with|selected (by|as)",
-    "corporate": r"spin-?off|completes? (the )?separation|separation from|begins (trading|operations) as|\bipo\b|trading debut|debut|added to (the )?(s&p|nasdaq|russell)|join(s|ing)? (the )?(s&p|nasdaq-100|russell)|index (inclusion|addition)",
+    "contract": r"contract|partnership|partners with|(?<!credit )agreement(?! to sell)|collaborat|awarded|\border\b|deal with|selected (by|as)",
+    "corporate": r"spin-?off|completes? (the )?separation|separation from|begins (trading|operations) as|\bipo\b|trading debut|debut|added to (the )?(s&p|nasdaq|russell)|join(s|ing)? (the )?(s&p|nasdaq-100|russell)|index (inclusion|addition)"
+                 r"|(smallcap 600|midcap 400|s&p 500|nasdaq-100) (addition|entry|inclusion|debut)"
+                 r"|\b(to sell|sells|selling|sale of)\b.{0,60}\b(segment|division|business|unit)\b",
     "sector": r"sector|(ai|tech|chip|memory|hardware|semiconductor|neocloud|crypto|bank|energy|solar)\w*\s+(\w+\s+)?(rally|rebound|trade|selloff)\b|(market|broad|broader) rally|(lifts?|sparks?|ignites?|boosts?)\s+(\w+\s+){0,2}(stocks|shares|trade|rally)\b|stocks (are )?(rall|surg|jump|soar|ris)\w*|peers|industry|rate cut|tariff|\bfed\b|broader|\brival\b|next (takeover )?target|sympathy",
 }
 
@@ -243,6 +247,14 @@ def classify_full(r: dict, company: list[re.Pattern] | None) -> dict:
             earnings_timing(r["earnings_ts"], r["market_date"])[0] != "reported":
         r["last_earnings"] = last_report(r["symbol"], r["market_date"])
         c = classify(r["news"], r["earnings_ts"], r["market_date"], company, r["last_earnings"])
+    elif c["type"] not in (*EARNINGS_KINDS, "takeover") and "last_earnings" not in r:
+        # Yahoo adelanta earnings_ts al trimestre siguiente nada más publicar: ORCL (15-dic) salió como
+        # "contrato" con resultados del 14-dic tras el cierre. Solo cuenta si la sesión es la de reacción.
+        if "reaction_report" not in r:
+            rep = last_report(r["symbol"], r["market_date"])
+            r["reaction_report"] = rep if sessions_since(rep, r["market_date"]) == 0 else None
+        if r["reaction_report"]:
+            c = classify(r["news"], r["earnings_ts"], r["market_date"], company, r["reaction_report"])
     return c
 
 

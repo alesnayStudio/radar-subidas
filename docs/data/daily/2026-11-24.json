@@ -95,8 +95,20 @@
    "market_time": 1795554002,
    "market_date": "2026-11-24",
    "market_state": "POSTPOST",
-   "score": 67.5,
+   "score": 79.5,
    "news": [
+    {
+     "title": "Amentum Holdings (AMTM) Reports Strong Fiscal 2026 Results and A",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbXJXeEZoOUlqQTY4WG9EZ1RvT3pxYi1SNlBtcGoxcUhncXBDZV85c2tuRmVCd0NfaDRySTdULWhEYlh6aGtINE8zRlpldUk4cmgwcHpaZXVDZXhwYzJSWHRmS08xaHVzS3lwWkN3b01zUlQxMHowM0F6TEFCTmV4YzdkREFSdUtBNU9sbkt5eHlBVlVaZmRCbnJKUExncjY3bDU3YWtDa0p5UkdYN05HTlBad2VXWVRzX2pfc2FLcw?oc=5",
+     "published": "2026-11-25T03:17:54+00:00"
+    },
+    {
+     "title": "Amentum Earnings Call Signals Stronger Growth Ahead",
+     "source": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPblZkak9FR2VTMGN4SlFMWldFYjhlSlJHZkd0LTViQnBPWGszRFFqZHVlLXM4V0E5SXN3eU1PYzRxUVVRWUp0YTUzVG45VG5TdENreldleXJoWlYzaHJ4NWhCdktGZVVUSFV2cXRCRVNrbkUwaXNZTUNNV2ZWT1lYdnBWRE1zZ1R6ZjZvVFFCbHAtMGdSbUpKRkQ5MWU3Sm9ZV0daRDZ3?oc=5",
+     "published": "2026-11-25T00:14:16+00:00"
+    },
     {
      "title": "Amentum Holdings (AMTM) Issues Fresh Guidance And Buyback, Is It Still 15% Below Fair Value?",
      "source": "Simply Wall St.",
@@ -122,18 +134,6 @@
      "published": "2026-11-25T02:25:10+00:00"
     },
     {
-     "title": "Amentum Holdings (AMTM) Reports Strong Fiscal 2026 Results and A",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbXJXeEZoOUlqQTY4WG9EZ1RvT3pxYi1SNlBtcGoxcUhncXBDZV85c2tuRmVCd0NfaDRySTdULWhEYlh6aGtINE8zRlpldUk4cmgwcHpaZXVDZXhwYzJSWHRmS08xaHVzS3lwWkN3b01zUlQxMHowM0F6TEFCTmV4YzdkREFSdUtBNU9sbkt5eHlBVlVaZmRCbnJKUExncjY3bDU3YWtDa0p5UkdYN05HTlBad2VXWVRzX2pfc2FLcw?oc=5",
-     "published": "2026-11-25T03:17:54+00:00"
-    },
-    {
-     "title": "Amentum Earnings Call Signals Stronger Growth Ahead",
-     "source": "TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPblZkak9FR2VTMGN4SlFMWldFYjhlSlJHZkd0LTViQnBPWGszRFFqZHVlLXM4V0E5SXN3eU1PYzRxUVVRWUp0YTUzVG45VG5TdENreldleXJoWlYzaHJ4NWhCdktGZVVUSFV2cXRCRVNrbkUwaXNZTUNNV2ZWT1lYdnBWRE1zZ1R6ZjZvVFFCbHAtMGdSbUpKRkQ5MWU3Sm9ZV0daRDZ3?oc=5",
-     "published": "2026-11-25T00:14:16+00:00"
-    },
-    {
      "title": "Amentum Holdings, Inc. Stock 12‑Month Price Target Cut to $29, Implies 40% Upside",
      "source": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbnFjQ0VEZm5FVkhqOTFiQzNGaTJRTHJiYXp1V1FZakJVS3ktOGN2bDIzTGVfMjdNMm81M3NBVTFLSU5MVFZWN2JwNWRhZTlKeHRuenk2RTZpbUVOdXBkSmJ1UEFIWmQtRWJ5d2ZDX2gwdWpTamRIQnZsU05nSWswWmdRbUk5SU4xamd0ekE4bDN1RmxUMEJmWExEUlAxcGhwZXpqMVh0NXhaSUdveXBNajJ4REdzYms1YVlZWUZWdmpudjkwOFY2dXFydk0taE9hSnhyUw?oc=5",
@@ -147,17 +147,17 @@
     }
    ],
    "catalyst": {
-    "type": "capital",
-    "label": "Financiación / recompra",
-    "quality": 0.45,
-    "note": "Mejora del balance o recompra de acciones: impulso limitado salvo que cambie la tesis.",
-    "confidence": 0.9
+    "type": "earnings",
+    "label": "Resultados trimestrales",
+    "quality": 0.85,
+    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
+    "confidence": 1.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 14.1,
     "rvol": 28.3,
-    "catalyst": 13.5,
+    "catalyst": 25.5,
     "close": 7.7,
     "size": 3.9
    },
@@ -182,7 +182,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "8/9"
-   }
+   },
+   "reaction_report": "2026-11-23T16:00:00-05:00"
   },
   {
    "symbol": "ANF",
@@ -639,7 +640,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "INSM",
@@ -867,7 +869,8 @@
     "points": 1,
     "max": 8,
     "piotroski": "4/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "DKS",
@@ -1094,7 +1097,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "MMED",

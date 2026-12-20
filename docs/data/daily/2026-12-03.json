@@ -297,7 +297,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "BIIB",
@@ -409,7 +410,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "SAIC",
@@ -636,7 +638,8 @@
     "points": 1,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "LSCC",
@@ -748,7 +751,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "RBRK",
@@ -860,7 +864,8 @@
     "points": 4,
     "max": 8,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "FFIV",
@@ -960,7 +965,8 @@
     "points": 9,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "IONQ",
@@ -1072,7 +1078,8 @@
     "points": 3,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "FTNT",
@@ -1184,7 +1191,8 @@
     "points": 8,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

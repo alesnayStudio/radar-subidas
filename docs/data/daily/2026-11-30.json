@@ -182,7 +182,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "2/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "LIND",
@@ -406,7 +407,8 @@
     "points": 4,
     "max": 8,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "CRWD",
@@ -619,7 +621,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "KRSA",
@@ -727,7 +730,8 @@
     "points": 1,
     "max": 5,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "PANW",
@@ -841,7 +845,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "3/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "AGLT",
@@ -953,7 +958,8 @@
     "points": 3,
     "max": 8,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "GOOGL",
@@ -1065,7 +1071,8 @@
     "points": 8,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "QNT",
@@ -1177,7 +1184,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

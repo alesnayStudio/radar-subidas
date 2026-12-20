@@ -148,7 +148,8 @@
     "points": 2,
     "max": 9,
     "piotroski": "2/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "TU",
@@ -604,7 +605,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "MOH",
@@ -716,7 +718,8 @@
     "points": 3,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "URGN",
@@ -798,7 +801,8 @@
     "points": 2,
     "max": 8,
     "piotroski": "1/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

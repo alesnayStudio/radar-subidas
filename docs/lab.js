@@ -31,6 +31,10 @@ const LAB_PRESETS = [
   { name: "Regla 1 + volumen ≥2,5× + termómetro 30–59 (en prueba)", rule: { cats: ["earnings", "earnings_guidance"], closeMin: 80, chgMax: 24.99, rvolMin: 2.5, thermoMin: 30, thermoMax: 59, target: 3, stop: 5, days: 3 } },
   // Auditoría del 13-dic: la regla 1 sin las acciones pequeñas (puntos de tamaño < 3), que son las que más tocan el stop el 1.er día.
   { name: "Regla 1 + tamaño ≥3 (acciones no tan pequeñas)", rule: { cats: ["earnings", "earnings_guidance"], closeMin: 80, chgMax: 24.99, sizePtsMin: 3, target: 3, stop: 5, days: 3 } },
+  // Auditoría del 20-dic: la única variante de la regla 1 positiva en octubre, noviembre y diciembre (n=44, 77%, +1,02).
+  { name: "Regla 1 + dinero medio ≥100 M$/día", rule: { cats: ["earnings", "earnings_guidance"], closeMin: 80, chgMax: 24.99, liqMin: 100, target: 3, stop: 5, days: 3 } },
+  // Auditoría del 20-dic: las descartadas que mejor van (n=15, 80%, +1,20). Muy pocas y con riesgo de huecos: SOLO para vigilar.
+  { name: "Biotech/FDA + cierre fuerte (solo vigilar)", rule: { cats: ["fda"], closeMin: 80, target: 3, stop: 5, days: 3 } },
   { name: "Resultados puros + subida <15% · +3%/−5%/3s", rule: { cats: ["earnings"], closeMin: 80, chgMax: 14.99, target: 3, stop: 5, days: 3 } },
 ];
 
@@ -745,10 +749,12 @@ function labRender() {
   if (s.n) {
     const reasons = Object.entries(s.reasons).sort((a, b) => b[1] - a[1])
       .map(([k, v]) => `${esc(REASONS[k])}: <b>${v}</b>`).join(" · ");
+    // Acierto con el que se queda a cero, según la ganancia y la pérdida medias reales
+    const need = s.avgWin && s.avgLoss ? (100 * -s.avgLoss) / (s.avgWin - s.avgLoss) : null;
     const pf = s.profitFactor === Infinity ? "∞" : s.profitFactor.toFixed(2);
     html += `
     <div class="kpis">
-      ${kpi("% de aciertos", `${s.winRate.toFixed(0)}%`, `margen ${s.winCI[0].toFixed(0)}–${s.winCI[1].toFixed(0)}%`)}
+      ${kpi("% de aciertos", `${s.winRate.toFixed(0)}%`, `margen ${s.winCI[0].toFixed(0)}–${s.winCI[1].toFixed(0)}%${need != null ? ` · mínimo para no perder: ${need.toFixed(0)}%` : ""}`, need != null ? signCls(s.winRate - need) : "")}
       ${kpi("Esperanza por operación", f2(s.expectancy), s.expectancyMargin != null ? `± ${s.expectancyMargin.toFixed(2)} · mediana ${f2(s.median)}` : "", signCls(s.expectancy))}
       ${kpi("Ganancia media", f2(s.avgWin), `${s.wins} ganadoras`, "pos")}
       ${kpi("Pérdida media", f2(s.avgLoss), `${s.n - s.wins} perdedoras`, "neg")}

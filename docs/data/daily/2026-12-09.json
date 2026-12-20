@@ -523,7 +523,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "4/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "MOD",
@@ -749,7 +750,8 @@
     "points": 1,
     "max": 8,
     "piotroski": "2/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "SNPS",
@@ -1090,7 +1092,8 @@
     "points": 3,
     "max": 9,
     "piotroski": "2/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "MU",
@@ -1204,7 +1207,8 @@
     "points": 9,
     "max": 9,
     "piotroski": "8/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

@@ -781,8 +781,20 @@
    "market_time": 1795122000,
    "market_date": "2026-11-19",
    "market_state": "POSTPOST",
-   "score": 41.3,
+   "score": 51.8,
    "news": [
+    {
+     "title": "Palo Alto Networks (PANW) Stock Rallies After Q1 Earnings Revive Profit Story",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGlUVlFRbF9pU1lZSHlsc0UxaEZIZkw1Y3c3WXpjaWh4OU9udVA5ZVZxSklvR0FCRWlKaXlEUjlia0pGRWhTTWM0M2JQdXIxZndhSGtTQlliTnNVLTctdlhXd2hubFVLcnlqVHc0ZnU3M2FtczRXN29iZlQ3NGQ5S3lOTE9GMU9nM2JodGFER0xMeTlFcmNiejgzankyQ19EU3l4RFFOYmV0WTI0SEh2SWlQcDZsQUhEblFJNVJnN1hkNFNyOWlLLXZ6SkFFaDAtZDJN0gHYAUFVX3lxTE8yenFVMHRyX3E2Zk9NanQyMEhNZWJIQ2s1ZTk3X3czOVAtVXRxemVJUEY1ME43aWR2aDVEMjBGMFhWR2dzWm90MGg2S2FJUlVRWWZabWp2QUgtTVR1dWVOcXdIMHNyMUh0Qll6UHlPMU44cVJjUGZJNkgyY1g3Ty1JYXBzRERRQ3pfWm5peUlPMGVEem9CRGFNd2s5RVBQMXR1WnI0ekE5MFRIM2h2RmhiOXNPSVdJbnNkS0tRdENVNTVYT1JqUjdkWV9lOVQySXlXdHJiQnZBYw?oc=5",
+     "published": "2026-11-19T23:16:01+00:00"
+    },
+    {
+     "title": "Palo Alto Networks (PANW) Stock Jumps As Q1 Results Boost ARR Confidence",
+     "source": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUd0S1k5NllyV2E5UllFUFZkdEp0RlBVYndwaVAteEZFUkJtWXZwcnp6WEhmY2h4Vnl5ZEg0UG5jQ2RhOUhYQ1hNd2pDMEFZZTdEaFZQajlub0NhMC1iczhILVhVdEZFT3lobzROYlVycVZYQ0VVYkEwSlJ1YWlFZUdTaGhCaGFXS3J0ZFloQU9sdXIyblBSUHln?oc=5",
+     "published": "2026-11-19T23:15:11+00:00"
+    },
     {
      "title": "Palo Alto Networks Buys Applied Compute to Build, Not Just Guard, AI",
      "source": "The Futurum Group",
@@ -808,18 +820,6 @@
      "published": "2026-11-20T00:30:09+00:00"
     },
     {
-     "title": "Palo Alto Networks (PANW) Stock Rallies After Q1 Earnings Revive Profit Story",
-     "source": "Simply Wall St",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGlUVlFRbF9pU1lZSHlsc0UxaEZIZkw1Y3c3WXpjaWh4OU9udVA5ZVZxSklvR0FCRWlKaXlEUjlia0pGRWhTTWM0M2JQdXIxZndhSGtTQlliTnNVLTctdlhXd2hubFVLcnlqVHc0ZnU3M2FtczRXN29iZlQ3NGQ5S3lOTE9GMU9nM2JodGFER0xMeTlFcmNiejgzankyQ19EU3l4RFFOYmV0WTI0SEh2SWlQcDZsQUhEblFJNVJnN1hkNFNyOWlLLXZ6SkFFaDAtZDJN0gHYAUFVX3lxTE8yenFVMHRyX3E2Zk9NanQyMEhNZWJIQ2s1ZTk3X3czOVAtVXRxemVJUEY1ME43aWR2aDVEMjBGMFhWR2dzWm90MGg2S2FJUlVRWWZabWp2QUgtTVR1dWVOcXdIMHNyMUh0Qll6UHlPMU44cVJjUGZJNkgyY1g3Ty1JYXBzRERRQ3pfWm5peUlPMGVEem9CRGFNd2s5RVBQMXR1WnI0ekE5MFRIM2h2RmhiOXNPSVdJbnNkS0tRdENVNTVYT1JqUjdkWV9lOVQySXlXdHJiQnZBYw?oc=5",
-     "published": "2026-11-19T23:16:01+00:00"
-    },
-    {
-     "title": "Palo Alto Networks (PANW) Stock Jumps As Q1 Results Boost ARR Confidence",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUd0S1k5NllyV2E5UllFUFZkdEp0RlBVYndwaVAteEZFUkJtWXZwcnp6WEhmY2h4Vnl5ZEg0UG5jQ2RhOUhYQ1hNd2pDMEFZZTdEaFZQajlub0NhMC1iczhILVhVdEZFT3lobzROYlVycVZYQ0VVYkEwSlJ1YWlFZUdTaGhCaGFXS3J0ZFloQU9sdXIyblBSUHln?oc=5",
-     "published": "2026-11-19T23:15:11+00:00"
-    },
-    {
      "title": "Palo Alto’s CEO Says AI Security “Could Be Bigger Than What We Do Today.” Here’s the Math",
      "source": "TIKR",
      "link": "https://finance.yahoo.com/technology/ai/articles/palo-alto-ceo-says-ai-223732045.html",
@@ -833,17 +833,17 @@
     }
    ],
    "catalyst": {
-    "type": "acquisition",
-    "label": "Compra / fusión con otra empresa",
-    "quality": 0.5,
-    "note": "El mercado premia la operación; vigila cómo se financia y si la aprueban reguladores.",
-    "confidence": 0.3
+    "type": "earnings",
+    "label": "Resultados trimestrales",
+    "quality": 0.85,
+    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
+    "confidence": 1.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 0.4,
     "rvol": 10.1,
-    "catalyst": 15.0,
+    "catalyst": 25.5,
     "close": 5.8,
     "size": 10.0
    },
@@ -868,7 +868,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "3/9"
-   }
+   },
+   "reaction_report": "2026-11-18T16:00:00-05:00"
   },
   {
    "symbol": "SVRA",
@@ -944,7 +945,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "2/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "DPC",
@@ -1058,7 +1060,8 @@
     "points": 3,
     "max": 8,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "KRSA",
@@ -1140,7 +1143,8 @@
     "points": 1,
     "max": 5,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

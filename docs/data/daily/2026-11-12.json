@@ -720,7 +720,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "HUBS",
@@ -832,7 +833,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "IBP",
@@ -944,7 +946,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "8/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "ATEX",
@@ -1056,7 +1059,8 @@
     "points": 4,
     "max": 8,
     "piotroski": "5/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "ADRX",
@@ -1144,7 +1148,8 @@
     "points": 4,
     "max": 6,
     "piotroski": "6/8"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

@@ -294,7 +294,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "BLSH",
@@ -406,7 +407,8 @@
     "points": 0,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "RBLX",
@@ -518,7 +520,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "MAT",
@@ -630,7 +633,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "FRHC",
@@ -742,7 +746,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "CRTO",
@@ -805,7 +810,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "9/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "PD",
@@ -917,7 +923,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "SM",
@@ -1029,7 +1036,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "AD",

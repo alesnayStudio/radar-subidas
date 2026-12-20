@@ -641,7 +641,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "APP",
@@ -753,7 +754,8 @@
     "points": 9,
     "max": 9,
     "piotroski": "9/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "FTNT",
@@ -868,7 +870,8 @@
     "points": 8,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "CRTO",
@@ -952,7 +955,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "9/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "CMCSA",
@@ -1064,7 +1068,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "8/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "IBM",
@@ -1176,7 +1181,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

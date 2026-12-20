@@ -7,7 +7,7 @@ import unittest
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from scanner.catalysts import classify, earnings_timing
+from scanner.catalysts import classify, classify_full, earnings_timing
 from scanner.news import company_names, company_patterns, is_relevant
 
 NY = ZoneInfo("America/New_York")
@@ -124,6 +124,21 @@ class Catalysts(unittest.TestCase):
             "Shopify Soars 10% on JPMorgan's Top 2027 Pick as Meta's Muse Tops EU App Charts"],
             day="2026-12-11"), "analyst")
 
+
+    def test_audit_20dec_headlines(self):
+        for sym, name, title, day, want in (
+            ("PRM", "Perimeter Group Inc", "Perimeter Group stock rises on SmallCap 600 addition", "2026-12-14", "corporate"),
+            ("BHF", "Brighthouse Financial, Inc.", "Brighthouse Financial (BHF) Restarts Sale Process as Shares Jump 9%", "2026-12-14", "takeover"),
+            ("ORKA", "Oruka Therapeutics, Inc.", "Oruka Therapeutics (NASDAQ:ORKA) in Focus: Shares Gain 15% on Psoriasis Data, Above Offering Price", "2026-12-16", "fda"),
+            ("TRMB", "Trimble Inc.", "Trimble Shares Rise After Agreement to Sell Transportation & Logistics Segment for $2.2 Billion", "2026-12-16", "corporate"),
+        ):
+            with self.subTest(sym):
+                self.assertEqual(kind(sym, name, [title], day=day), want)
+
+    def test_reaction_session_is_earnings(self):  # ORCL 15-dic: resultados del 14 tras el cierre
+        r = {"symbol": "ORCL", "news": [{"title": "Head In The Cloud, As Everything Else Contracts For Oracle (NYSE:ORCL)"}],
+             "earnings_ts": None, "market_date": "2026-12-15", "reaction_report": "2026-12-14T16:00:00-05:00"}
+        self.assertEqual(classify_full(r, company_names("ORCL", "Oracle Corporation"))["type"], "earnings")
 
     def test_old_results_are_not_todays_catalyst(self):  # CRWD 30-nov (resultados del 23-nov)
         news = [{"title": "CrowdStrike Q3 ARR Rises 27% as Cash Flow Hits Record"},

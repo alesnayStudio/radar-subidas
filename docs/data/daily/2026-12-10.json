@@ -182,7 +182,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "2/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "FRNM",
@@ -207,19 +208,19 @@
    "market_time": 1796936401,
    "market_date": "2026-12-10",
    "market_state": "POSTPOST",
-   "score": 17.6,
+   "score": 29.6,
    "news": [
-    {
-     "title": "Freenome (FRNM) stock price, news and earnings",
-     "source": "Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5POVV6NVBIQ1AzT3A4U1FkcUdLVmRwanhkX1dEVXNvcnZnWUtGNzk1eGRta1o2Z0hnWFhfUk1KcXloX290RmtXRjRpRklJNDRC?oc=5",
-     "published": "2026-12-10T23:07:44+00:00"
-    },
     {
      "title": "Freenome stock rating reiterated by TD Cowen on cancer test data",
      "source": "Investing.com Canada",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSzRpdm5temJEeVNiWHlpS0lvUlE1N09aTVJLYWduSEg0Ni1IaGhCSWc5MzJqTWxBTVF1VnBQZHZ5US0xUzZweENzT0tVallfVDdodkxLRHA3SV9xZmJ1UmZEVWF3eXNqbVdCNkRpdE1UMlFfYXhKcXRwaFlKaDJEU2t0NXUzd3pPMHRhN2I4WkN0eWtnRVV5V04wazRQZnQ1N0RDRXYzcnlEeVpOX0l5UmVhc2hldmZ4WHNrVVZxYjdmNkU?oc=5",
      "published": "2026-12-10T19:12:12+00:00"
+    },
+    {
+     "title": "Freenome (FRNM) stock price, news and earnings",
+     "source": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5POVV6NVBIQ1AzT3A4U1FkcUdLVmRwanhkX1dEVXNvcnZnWUtGNzk1eGRta1o2Z0hnWFhfUk1KcXloX290RmtXRjRpRklJNDRC?oc=5",
+     "published": "2026-12-10T23:07:44+00:00"
     },
     {
      "title": "What Is Moving Freenome (NASDAQ:FRNM), Up 4.73% After a USD 183.5 Million Revenue Quarter?",
@@ -259,17 +260,17 @@
     }
    ],
    "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
+    "type": "fda",
+    "label": "Biotech / FDA / ensayo",
+    "quality": 0.5,
+    "note": "Muy volátil: puede revertir con fuerza.",
+    "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
     "move": 4.1,
     "rvol": 2.2,
-    "catalyst": 3.0,
+    "catalyst": 15.0,
     "close": 8.2,
     "size": 0.1
    },
@@ -294,7 +295,8 @@
     "points": 3,
     "max": 8,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "XPEV",
@@ -406,7 +408,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

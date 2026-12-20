@@ -321,8 +321,20 @@
    "market_time": 1795640402,
    "market_date": "2026-11-25",
    "market_state": "CLOSED",
-   "score": 51.0,
+   "score": 58.5,
    "news": [
+    {
+     "title": "Li Auto’s Q3 Revenue Reaches 28.83 Billion Yuan, Free Cash Flow Turns Positive",
+     "source": "Gasgoo",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOV9Qc1RUdU52dTdROEdRY0xrdU5uZHhwbnlIX25tWkFVWVpTYWpvWFhkQkpZbXlfVTdJUFc3Q1FPSFBHMFBDTXo5YzhQMzREaTBVX2k0ZlZkM1l3ZkNsN3FlNDRxOUNjQlFwbEFDZ1FvVVowRmxEcDdONFI3dTR0Ri1OSmdQeWgtZldjenNEZEE5cjFkYjZCSmRpbWFXRjR0aU9mM2ZmQUJ3MkhfeUdJNlF3bXBCaWhidVYzTXJxaTBuSU5DTGZZQTQyNXVHcWpi?oc=5",
+     "published": "2026-11-26T13:04:52+00:00"
+    },
+    {
+     "title": "Hong Kong Stocks Shake Off Losing Streak as Hang Seng Rises 1.19% to Reclaim 22,226 Points; Li Auto Leads Blue Chips After Earnings",
+     "source": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIWnh6Y1RZeGZzdmRiVVFPdURtRDJ3UHA1YVlrcXJKVnZJRU50elRkVU01eVhGSVd2bHNhaW9XaklTMHVCbTJDdHphQTBUSGU4X3luVGJPUVh0M3Rza0VHWUduWjNET21VSndCWDlRWF9wTEtsdXc?oc=5",
+     "published": "2026-11-26T10:35:00+00:00"
+    },
     {
      "title": "Li Auto: Profitability Inflection A Catalyst In 2027 (Rating Upgrade)",
      "source": "Seeking Alpha",
@@ -354,36 +366,24 @@
      "published": "2026-11-26T16:01:55+00:00"
     },
     {
-     "title": "Li Auto’s Q3 Revenue Reaches 28.83 Billion Yuan, Free Cash Flow Turns Positive",
-     "source": "Gasgoo",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOV9Qc1RUdU52dTdROEdRY0xrdU5uZHhwbnlIX25tWkFVWVpTYWpvWFhkQkpZbXlfVTdJUFc3Q1FPSFBHMFBDTXo5YzhQMzREaTBVX2k0ZlZkM1l3ZkNsN3FlNDRxOUNjQlFwbEFDZ1FvVVowRmxEcDdONFI3dTR0Ri1OSmdQeWgtZldjenNEZEE5cjFkYjZCSmRpbWFXRjR0aU9mM2ZmQUJ3MkhfeUdJNlF3bXBCaWhidVYzTXJxaTBuSU5DTGZZQTQyNXVHcWpi?oc=5",
-     "published": "2026-11-26T13:04:52+00:00"
-    },
-    {
      "title": "Li Auto slows to two-year model cycles after six launches in under six months",
      "source": "GlobalChinaEV",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMWVSeEk4dmNqOW1EMVVDM2tVcEhUb3c0OTg3czdTMVVycDJ0Zm5fbHFKVXNyMXJZdkY4OC1QX293aDZPemhXQTh2MllPOTQ1R0NxR3dPTGxwQWtXQ1FEdmtJSHZaQ3NidkF1bV9LeHlhNWlVS0VJNGl4QzI0NHp3ZHk0Ym5ZQU5kYTVXdUxIa0hpOVRVVHNTOFRlS0toNHhZc09kZ0k0amUwZF9YS3JSYzVR?oc=5",
      "published": "2026-11-26T12:40:48+00:00"
-    },
-    {
-     "title": "Hong Kong Stocks Shake Off Losing Streak as Hang Seng Rises 1.19% to Reclaim 22,226 Points; Li Auto Leads Blue Chips After Earnings",
-     "source": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIWnh6Y1RZeGZzdmRiVVFPdURtRDJ3UHA1YVlrcXJKVnZJRU50elRkVU01eVhGSVd2bHNhaW9XaklTMHVCbTJDdHphQTBUSGU4X3luVGJPUVh0M3Rza0VHWUduWjNET21VSndCWDlRWF9wTEtsdXc?oc=5",
-     "published": "2026-11-26T10:35:00+00:00"
     }
    ],
    "catalyst": {
-    "type": "analyst",
-    "label": "Mejora de analista",
-    "quality": 0.6,
-    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.3
+    "type": "earnings",
+    "label": "Resultados trimestrales",
+    "quality": 0.85,
+    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
+    "confidence": 1.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 5.0,
     "rvol": 12.9,
-    "catalyst": 18.0,
+    "catalyst": 25.5,
     "close": 9.8,
     "size": 5.3
    },
@@ -408,7 +408,8 @@
     "points": 2,
     "max": 9,
     "piotroski": "2/9"
-   }
+   },
+   "reaction_report": "2026-11-25T03:00:00-05:00"
   },
   {
    "symbol": "ADI",
@@ -635,7 +636,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "ASTS",
@@ -747,7 +749,8 @@
     "points": 3,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "PINS",
@@ -859,7 +862,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "RKT",
@@ -971,7 +975,8 @@
     "points": 1,
     "max": 7,
     "piotroski": "0/7"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "AXON",
@@ -1071,7 +1076,8 @@
     "points": 3,
     "max": 8,
     "piotroski": "4/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "COMP",
@@ -1183,7 +1189,8 @@
     "points": 3,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

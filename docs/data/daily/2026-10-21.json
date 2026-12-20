@@ -133,7 +133,8 @@
     "points": 8,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "SKYD",
@@ -238,7 +239,8 @@
     "points": 1,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "AMX",
@@ -788,7 +790,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "KYIV",
@@ -863,7 +866,8 @@
     "points": 8,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "ABSI",
@@ -950,7 +954,8 @@
     "points": 1,
     "max": 8,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "APPN",
@@ -1061,7 +1066,8 @@
     "points": 6,
     "max": 8,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

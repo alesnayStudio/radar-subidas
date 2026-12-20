@@ -226,7 +226,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "PAG",
@@ -448,7 +449,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "Z",
@@ -541,7 +543,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "8/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "MMED",
@@ -652,7 +655,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "WULF",
@@ -763,7 +767,8 @@
     "points": 2,
     "max": 9,
     "piotroski": "1/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "CORZ",
@@ -874,7 +879,8 @@
     "points": 0,
     "max": 8,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "WMG",
@@ -985,7 +991,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "3/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "ONC",
@@ -1096,7 +1103,8 @@
     "points": 7,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

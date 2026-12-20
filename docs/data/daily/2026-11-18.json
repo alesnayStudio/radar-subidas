@@ -603,7 +603,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "WRBY",
@@ -718,7 +719,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "AKAM",
@@ -830,7 +832,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "TTWO",
@@ -942,7 +945,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "MOD",
@@ -1056,7 +1060,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "CAKE",
@@ -1168,7 +1173,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

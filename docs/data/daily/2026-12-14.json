@@ -182,7 +182,8 @@
     "points": 2,
     "max": 8,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "ORKA",
@@ -263,7 +264,7 @@
     "label": "Biotech / FDA / ensayo",
     "quality": 0.5,
     "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 0.2
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
@@ -294,7 +295,8 @@
     "points": 1,
     "max": 4,
     "piotroski": null
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "IQMX",
@@ -400,7 +402,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "BRVE",
@@ -512,7 +515,8 @@
     "points": 1,
     "max": 4,
     "piotroski": null
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "DMRA",
@@ -581,7 +585,7 @@
     "label": "Biotech / FDA / ensayo",
     "quality": 0.5,
     "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 0.3
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
@@ -612,7 +616,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "PRM",
@@ -637,14 +642,8 @@
    "market_time": 1797282018,
    "market_date": "2026-12-14",
    "market_state": "PREPRE",
-   "score": 46.5,
+   "score": 58.5,
    "news": [
-    {
-     "title": "Perimeter Group Inc (PRM) Stock Up 11.5% but GF Value Says Overvalued -- GF Score: 76/100",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUTByc0x3ZDhfUDBhYnU0eU1fbmpCSS1rQ21CVjFzcFlKdVFyZDdkUnE2Y01rWGtXV28ycTZoWWhHUG9vUjlkcFFNd2xmSEZDV3R1NUZ5aUUwb0RxNXlPWkNQWE1ES1RrVGp2bW9FdTJqQnRtYXppelhSUGQ4djVRSTBvM1Z3NUFXdVdDSFNfcjRMdlctS3NWRVZNcGNORm94VC1ubVhCa3JpdVkyZjh1RmQ1NEF0QjdKa2NJ?oc=5",
-     "published": "2026-12-15T01:00:37+00:00"
-    },
     {
      "title": "Perimeter Group stock rises on SmallCap 600 addition",
      "source": "Quiver Quantitative",
@@ -656,6 +655,12 @@
      "source": "kalkine.ca",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlk0eTBjdEVEbkw1TEVRS2Y1MTB2SzY2YUNNSVUxV1VQU2NwSkFBaDNFX2NreExIOURrUHJ0M1NoSzBKejVZeHhTLVpqVE14WW9JWWM0UUZzNm5FVlhyNExqRm14RDlSSHJZazZnSV9hMjNNNmdINWhYZzZuUEtVbFpZWlZHeklVbVVwRzlnbHQ0eVVULTBOZjJMQTFLeUlxMDhTMlQzdy1oak9DaUhkSXp2dXVUaGh5NGxsMmdxV1ZoUG55?oc=5",
      "published": "2026-12-14T19:52:00+00:00"
+    },
+    {
+     "title": "Perimeter Group Inc (PRM) Stock Up 11.5% but GF Value Says Overvalued -- GF Score: 76/100",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUTByc0x3ZDhfUDBhYnU0eU1fbmpCSS1rQ21CVjFzcFlKdVFyZDdkUnE2Y01rWGtXV28ycTZoWWhHUG9vUjlkcFFNd2xmSEZDV3R1NUZ5aUUwb0RxNXlPWkNQWE1ES1RrVGp2bW9FdTJqQnRtYXppelhSUGQ4djVRSTBvM1Z3NUFXdVdDSFNfcjRMdlctS3NWRVZNcGNORm94VC1ubVhCa3JpdVkyZjh1RmQ1NEF0QjdKa2NJ?oc=5",
+     "published": "2026-12-15T01:00:37+00:00"
     },
     {
      "title": "Among the Top 4 Gainers With Clear Triggers, Which Catalyst Carries the Most Weight? Oruka Therapeutics (NASDAQ:ORKA), Perimeter Group (NYSE:PRM), SEALSQ (NASDAQ:LAES) or Kodak (NYSE:KODK)?",
@@ -689,17 +694,17 @@
     }
    ],
    "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
+    "type": "corporate",
+    "label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "quality": 0.5,
+    "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
     "move": 5.5,
     "rvol": 30.0,
-    "catalyst": 3.0,
+    "catalyst": 15.0,
     "close": 4.4,
     "size": 3.6
    },
@@ -724,7 +729,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "KRSA",
@@ -793,7 +799,7 @@
     "label": "Evento corporativo (spin-off, índice, salida a bolsa)",
     "quality": 0.5,
     "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
-    "confidence": 0.4
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
@@ -827,7 +833,8 @@
     "points": 1,
     "max": 5,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "BHF",
@@ -852,7 +859,7 @@
    "market_time": 1797282001,
    "market_date": "2026-12-14",
    "market_state": "PREPRE",
-   "score": 30.4,
+   "score": 36.4,
    "news": [
     {
      "title": "Brighthouse Financial Shares Rise After CFO Ed Spehar Plans to Step Down; Reinstates Sale Process",
@@ -865,6 +872,18 @@
      "source": "MT Newswires",
      "link": "https://finance.yahoo.com/markets/stocks/articles/brighthouse-financial-shares-rise-cfo-200227265.html",
      "published": "2026-12-14T20:02:27+00:00"
+    },
+    {
+     "title": "Brighthouse Financial (BHF) Restarts Sale Process as Shares Jump 9%",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOby0xSHZCc1AxTkZlaUwwZ1BjMi1qY3MxRHNQUk1PUVU4TzR6NjNPbDVnM1FrSHcxelZQX3NnaldsWDA4QmlmWUZ6a0kzc05GeW5MWnAxT3VHcDdyR3g2Q0htRzJ4NGRpbEtvRGMwNHNnc0l1czZEZ3h0RTVPLWZUeEM0V3o1MElBRDdhLVVzcnNwdXQyQlgtVnJlaVZleVVCdzc2QjhB?oc=5",
+     "published": "2026-12-14T16:16:31+00:00"
+    },
+    {
+     "title": "Brighthouse restarts formal sale process as CFO plans to depart in March",
+     "source": "The Business Journals",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHRnaXR5UmtpWERWeGh1bzVVWmlRWldVbGR4ZzVRYXh0MWJ6NDJCLVhtMnRDa21hUjJKam5oZTJDbjhUVVBwNGRzdmo4V0cxeFFNdThlbzNoSXhyT0FMOWEta0hKakRoZDNmOVdzS0szVlI3Y0JDRkhoZW5kTnRKUkw5X0JsT3Z1dVBtSk1XZWJ3Ujd5bVlLdDJYS2UzYndQbk9Hd2RXLU5kVUFuVWc?oc=5",
+     "published": "2026-12-14T16:07:00+00:00"
     },
     {
      "title": "Why Is Brighthouse Financial (NASDAQ:BHF) Rebounding 9.07% to About 29.27 After the Aquarian Sale Fell Apart?",
@@ -889,32 +908,20 @@
      "source": "Moomoo",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGFjbEZ0TWNaNms4VTBhSE9CUzVzVnpsMHNIRGxzZWZtTktJZVBoUjZRVTgxLVhzdUp4V09HR2VfMmt1TFpEa01pRnEzYVd5OTdwSlNWdi1YMFViNUNicGt5dWs4bkw4UGtCS1F3NGZndklkUWM2eU9KVmlpdHEtcU5fX3JBckxfZ0Jpenl2NmdsN1NuNGMzRnU0R1FTd1NGa3Izeg?oc=5",
      "published": "2026-12-14T17:26:39+00:00"
-    },
-    {
-     "title": "Brighthouse Financial (BHF) Restarts Sale Process as Shares Jump 9%",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOby0xSHZCc1AxTkZlaUwwZ1BjMi1qY3MxRHNQUk1PUVU4TzR6NjNPbDVnM1FrSHcxelZQX3NnaldsWDA4QmlmWUZ6a0kzc05GeW5MWnAxT3VHcDdyR3g2Q0htRzJ4NGRpbEtvRGMwNHNnc0l1czZEZ3h0RTVPLWZUeEM0V3o1MElBRDdhLVVzcnNwdXQyQlgtVnJlaVZleVVCdzc2QjhB?oc=5",
-     "published": "2026-12-14T16:16:31+00:00"
-    },
-    {
-     "title": "Brighthouse restarts formal sale process as CFO plans to depart in March",
-     "source": "The Business Journals",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHRnaXR5UmtpWERWeGh1bzVVWmlRWldVbGR4ZzVRYXh0MWJ6NDJCLVhtMnRDa21hUjJKam5oZTJDbjhUVVBwNGRzdmo4V0cxeFFNdThlbzNoSXhyT0FMOWEta0hKakRoZDNmOVdzS0szVlI3Y0JDRkhoZW5kTnRKUkw5X0JsT3Z1dVBtSk1XZWJ3Ujd5bVlLdDJYS2UzYndQbk9Hd2RXLU5kVUFuVWc?oc=5",
-     "published": "2026-12-14T16:07:00+00:00"
     }
    ],
    "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
+    "type": "takeover",
+    "label": "OPA / la compran",
+    "quality": 0.3,
+    "note": "Si la compran, el precio se queda pegado al de la oferta: poco recorrido.",
+    "confidence": 1.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 3.9,
     "rvol": 13.3,
-    "catalyst": 3.0,
+    "catalyst": 9.0,
     "close": 9.1,
     "size": 1.1
    },
@@ -1020,7 +1027,7 @@
     "label": "Movimiento sectorial / macro",
     "quality": 0.4,
     "note": "Sube con su sector; depende del contexto general.",
-    "confidence": 0.42
+    "confidence": 0.54
    },
    "earnings_event": null,
    "score_parts": {
@@ -1051,7 +1058,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "SKYD",
@@ -1163,7 +1171,8 @@
     "points": 1,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

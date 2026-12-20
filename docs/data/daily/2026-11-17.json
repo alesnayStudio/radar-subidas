@@ -79,6 +79,12 @@
      "published": "2026-11-17T22:05:00+00:00"
     },
     {
+     "title": "Sellas Life Sciences Stock Triples After Cancer Vaccine Data",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNmlFZlNZSHExMXlYYmxaTjYyQ2YxeGdJOFRlZW1GQzY3UzV5SWVHeGZmTzZaNDhGd0xyWmUxVTFhNXdOTWZMeVNoS0ZiU0ZTRk5ybmtpdjRiUURWbGRuMHdheU9XR2h6aW5oNWJ5UTZQVkI2QkhrcW5Wb2l2NG0yemxmWnVxbEZ3QWhyckdiT1BxVm5PN0dCZE9fY0x1M3dPNnF4QmllSTFtTUZUbzJQaA?oc=5",
+     "published": "2026-11-17T21:44:56+00:00"
+    },
+    {
      "title": "SLS Joins MRNA And ANL In Biotech’s Top 3 This Year — Here’s How A Late-2025 Bet Could Grow 10x From Here",
      "source": "Stocktwits",
      "link": "https://finance.yahoo.com/healthcare/articles/sls-joins-mrna-anl-biotech-024130832.html",
@@ -97,12 +103,6 @@
      "published": "2026-11-17T22:03:41+00:00"
     },
     {
-     "title": "Sellas Life Sciences Stock Triples After Cancer Vaccine Data",
-     "source": "Bloomberg.com",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNmlFZlNZSHExMXlYYmxaTjYyQ2YxeGdJOFRlZW1GQzY3UzV5SWVHeGZmTzZaNDhGd0xyWmUxVTFhNXdOTWZMeVNoS0ZiU0ZTRk5ybmtpdjRiUURWbGRuMHdheU9XR2h6aW5oNWJ5UTZQVkI2QkhrcW5Wb2l2NG0yemxmWnVxbEZ3QWhyckdiT1BxVm5PN0dCZE9fY0x1M3dPNnF4QmllSTFtTUZUbzJQaA?oc=5",
-     "published": "2026-11-17T21:44:56+00:00"
-    },
-    {
      "title": "SELLAS Life Sciences Plans $150 Million Public Offering of Common Stock",
      "source": "marketscreener.com",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVJNTnhjSzlWelpuODNVUW9xUWNHTnYxcnM5cVJVY2FQaUI4aHl0SUlic2FuWml3RmtxUk8xazZKQ1ltQUFQTk8yajJnRVluclprMGQ3QkdqdkJ3UUVsdzlzS1AyRmM2ZWJzT0xFejJGNGZBSU96eGRQdjlMbGdmSEpEcThESFRBYmJyOG9wYVFMZDNERE50SU9HYzBfYnZzRGt0YUY5N0NuN25BRDRZQXpmVVFpNzhYN2VxbVZ4bWg?oc=5",
@@ -114,7 +114,7 @@
     "label": "Biotech / FDA / ensayo",
     "quality": 0.5,
     "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 0.9
+    "confidence": 1
    },
    "earnings_event": null,
    "score_parts": {
@@ -145,7 +145,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "LUXE",
@@ -487,7 +488,8 @@
     "points": 3,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "MNSO",
@@ -809,7 +811,8 @@
     "points": 0,
     "max": 6,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "TME",
@@ -1039,7 +1042,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "SNAP",
@@ -1151,7 +1155,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

@@ -242,7 +242,8 @@
     "points": 0,
     "max": 6,
     "piotroski": "1/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "WCN",

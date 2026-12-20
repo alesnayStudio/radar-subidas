@@ -318,16 +318,16 @@
      "published": "2026-10-26T16:58:45+00:00"
     },
     {
-     "title": "Xencor soars 16% on encouraging early XmAb819 data (XNCR:NASDAQ)",
-     "source": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWG0tUE50REVNTldrSXJyOUpiRF9Sd3NLQmFUcXFkdlR5dnM0ZjNEVnRIOW43SXV0TjNhY3JfNFgtbjRBbXZyMFdrdFQwazR3THExa2V5UzRPR2pOV3l0dHp5X3dWTXp1bVpmOG8wTDIxbE9HUlk3dWpmejZzSTZ2YWxzUExRQ0F6Zkx3cjctV3E?oc=5",
-     "published": "2026-10-26T21:20:35+00:00"
-    },
-    {
      "title": "Xencor Catapults On 'Unprecedented,' 'Profound' Cancer Data",
      "source": "Investor's Business Daily",
      "link": "https://finance.yahoo.com/m/16e6463a-b8c3-34b8-a1c1-419b2c4adca5/xencor-catapults-on.html",
      "published": "2026-10-26T20:13:22+00:00"
+    },
+    {
+     "title": "Xencor soars 16% on encouraging early XmAb819 data (XNCR:NASDAQ)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWG0tUE50REVNTldrSXJyOUpiRF9Sd3NLQmFUcXFkdlR5dnM0ZjNEVnRIOW43SXV0TjNhY3JfNFgtbjRBbXZyMFdrdFQwazR3THExa2V5UzRPR2pOV3l0dHp5X3dWTXp1bVpmOG8wTDIxbE9HUlk3dWpmejZzSTZ2YWxzUExRQ0F6Zkx3cjctV3E?oc=5",
+     "published": "2026-10-26T21:20:35+00:00"
     },
     {
      "title": "Why Is Xencor Stock Trading Higher Today? - Xencor (NASDAQ:XNCR)",
@@ -372,7 +372,8 @@
     "points": 1,
     "max": 8,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "CART",
@@ -711,7 +712,8 @@
     "points": 1,
     "max": 4,
     "piotroski": null
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "NN",
@@ -811,7 +813,8 @@
     "points": 0,
     "max": 8,
     "piotroski": "3/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "RPD",
@@ -917,7 +920,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "TENB",
@@ -1032,7 +1036,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "7/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "INIO",
@@ -1123,7 +1128,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

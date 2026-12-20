@@ -863,31 +863,13 @@
    "market_time": 1794430801,
    "market_date": "2026-11-11",
    "market_state": "POSTPOST",
-   "score": 49.9,
+   "score": 57.4,
    "news": [
-    {
-     "title": "Azenta, Inc. Stock 12‑Month Price Target Raised to $40.2, Implies 1% Downside",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSFZrNlhyaFZUY0RjNG04WkJJMlRqeWpCeVl2TV81enc5UTducloyLTNubWxKb0NybnV1cllWQ2s4TWN0T3o3UDQ0UlhLd09tQXNKaURvVnZtTzNzYUVTQTVfS24yOUdsOWs2SHlvb2JncGlrZzhQT05tTnBNVjRNSFIwMFphV2JnTVZIMGxyZjVHalBkT2MtS3RpT2lINTA0MWxaemFtcTVORXBsRmcwdDhRVkxOTDRoYjNfdFVPMFh4V1RibVgyLUJJTVJfNEk?oc=5",
-     "published": "2026-11-11T22:20:00+00:00"
-    },
-    {
-     "title": "Why Azenta Stock Crushed it on Wednesday",
-     "source": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd0VjcXpPN2kwdVFIYnJGM0tObkFTQVduem9OQjgtcEYzOVB1eER4b1lEME0yTE13b3ROQS1kS2ZGQWtnaEI5WXh0dmo5NlZ5cGpuOU1NU2NhWVRuRTdNZTJPVFlEZHU4SmlzMld2Qlp1eUVVdS1wUUhNcVlNYkN2NGFEcjZoalBfVTZ6ZzZ1em9xaXc5Nk9YX3U0VURKZmZsVkd0ODN5dkZIb0c0NkRJSS00Ykt5UHowbjF4SHU1OGxWZ210T2c?oc=5",
-     "published": "2026-11-12T01:47:15+00:00"
-    },
     {
      "title": "Azenta (AZTA) Following Earnings And Deals Has Its Valuation Story Changed",
      "source": "Simply Wall St.",
      "link": "https://finance.yahoo.com/markets/stocks/articles/azenta-azta-following-earnings-deals-001902092.html",
      "published": "2026-11-12T00:19:02+00:00"
-    },
-    {
-     "title": "US Stock Movers: CoreWeave Surges 24% as Azenta and AXT Also Post Sharp Gains",
-     "source": "Business Upturn",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY1djc2JpRmpIMUJoeVhHU3Bfb2hmU2Eya1gzc2gxVVg0SU1ud2V3aG9xMHFHZ1lRanFpaHlDQkxlOXpjQjhhWnBtdkNfNHBBSjV1cXVRWFdxNlRVYkI0RURzV29jOEtwSFAxdWV2Y3BkUUp3VVhMOWlMajdrckV4NlVCZnRpdUhQd1Y2NktFem56S2FDRUl2ZlVCaE82Q2hGX2NKbklONk5CejJuelU3TmxnRktrYXZQWjd5N2dhQUVSeXJ1NWg4?oc=5",
-     "published": "2026-11-11T21:25:00+00:00"
     },
     {
      "title": "Azenta Inc (AZTA) (Q4 2026) Earnings Call Highlights: Revenue Tops Guidance as Gene Synthesis ...",
@@ -908,6 +890,24 @@
      "published": "2026-11-11T19:30:45+00:00"
     },
     {
+     "title": "Azenta, Inc. Stock 12‑Month Price Target Raised to $40.2, Implies 1% Downside",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSFZrNlhyaFZUY0RjNG04WkJJMlRqeWpCeVl2TV81enc5UTducloyLTNubWxKb0NybnV1cllWQ2s4TWN0T3o3UDQ0UlhLd09tQXNKaURvVnZtTzNzYUVTQTVfS24yOUdsOWs2SHlvb2JncGlrZzhQT05tTnBNVjRNSFIwMFphV2JnTVZIMGxyZjVHalBkT2MtS3RpT2lINTA0MWxaemFtcTVORXBsRmcwdDhRVkxOTDRoYjNfdFVPMFh4V1RibVgyLUJJTVJfNEk?oc=5",
+     "published": "2026-11-11T22:20:00+00:00"
+    },
+    {
+     "title": "Why Azenta Stock Crushed it on Wednesday",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd0VjcXpPN2kwdVFIYnJGM0tObkFTQVduem9OQjgtcEYzOVB1eER4b1lEME0yTE13b3ROQS1kS2ZGQWtnaEI5WXh0dmo5NlZ5cGpuOU1NU2NhWVRuRTdNZTJPVFlEZHU4SmlzMld2Qlp1eUVVdS1wUUhNcVlNYkN2NGFEcjZoalBfVTZ6ZzZ1em9xaXc5Nk9YX3U0VURKZmZsVkd0ODN5dkZIb0c0NkRJSS00Ykt5UHowbjF4SHU1OGxWZ210T2c?oc=5",
+     "published": "2026-11-12T01:47:15+00:00"
+    },
+    {
+     "title": "US Stock Movers: CoreWeave Surges 24% as Azenta and AXT Also Post Sharp Gains",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY1djc2JpRmpIMUJoeVhHU3Bfb2hmU2Eya1gzc2gxVVg0SU1ud2V3aG9xMHFHZ1lRanFpaHlDQkxlOXpjQjhhWnBtdkNfNHBBSjV1cXVRWFdxNlRVYkI0RURzV29jOEtwSFAxdWV2Y3BkUUp3VVhMOWlMajdrckV4NlVCZnRpdUhQd1Y2NktFem56S2FDRUl2ZlVCaE82Q2hGX2NKbklONk5CejJuelU3TmxnRktrYXZQWjd5N2dhQUVSeXJ1NWg4?oc=5",
+     "published": "2026-11-11T21:25:00+00:00"
+    },
+    {
      "title": "Jefferies raises Azenta stock price target on growth outlook",
      "source": "Investing.com",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdncxdWc0akYtRTdMUWdYVHk2UXQzaV9oN2lYMkJEZ05wRmc5WC12RjcyQXIxOVY0OFVCN1lLbDl4VUs0bllTOFNCc2FXZ3FCNThkNFU5N1d0bGJFT05sX0tVLTVRTEo4enR1dU1DUS1pXzliVzFxbmhiWDVOSkZhMGFSSlh6cnY0NjlURWx6emxCVVNxZll6NnFxemFjeGJSeHNpVVp3Y0J3QmJ6YXBkWHJucWZyR2VfVGd3UQ?oc=5",
@@ -915,17 +915,17 @@
     }
    ],
    "catalyst": {
-    "type": "analyst",
-    "label": "Mejora de analista",
-    "quality": 0.6,
-    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.3
+    "type": "earnings",
+    "label": "Resultados trimestrales",
+    "quality": 0.85,
+    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
+    "confidence": 1
    },
    "earnings_event": null,
    "score_parts": {
     "move": 14.8,
     "rvol": 7.2,
-    "catalyst": 18.0,
+    "catalyst": 25.5,
     "close": 8.2,
     "size": 1.7
    },
@@ -950,7 +950,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": "2026-11-10T16:00:00-05:00"
   },
   {
    "symbol": "RUM",

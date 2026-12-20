@@ -151,7 +151,7 @@
     "label": "Biotech / FDA / ensayo",
     "quality": 0.5,
     "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 0.5
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
@@ -182,7 +182,8 @@
     "points": 2,
     "max": 8,
     "piotroski": "4/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "IQMX",
@@ -296,7 +297,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "NET",
@@ -377,7 +379,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.7
+    "confidence": 0.9
    },
    "earnings_event": null,
    "score_parts": {
@@ -408,7 +410,8 @@
     "points": 3,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "ORCL",
@@ -433,8 +436,20 @@
    "market_time": 1797368649,
    "market_date": "2026-12-15",
    "market_state": "POST",
-   "score": 48.1,
+   "score": 55.6,
    "news": [
+    {
+     "title": "Oracle Stock Rallies As Tech Giant's Revenue Jumps 38%",
+     "source": "Investor's Business Daily",
+     "link": "https://finance.yahoo.com/m/99c37b5a-6a83-3b49-98c2-8760f3b52349/oracle-stock-rallies-as-tech.html",
+     "published": "2026-12-15T21:24:04+00:00"
+    },
+    {
+     "title": "Should You Buy Oracle Stock After Its Latest Results?",
+     "source": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV19INERfQUdlX3NXVlpaZWN4aGl5VHNRVkRPam5EMi13bEJma2x2Tk9aQ3c2QzUzZXItckhqSVdnUHVxaEdkX3lpNUMwb0Ztb1phdkVJRWljNExwaXpCU3FNb0R0WkVqNTI2TU8zS2JQWk5VVnQySzRuRXV4c3NZSWlIWGFLODFfXzF6UjdwRHBWTDJ6ZlZLOWdUMA?oc=5",
+     "published": "2026-12-15T21:23:02+00:00"
+    },
     {
      "title": "Head In The Cloud, As Everything Else Contracts For Oracle (NYSE:ORCL)",
      "source": "Seeking Alpha",
@@ -466,18 +481,6 @@
      "published": "2026-12-15T21:27:00+00:00"
     },
     {
-     "title": "Oracle Stock Rallies As Tech Giant's Revenue Jumps 38%",
-     "source": "Investor's Business Daily",
-     "link": "https://finance.yahoo.com/m/99c37b5a-6a83-3b49-98c2-8760f3b52349/oracle-stock-rallies-as-tech.html",
-     "published": "2026-12-15T21:24:04+00:00"
-    },
-    {
-     "title": "Should You Buy Oracle Stock After Its Latest Results?",
-     "source": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV19INERfQUdlX3NXVlpaZWN4aGl5VHNRVkRPam5EMi13bEJma2x2Tk9aQ3c2QzUzZXItckhqSVdnUHVxaEdkX3lpNUMwb0Ztb1phdkVJRWljNExwaXpCU3FNb0R0WkVqNTI2TU8zS2JQWk5VVnQySzRuRXV4c3NZSWlIWGFLODFfXzF6UjdwRHBWTDJ6ZlZLOWdUMA?oc=5",
-     "published": "2026-12-15T21:23:02+00:00"
-    },
-    {
      "title": "Oracle Stock: 3 Key Takeaways Investors Should Know",
      "source": "Motley Fool",
      "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-3-key-takeaways-210113013.html",
@@ -485,17 +488,17 @@
     }
    ],
    "catalyst": {
-    "type": "contract",
-    "label": "Contrato / alianza",
-    "quality": 0.6,
-    "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
-    "confidence": 0.2
+    "type": "earnings",
+    "label": "Resultados trimestrales",
+    "quality": 0.85,
+    "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
+    "confidence": 1.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 3.9,
     "rvol": 8.5,
-    "catalyst": 18.0,
+    "catalyst": 25.5,
     "close": 7.7,
     "size": 10.0
    },
@@ -520,7 +523,8 @@
     "points": 6,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": "2026-12-14T16:00:00-05:00"
   },
   {
    "symbol": "MANE",
@@ -545,19 +549,31 @@
    "market_time": 1797368402,
    "market_date": "2026-12-15",
    "market_state": "POST",
-   "score": 41.0,
+   "score": 38.0,
    "news": [
-    {
-     "title": "Absci’s Mixed Readout Lifts MANE: Citi Sees No Threat To Veradermics’ Hair-Loss Lead",
-     "source": "Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdUVnY2RrUmZSR1pzNFNyamdlY1BGQzNZdHMyV0ZDeVRnZHNKT3gwRC1EVHdHcGs3bV9MYW1YN3M4S05IcTUyRjdWLXVHbGN6RHoxS3NiZENONWJqWnFsSi1PZkJFNk9RdEh1Nm9uT0plcmVBMDNjNktZamJhSERyVGFXVF9waWxIV1lnRWFHZ08tVFBtOXdQZUMwUGlZUUZUeHhvQTgyZmxGalFpeU94QzJrWmxUd0lfNVROQ0JteGlLcmVLcjFoZHVXdndtbV9ncGhZUDNHQmJsRjhpMUdqYXR1Y3VqdjZUeXNmOUt4MUJmRnhHS3REWjgxemlfZEFrWWFlWHY0aEZFTWsxZmdDYl9Jam94X2c5c2tXcW5BLWthaUU?oc=5",
-     "published": "2026-12-15T17:55:21+00:00"
-    },
     {
      "title": "MANE Stock Clocks Double-Digit Gains After Rival Absci’s Hair-Loss Data: Citi Says It Won’t Change The Longer-Term Competitive Picture",
      "source": "Yahoo Finance",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOVdDeExkaHZVaUQySUw5UVFQZWtMYmxydVN6MVZIUHdvUS1fWDYyTVZmLTdjWlA0ZTRJODY2aTJ5MnRRODhZQjRfUHc2NkNVcDJPZzMtTkZIdlhmR2V0THdKWkVPUXJ3ZU5lTGNtS0ctTnN1bHMzM1B6WkZKSUMzQ1JrUlRReHZXNklOTkI5bEhYQzRWQXJlekl4WQ?oc=5",
      "published": "2026-12-15T17:51:24+00:00"
+    },
+    {
+     "title": "Veradermics (MANE) Jumps 14% as Rival Absci Falls on Hair Loss Trial Data",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1dMb3ZoekZSOVhaY2dDTFpackpKMUZQMlhITENsWmxxajBBS0xuYzZnYThaU1kyWFYtclZzcFZsb0t1ajB4WWphejR0ZHZLU2g4bzlVM1pRbHpab2w2WHFJVVNSd3M2WWhsYk03N1Y5UmV2cE9DZFdrb2xzQV9nME5TN3AxXzVJVjZzUmRYNEZlSzRfd19MZGlNYV9nUlhhY0M0WENMRERpSjlkVUE?oc=5",
+     "published": "2026-12-15T17:06:21+00:00"
+    },
+    {
+     "title": "Veradermics Soars 12% as Rival Absci Sinks 37% on Hair-Loss Data It Says “Exceeded Our Expectations”",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSGsxcl9mZGNqelA3LXVnb0JkTjBuY3FwSmxPVFdCZWVZdWd4LXl3U1RXd0o0Y3BwNGI5WGZaZkdLeGtfMnFJRldCUFBTMHhTNnRPUnB1d2lGejhhbTNkbjR5T0g4N01CNFpCSHcycFFDUnZWX0JkZENIek9QWFVFZ0M0d3RkaXc4QlNjRXBHbmd5S2dYYWlEbUh5T3B3akpUeG03UWlIUEJQLWVrT19VbjdJd1o5VlVFdlVjM0RmSEdPQW9oU2Q5MERNTXYtbnk4czJxUVdUNkgzTk9NYXNCa0ZJQm42dE9JVjdZV1Z3a0ExTVVxb0E?oc=5",
+     "published": "2026-12-15T15:41:36+00:00"
+    },
+    {
+     "title": "Absci’s Mixed Readout Lifts MANE: Citi Sees No Threat To Veradermics’ Hair-Loss Lead",
+     "source": "Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdUVnY2RrUmZSR1pzNFNyamdlY1BGQzNZdHMyV0ZDeVRnZHNKT3gwRC1EVHdHcGs3bV9MYW1YN3M4S05IcTUyRjdWLXVHbGN6RHoxS3NiZENONWJqWnFsSi1PZkJFNk9RdEh1Nm9uT0plcmVBMDNjNktZamJhSERyVGFXVF9waWxIV1lnRWFHZ08tVFBtOXdQZUMwUGlZUUZUeHhvQTgyZmxGalFpeU94QzJrWmxUd0lfNVROQ0JteGlLcmVLcjFoZHVXdndtbV9ncGhZUDNHQmJsRjhpMUdqYXR1Y3VqdjZUeXNmOUt4MUJmRnhHS3REWjgxemlfZEFrWWFlWHY0aEZFTWsxZmdDYl9Jam94X2c5c2tXcW5BLWthaUU?oc=5",
+     "published": "2026-12-15T17:55:21+00:00"
     },
     {
      "title": "Why is Veradermics stock surging today?",
@@ -582,32 +598,20 @@
      "source": "MarketBeat",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMTJEREFzWjVWNFlPbDRwMVd1STBsMDVId2dfTWVqWWVYd0NwcS1fd3dremt3dzlON2JqYlFhaXhwTlNHZkgtX2RKSmZuMS1IQjhCWlYzNXpkdnJ1SXgzY3NPS2g0empwOU53TVZfNkp6b0phbm9pODh1Tm1QMi1oajF6VFZ3TGFZR1RCSlV2Ym9NZGFEQkZkSWJvQjZWaUFnS3IzWDR1RVNabGs?oc=5",
      "published": "2026-12-15T17:08:25+00:00"
-    },
-    {
-     "title": "Veradermics (MANE) Jumps 14% as Rival Absci Falls on Hair Loss Trial Data",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1dMb3ZoekZSOVhaY2dDTFpackpKMUZQMlhITENsWmxxajBBS0xuYzZnYThaU1kyWFYtclZzcFZsb0t1ajB4WWphejR0ZHZLU2g4bzlVM1pRbHpab2w2WHFJVVNSd3M2WWhsYk03N1Y5UmV2cE9DZFdrb2xzQV9nME5TN3AxXzVJVjZzUmRYNEZlSzRfd19MZGlNYV9nUlhhY0M0WENMRERpSjlkVUE?oc=5",
-     "published": "2026-12-15T17:06:21+00:00"
-    },
-    {
-     "title": "Veradermics Soars 12% as Rival Absci Sinks 37% on Hair-Loss Data It Says “Exceeded Our Expectations”",
-     "source": "TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSGsxcl9mZGNqelA3LXVnb0JkTjBuY3FwSmxPVFdCZWVZdWd4LXl3U1RXd0o0Y3BwNGI5WGZaZkdLeGtfMnFJRldCUFBTMHhTNnRPUnB1d2lGejhhbTNkbjR5T0g4N01CNFpCSHcycFFDUnZWX0JkZENIek9QWFVFZ0M0d3RkaXc4QlNjRXBHbmd5S2dYYWlEbUh5T3B3akpUeG03UWlIUEJQLWVrT19VbjdJd1o5VlVFdlVjM0RmSEdPQW9oU2Q5MERNTXYtbnk4czJxUVdUNkgzTk9NYXNCa0ZJQm42dE9JVjdZV1Z3a0ExTVVxb0E?oc=5",
-     "published": "2026-12-15T15:41:36+00:00"
     }
    ],
    "catalyst": {
-    "type": "analyst",
-    "label": "Mejora de analista",
-    "quality": 0.6,
-    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.4
+    "type": "fda",
+    "label": "Biotech / FDA / ensayo",
+    "quality": 0.5,
+    "note": "Muy volátil: puede revertir con fuerza.",
+    "confidence": 0.7
    },
    "earnings_event": null,
    "score_parts": {
     "move": 8.3,
     "rvol": 2.3,
-    "catalyst": 18.0,
+    "catalyst": 15.0,
     "close": 8.4,
     "size": 4.0
    },
@@ -632,7 +636,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "3/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "ABVX",
@@ -857,7 +862,8 @@
     "points": 2,
     "max": 7,
     "piotroski": "3/7"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "OCUL",
@@ -938,7 +944,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.8
+    "confidence": 0.9
    },
    "earnings_event": null,
    "score_parts": {
@@ -969,7 +975,8 @@
     "points": 2,
     "max": 9,
     "piotroski": "4/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "DDOG",
@@ -1081,7 +1088,8 @@
     "points": 5,
     "max": 9,
     "piotroski": "6/9"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "BBNX",
@@ -1181,7 +1189,8 @@
     "points": 4,
     "max": 9,
     "piotroski": "5/9"
-   }
+   },
+   "reaction_report": null
   }
  ],
  "holding_up": {

@@ -950,7 +950,8 @@
     "points": 1,
     "max": 6,
     "piotroski": "4/8"
-   }
+   },
+   "reaction_report": null
   },
   {
    "symbol": "AMKR",
