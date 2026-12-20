@@ -336,10 +336,11 @@ tr:last-child td { border-bottom: 0; }
 .order-calc .calc-out b { font-size: 14px; }
 
 .slot-export { margin-top: .6rem; }
-.slot-export .export-link { width: 100%; font-size: .8rem; padding: .35rem; margin-top: .3rem; }
-.import-banner { position: sticky; top: 0; z-index: 50; margin: .5rem; padding: .8rem 1rem; border: 2px solid #2563eb;
-  border-radius: 12px; background: #eff6ff; color: #0f172a; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
+.slot-export button { background: var(--panel-2); color: var(--accent); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+.slot-export .export-link { width: 100%; background: var(--panel-2); color: var(--text); border: 1px solid var(--border); border-radius: 8px; font: inherit; font-size: 13px; padding: 6px 8px; margin-top: .3rem; }
+.import-banner { position: sticky; top: 0; z-index: 50; margin: .5rem; padding: .8rem 1rem; border: 2px solid var(--accent);
+  border-radius: 12px; background: var(--panel); color: var(--text); box-shadow: 0 4px 14px rgba(0,0,0,.25); }
 .import-banner ul { margin: .3rem 0 .4rem 1.1rem; padding: 0; }
 .import-btns { margin-top: .5rem; display: flex; gap: .5rem; }
-.import-btns button { padding: .45rem .9rem; border-radius: 8px; border: 1px solid #94a3b8; background: #fff; cursor: pointer; font-size: 1rem; }
+.import-btns button { padding: .45rem .9rem; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); cursor: pointer; font-size: 1rem; }
 .import-btns button.primary { background: #2563eb; color: #fff; border-color: #2563eb; }
