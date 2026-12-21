@@ -8022,12 +8022,12 @@
    "returns": {
     "1": 3.87,
     "5": 10.89,
-    "20": null
+    "20": -9.36
    },
    "excess": {
     "1": -0.84,
     "5": 4.64,
-    "20": null
+    "20": -15.75
    },
    "size_pts": 4.3,
    "avg_dollar_vol": 149.1
@@ -8054,12 +8054,12 @@
    "returns": {
     "1": -0.39,
     "5": 3.32,
-    "20": null
+    "20": -4.07
    },
    "excess": {
     "1": -5.1,
     "5": -2.93,
-    "20": null
+    "20": -10.46
    },
    "size_pts": 6.9,
    "avg_dollar_vol": 262.5
@@ -8086,12 +8086,12 @@
    "returns": {
     "1": 1.03,
     "5": 0.56,
-    "20": null
+    "20": -13.52
    },
    "excess": {
     "1": -3.68,
     "5": -5.69,
-    "20": null
+    "20": -19.91
    },
    "size_pts": 1.3,
    "avg_dollar_vol": 28.1
@@ -11767,12 +11767,12 @@
    "quality": "C",
    "returns": {
     "1": 4.49,
-    "5": null,
+    "5": 2.4,
     "20": null
    },
    "excess": {
     "1": 5.76,
-    "5": null,
+    "5": -2.82,
     "20": null
    }
   },
@@ -11799,12 +11799,12 @@
    "quality": "C",
    "returns": {
     "1": -3.73,
-    "5": null,
+    "5": 7.96,
     "20": null
    },
    "excess": {
     "1": -2.46,
-    "5": null,
+    "5": 2.74,
     "20": null
    }
   },
@@ -11831,12 +11831,12 @@
    "quality": "C",
    "returns": {
     "1": 9.33,
-    "5": null,
+    "5": 20.27,
     "20": null
    },
    "excess": {
     "1": 10.6,
-    "5": null,
+    "5": 15.05,
     "20": null
    }
   },
@@ -11863,12 +11863,12 @@
    "quality": "C",
    "returns": {
     "1": -6.8,
-    "5": null,
+    "5": 8.52,
     "20": null
    },
    "excess": {
     "1": -5.53,
-    "5": null,
+    "5": 3.3,
     "20": null
    }
   },
@@ -11895,12 +11895,12 @@
    "quality": "C",
    "returns": {
     "1": 1.28,
-    "5": null,
+    "5": 4.85,
     "20": null
    },
    "excess": {
     "1": 2.55,
-    "5": null,
+    "5": -0.37,
     "20": null
    }
   },
@@ -11927,12 +11927,12 @@
    "quality": "C",
    "returns": {
     "1": -5.37,
-    "5": null,
+    "5": 1.84,
     "20": null
    },
    "excess": {
     "1": -4.1,
-    "5": null,
+    "5": -3.38,
     "20": null
    }
   },
@@ -11959,12 +11959,12 @@
    "quality": "C",
    "returns": {
     "1": -1.68,
-    "5": null,
+    "5": -10.68,
     "20": null
    },
    "excess": {
     "1": -0.41,
-    "5": null,
+    "5": -15.9,
     "20": null
    }
   },
@@ -11991,12 +11991,12 @@
    "quality": "A",
    "returns": {
     "1": -2.61,
-    "5": null,
+    "5": -6.0,
     "20": null
    },
    "excess": {
     "1": -1.34,
-    "5": null,
+    "5": -11.22,
     "20": null
    }
   },
@@ -12023,12 +12023,12 @@
    "quality": "B",
    "returns": {
     "1": -0.21,
-    "5": null,
+    "5": 10.79,
     "20": null
    },
    "excess": {
     "1": 1.06,
-    "5": null,
+    "5": 5.57,
     "20": null
    }
   },
@@ -12055,12 +12055,12 @@
    "quality": "C",
    "returns": {
     "1": 0.26,
-    "5": null,
+    "5": 9.04,
     "20": null
    },
    "excess": {
     "1": 1.53,
-    "5": null,
+    "5": 3.82,
     "20": null
    }
   },
@@ -13046,12 +13046,12 @@
    "thermo": 71,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -10.96,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -11.52,
     "5": null,
     "20": null
    }
@@ -13078,12 +13078,12 @@
    "thermo": 71,
    "quality": "A",
    "returns": {
-    "1": null,
+    "1": 3.39,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 2.83,
     "5": null,
     "20": null
    }
@@ -13110,12 +13110,12 @@
    "thermo": 71,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": 5.27,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 4.71,
     "5": null,
     "20": null
    }
@@ -13142,12 +13142,12 @@
    "thermo": 71,
    "quality": "A",
    "returns": {
-    "1": null,
+    "1": -0.51,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -1.07,
     "5": null,
     "20": null
    }
@@ -13174,12 +13174,12 @@
    "thermo": 71,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": -0.21,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -0.77,
     "5": null,
     "20": null
    }
@@ -13206,12 +13206,12 @@
    "thermo": 71,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 3.45,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 2.89,
     "5": null,
     "20": null
    }
@@ -13238,12 +13238,12 @@
    "thermo": 71,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": 1.93,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 1.37,
     "5": null,
     "20": null
    }
@@ -13270,12 +13270,12 @@
    "thermo": 71,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -4.24,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -4.8,
     "5": null,
     "20": null
    }
@@ -13302,12 +13302,12 @@
    "thermo": 71,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -1.43,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -1.99,
     "5": null,
     "20": null
    }
@@ -13332,6 +13332,326 @@
    "avg_dollar_vol": 6.4,
    "spy_change": 1.15,
    "thermo": 71,
+   "quality": "C",
+   "returns": {
+    "1": -5.98,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": -6.54,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "MLYS",
+   "name": "Mineralys Therapeutics, Inc.",
+   "rank": 1,
+   "score": 52.7,
+   "price": 13.68,
+   "change_pct": 8.23,
+   "rvol": 5.83,
+   "catalyst": "fda",
+   "catalyst_label": "Biotech / FDA / ensayo",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -71.29,
+   "close_strength": 0.62,
+   "day_gap": 13.53,
+   "size_pts": 0.4,
+   "avg_dollar_vol": 22.6,
+   "spy_change": 0.56,
+   "thermo": 73,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "RBLX",
+   "name": "Roblox Corporation",
+   "rank": 2,
+   "score": 38.7,
+   "price": 78.08,
+   "change_pct": 8.67,
+   "rvol": 1.74,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 2,
+   "ath_status": "mid",
+   "pct_from_ath": -48.15,
+   "close_strength": 0.77,
+   "day_gap": 1.48,
+   "size_pts": 8.7,
+   "avg_dollar_vol": 877.9,
+   "spy_change": 0.56,
+   "thermo": 73,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "RIVN",
+   "name": "Rivian Automotive, Inc.",
+   "rank": 3,
+   "score": 38.2,
+   "price": 13.86,
+   "change_pct": 10.26,
+   "rvol": 1.52,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -92.28,
+   "close_strength": 0.92,
+   "day_gap": 1.35,
+   "size_pts": 6.6,
+   "avg_dollar_vol": 413.1,
+   "spy_change": 0.56,
+   "thermo": 73,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "PS",
+   "name": "Pershing Square Inc.",
+   "rank": 4,
+   "score": 35.9,
+   "price": 37.56,
+   "change_pct": 8.18,
+   "rvol": 1.92,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -37.81,
+   "close_strength": 0.7,
+   "day_gap": 6.16,
+   "size_pts": 5.9,
+   "avg_dollar_vol": 25.5,
+   "spy_change": 0.56,
+   "thermo": 73,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "GM",
+   "name": "General Motors Company",
+   "rank": 5,
+   "score": 35.7,
+   "price": 91.43,
+   "change_pct": 7.44,
+   "rvol": 1.63,
+   "catalyst": "corporate",
+   "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+   "appearance": 1,
+   "ath_status": "near",
+   "pct_from_ath": -2.42,
+   "close_strength": 0.9,
+   "day_gap": 1.72,
+   "size_pts": 9.4,
+   "avg_dollar_vol": 771.0,
+   "spy_change": 0.56,
+   "thermo": 73,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "AGLT",
+   "name": "Agility Robotics, Inc.",
+   "rank": 6,
+   "score": 35.2,
+   "price": 16.17,
+   "change_pct": 19.87,
+   "rvol": 2.34,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 2,
+   "ath_status": "mid",
+   "pct_from_ath": -17.88,
+   "close_strength": 0.97,
+   "day_gap": 6.71,
+   "size_pts": 3.0,
+   "avg_dollar_vol": 61.1,
+   "spy_change": 0.56,
+   "thermo": 73,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "ASTS",
+   "name": "AST SpaceMobile, Inc.",
+   "rank": 7,
+   "score": 33.9,
+   "price": 32.83,
+   "change_pct": 16.75,
+   "rvol": 3.24,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -75.47,
+   "close_strength": 0.29,
+   "day_gap": 15.52,
+   "size_pts": 5.6,
+   "avg_dollar_vol": 549.9,
+   "spy_change": 0.56,
+   "thermo": 73,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "LYNX",
+   "name": "Lyntris Inc.",
+   "rank": 8,
+   "score": 33.6,
+   "price": 17.49,
+   "change_pct": 15.67,
+   "rvol": 2.94,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "new_ath",
+   "pct_from_ath": -0.34,
+   "close_strength": 0.98,
+   "day_gap": 0.73,
+   "size_pts": 1.5,
+   "avg_dollar_vol": 9.4,
+   "spy_change": 0.56,
+   "thermo": 73,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "HSAI",
+   "name": "Hesai Group",
+   "rank": 9,
+   "score": 30.4,
+   "price": 17.39,
+   "change_pct": 8.72,
+   "rvol": 1.92,
+   "catalyst": "contract",
+   "catalyst_label": "Contrato / alianza",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -43.65,
+   "close_strength": 0.47,
+   "day_gap": 6.51,
+   "size_pts": 2.2,
+   "avg_dollar_vol": 27.9,
+   "spy_change": 0.56,
+   "thermo": 73,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "symbol": "PRAX",
+   "name": "Praxis Precision Medicines, Inc.",
+   "rank": 10,
+   "score": 29.3,
+   "price": 339.62,
+   "change_pct": 8.09,
+   "rvol": 1.55,
+   "catalyst": "fda",
+   "catalyst_label": "Biotech / FDA / ensayo",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -62.85,
+   "close_strength": 0.7,
+   "day_gap": 0.58,
+   "size_pts": 4.9,
+   "avg_dollar_vol": 210.7,
+   "spy_change": 0.56,
+   "thermo": 73,
    "quality": "C",
    "returns": {
     "1": null,
