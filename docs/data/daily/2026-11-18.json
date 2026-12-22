@@ -748,6 +748,12 @@
    "score": 34.3,
    "news": [
     {
+     "title": "Akamai Technologies, Inc. (AKAM) Stock: Surge 8% on Microsoft Security Partnership",
+     "source": "Blockonomi",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUpPb0wtS3pGcXk5eDBqRi1ZNkVUVE9rRE41VXZYN3hPQmlDeG1IV0RIR0tERk11M3ZOczFCR2xYNkM3WER3V09ESzV4WUs1ejJ4eldscEk3UGd6dkdEamY0U1F4bW44MkZYS1JVbVJhNld5LVRqakpmN0RXemVoUWIzeFBzclhjVllTaGxHNlExdUFsb1RGeF9ibkw0TWlJQUE?oc=5",
+     "published": "2026-11-18T21:37:00+00:00"
+    },
+    {
      "title": "Akamai Technologies Inc. stock outperforms competitors on strong trading day",
      "source": "MarketWatch",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUXZWTVd0d3JqQjZmQmZKd1BCWGctY29Qb3h4VEMzY2s2dWZoM0xyU0RkMnV0TUtyNVVCaEtUQ2ZVMG1GbWdFbThHMGItOFRFWnVLdWlpbkZMMTA5Ykg3ZjBBcGFRekpnVm1PQlpsVnlLRWY3Z2tJYlZPLThQaFlPdk4zUW1hb3o2Nm9iczdxQWFOOVBQNndSTjZIR1Nia3BvNU9kWDNLZGk4U2VlanI4MUJ0MG85T01ZNU05NUcxRUM2RmotY05ibk9tNXhDcWxt?oc=5",
@@ -758,12 +764,6 @@
      "source": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON2pibEdHbmYyRUkzSHZLaFBaMHJyaUJGSjdteUtvUzMzOVMxT29Oam5YR2JQVWpWYXBrSUdHUEFJX3B1T0F2eEVIbUhIQTlHVjdNLXF4OExKa0h1WUhUVFFXdW5abkdXeHZ1bGxsczN6S2t4Q3EtZnBaMVY1SHNNOUtxUjhMWl9CQ1pfNzFSbUMzdmZUZDV2SUJfQlVOUG1xUWpCRWFJbklVdHg5aFQ2QVYySHlxSjlKMHFV?oc=5",
      "published": "2026-11-18T23:47:58+00:00"
-    },
-    {
-     "title": "Akamai Technologies, Inc. (AKAM) Stock: Surge 8% on Microsoft Security Partnership",
-     "source": "Blockonomi",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUpPb0wtS3pGcXk5eDBqRi1ZNkVUVE9rRE41VXZYN3hPQmlDeG1IV0RIR0tERk11M3ZOczFCR2xYNkM3WER3V09ESzV4WUs1ejJ4eldscEk3UGd6dkdEamY0U1F4bW44MkZYS1JVbVJhNld5LVRqakpmN0RXemVoUWIzeFBzclhjVllTaGxHNlExdUFsb1RGeF9ibkw0TWlJQUE?oc=5",
-     "published": "2026-11-18T21:37:00+00:00"
     },
     {
      "title": "After selling 3,100 shares in September, an Akamai Technologies (AKAM) officer proposes another sale.",
@@ -797,10 +797,10 @@
     }
    ],
    "catalyst": {
-    "type": "analyst",
-    "label": "Mejora de analista",
+    "type": "contract",
+    "label": "Contrato / alianza",
     "quality": 0.6,
-    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
+    "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
     "confidence": 0.3
    },
    "earnings_event": null,

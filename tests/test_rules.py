@@ -135,6 +135,14 @@ class Catalysts(unittest.TestCase):
             with self.subTest(sym):
                 self.assertEqual(kind(sym, name, [title], day=day), want)
 
+    def test_audit_22dec_headlines(self):
+        for title in ("Why Is AST SpaceMobile (NASDAQ:ASTS) Stock Surging Today? AT&T, Verizon and T-Mobile Pick Satellite Partner",
+                      "AST SpaceMobile Lands AT&T/T-Mobile/Verizon D2D Deal"):
+            with self.subTest(title):
+                self.assertEqual(kind("ASTS", "AST SpaceMobile, Inc.", [title], day="2026-12-21"), "contract")
+        self.assertNotEqual(kind("RIVN", "Rivian Automotive, Inc.", [  # compara dos empresas, no es un analista
+            "Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why"], day="2026-12-21"), "analyst")
+
     def test_reaction_session_is_earnings(self):  # ORCL 15-dic: resultados del 14 tras el cierre
         r = {"symbol": "ORCL", "news": [{"title": "Head In The Cloud, As Everything Else Contracts For Oracle (NYSE:ORCL)"}],
              "earnings_ts": None, "market_date": "2026-12-15", "reaction_report": "2026-12-14T16:00:00-05:00"}

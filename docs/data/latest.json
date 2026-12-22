@@ -265,7 +265,7 @@
     "label": "Mejora de analista",
     "quality": 0.6,
     "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.4
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
@@ -323,7 +323,7 @@
    "market_time": 1797886800,
    "market_date": "2026-12-21",
    "market_state": "POST",
-   "score": 38.2,
+   "score": 23.2,
    "news": [
     {
      "title": "Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why",
@@ -376,17 +376,17 @@
    ],
    "reaction_report": null,
    "catalyst": {
-    "type": "analyst",
-    "label": "Mejora de analista",
-    "quality": 0.6,
-    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.2
+    "type": "none",
+    "label": "Sin noticia clara",
+    "quality": 0.1,
+    "note": "Precaución: subida sin catalizador identificable.",
+    "confidence": 0.0
    },
    "earnings_event": null,
    "score_parts": {
     "move": 4.3,
     "rvol": 0.1,
-    "catalyst": 18.0,
+    "catalyst": 3.0,
     "close": 9.2,
     "size": 6.6
    },
@@ -606,7 +606,7 @@
     "label": "Evento corporativo (spin-off, índice, salida a bolsa)",
     "quality": 0.5,
     "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
-    "confidence": 0.4
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
@@ -777,8 +777,26 @@
    "market_time": 1797886801,
    "market_date": "2026-12-21",
    "market_state": "POST",
-   "score": 33.9,
+   "score": 48.9,
    "news": [
+    {
+     "title": "Is AST SpaceMobile Stock a Buy After AT&T, Verizon, and T-Mobile's Joint Venture Picked It as a Satellite Partner?",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-stock-buy-t-205702277.html",
+     "published": "2026-12-21T20:57:02+00:00"
+    },
+    {
+     "title": "AST SpaceMobile Lands AT&T/T-Mobile/Verizon D2D Deal",
+     "source": "Aviation Week",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzNKOUNqX2N0RzFzTl9pZmNhc3I3MDdMa1ZfNTNGOUItNWFmcng5LUJRNTV4N0VOa25uTTB2SnV1SnNVOHRNWGh2RXkxZEdRMmdtdDdFeDBXMVhMX2ljaTNreDhXSXJKSllWalNfWDVlTDVMRHlvSTFubkx1SEkwRmdEZEdQVHRPeHpVcUVoQlhzd2MzUi1PVDhSNmh6dw?oc=5",
+     "published": "2026-12-21T19:40:34+00:00"
+    },
+    {
+     "title": "Why Is AST SpaceMobile (NASDAQ:ASTS) Stock Surging Today? AT&T, Verizon and T-Mobile Pick Satellite Partner",
+     "source": "Stocks Down Under",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BT3JDVzJPODVQRVBEdGR1aEFHRVpVNmYxbzg5MjQzWktpeTY0V2d3T0IxdlVlWDRCUXptMTFuZi1WakZ2bVNOcmU3Tm51Q2N1bnZhMUZHaGs3UUVfdy1jZ2JYNUFmdUhhalhfR3ZFcHAzNnh1bEFZ?oc=5",
+     "published": "2026-12-21T19:11:50+00:00"
+    },
     {
      "title": "Why Is AST SpaceMobile Stock Up Today? Shares Jump 16.75% After AT&T-Verizon-T-Mobile Venture Picks It",
      "source": "Around Prague",
@@ -790,12 +808,6 @@
      "source": "Barron's",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WFJJSUl0aGpOVFNPRDlIZkY1ZVNMSGtRWHRwU3ZfZ3gxT3hqUkdsekxybTllN0NWRzBTajBYRldJampaQjN3UkxsbF9oTG9hQXhNckpBRWstYThuVkN4RnBRekg?oc=5",
      "published": "2026-12-21T21:12:00+00:00"
-    },
-    {
-     "title": "Is AST SpaceMobile Stock a Buy After AT&T, Verizon, and T-Mobile's Joint Venture Picked It as a Satellite Partner?",
-     "source": "Motley Fool",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-stock-buy-t-205702277.html",
-     "published": "2026-12-21T20:57:02+00:00"
     },
     {
      "title": "AST SpaceMobile shares jumped after a carrier-o...",
@@ -814,33 +826,21 @@
      "source": "Coinpaper",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1RtU1JiTThJMVQwSHJSNWtHQkF4VVBSVS1mOGJJbExFRnJrMXMzR21fdkNJQW50ZHRWaExlODY4dmZGV3pUbGJ5dDhONWJSM1QtZ2VocmtBSFBzVEJxQmFtQ0lSVGVIdDE5QzNOUHdrNE5sV1JmR29QYmRqT0dCczlvT1Jsb2Y3eEllOVNhWFZCaEpvYkdyNko5dk5sWFY5amtDV3lTRkJsemRn?oc=5",
      "published": "2026-12-21T20:22:32+00:00"
-    },
-    {
-     "title": "AST SpaceMobile Lands AT&T/T-Mobile/Verizon D2D Deal",
-     "source": "Aviation Week",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzNKOUNqX2N0RzFzTl9pZmNhc3I3MDdMa1ZfNTNGOUItNWFmcng5LUJRNTV4N0VOa25uTTB2SnV1SnNVOHRNWGh2RXkxZEdRMmdtdDdFeDBXMVhMX2ljaTNreDhXSXJKSllWalNfWDVlTDVMRHlvSTFubkx1SEkwRmdEZEdQVHRPeHpVcUVoQlhzd2MzUi1PVDhSNmh6dw?oc=5",
-     "published": "2026-12-21T19:40:34+00:00"
-    },
-    {
-     "title": "Why Is AST SpaceMobile (NASDAQ:ASTS) Stock Surging Today? AT&T, Verizon and T-Mobile Pick Satellite Partner",
-     "source": "Stocks Down Under",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BT3JDVzJPODVQRVBEdGR1aEFHRVpVNmYxbzg5MjQzWktpeTY0V2d3T0IxdlVlWDRCUXptMTFuZi1WakZ2bVNOcmU3Tm51Q2N1bnZhMUZHaGs3UUVfdy1jZ2JYNUFmdUhhalhfR3ZFcHAzNnh1bEFZ?oc=5",
-     "published": "2026-12-21T19:11:50+00:00"
     }
    ],
    "reaction_report": null,
    "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
+    "type": "contract",
+    "label": "Contrato / alianza",
+    "quality": 0.6,
+    "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
+    "confidence": 0.7
    },
    "earnings_event": null,
    "score_parts": {
     "move": 10.8,
     "rvol": 11.6,
-    "catalyst": 3.0,
+    "catalyst": 18.0,
     "close": 2.9,
     "size": 5.6
    },
@@ -1131,7 +1131,7 @@
     "label": "Biotech / FDA / ensayo",
     "quality": 0.5,
     "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 0.9
+    "confidence": 1
    },
    "earnings_event": null,
    "score_parts": {
@@ -1177,7 +1177,7 @@
     "change_since_pct": 27.02,
     "from_peak_pct": 0.0,
     "sessions_since": 2,
-    "last_rvol": 2.03,
+    "last_rvol": 2.11,
     "catalyst_label": "Movimiento sectorial / macro",
     "appearances": 1
    },
@@ -1190,7 +1190,7 @@
     "change_since_pct": 22.77,
     "from_peak_pct": 0.0,
     "sessions_since": 10,
-    "last_rvol": 0.65,
+    "last_rvol": 0.66,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -1203,7 +1203,7 @@
     "change_since_pct": 21.05,
     "from_peak_pct": 0.0,
     "sessions_since": 10,
-    "last_rvol": 1.7,
+    "last_rvol": 1.72,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -1216,7 +1216,7 @@
     "change_since_pct": 19.63,
     "from_peak_pct": 0.0,
     "sessions_since": 8,
-    "last_rvol": 1.49,
+    "last_rvol": 1.5,
     "catalyst_label": "Contrato / alianza",
     "appearances": 1
    },
@@ -1229,7 +1229,7 @@
     "change_since_pct": 18.49,
     "from_peak_pct": 0.0,
     "sessions_since": 4,
-    "last_rvol": 1.24,
+    "last_rvol": 1.27,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -1242,7 +1242,7 @@
     "change_since_pct": 18.03,
     "from_peak_pct": 0.0,
     "sessions_since": 7,
-    "last_rvol": 1.28,
+    "last_rvol": 1.3,
     "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
@@ -1281,7 +1281,7 @@
     "change_since_pct": 14.49,
     "from_peak_pct": 0.0,
     "sessions_since": 9,
-    "last_rvol": 0.84,
+    "last_rvol": 0.87,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -1289,12 +1289,12 @@
     "symbol": "AVGO",
     "name": "Broadcom Inc.",
     "picked_on": "2026-12-11",
-    "picked_price": 350.8,
+    "picked_price": 350.15,
     "price": 399.79,
-    "change_since_pct": 13.97,
+    "change_since_pct": 14.18,
     "from_peak_pct": 0.0,
     "sessions_since": 6,
-    "last_rvol": 0.73,
+    "last_rvol": 0.76,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -1307,7 +1307,7 @@
     "change_since_pct": 13.21,
     "from_peak_pct": -5.56,
     "sessions_since": 7,
-    "last_rvol": 0.59,
+    "last_rvol": 0.78,
     "catalyst_label": "Biotech / FDA / ensayo",
     "appearances": 1
    },
@@ -1320,7 +1320,7 @@
     "change_since_pct": 12.58,
     "from_peak_pct": 0.0,
     "sessions_since": 3,
-    "last_rvol": 0.96,
+    "last_rvol": 0.98,
     "catalyst_label": "OPA / la compran",
     "appearances": 1
    },
@@ -1333,7 +1333,7 @@
     "change_since_pct": 11.99,
     "from_peak_pct": -1.71,
     "sessions_since": 9,
-    "last_rvol": 0.79,
+    "last_rvol": 0.89,
     "catalyst_label": "Sin noticia clara",
     "appearances": 2
    },
@@ -1515,7 +1515,7 @@
     "change_since_pct": 5.73,
     "from_peak_pct": 0.0,
     "sessions_since": 9,
-    "last_rvol": 0.77,
+    "last_rvol": 0.79,
     "catalyst_label": "Mejora de analista",
     "appearances": 3
    },
@@ -1528,7 +1528,7 @@
     "change_since_pct": 5.27,
     "from_peak_pct": 0.0,
     "sessions_since": 1,
-    "last_rvol": 1.26,
+    "last_rvol": 1.29,
     "catalyst_label": "Resultados trimestrales",
     "appearances": 1
    },
@@ -1567,7 +1567,7 @@
     "change_since_pct": 4.67,
     "from_peak_pct": -2.21,
     "sessions_since": 2,
-    "last_rvol": 1.74,
+    "last_rvol": 1.77,
     "catalyst_label": "Resultados trimestrales",
     "appearances": 1
    },
@@ -1593,7 +1593,7 @@
     "change_since_pct": 3.45,
     "from_peak_pct": 0.0,
     "sessions_since": 1,
-    "last_rvol": 1.16,
+    "last_rvol": 1.17,
     "catalyst_label": "Contrato / alianza",
     "appearances": 1
    },
@@ -1619,7 +1619,7 @@
     "change_since_pct": 3.33,
     "from_peak_pct": -1.73,
     "sessions_since": 8,
-    "last_rvol": 0.57,
+    "last_rvol": 0.59,
     "catalyst_label": "Resultados trimestrales",
     "appearances": 1
    },
@@ -1632,7 +1632,7 @@
     "change_since_pct": 2.66,
     "from_peak_pct": 0.0,
     "sessions_since": 2,
-    "last_rvol": 0.7,
+    "last_rvol": 0.71,
     "catalyst_label": "Movimiento sectorial / macro",
     "appearances": 1
    },
@@ -1658,7 +1658,7 @@
     "change_since_pct": 2.43,
     "from_peak_pct": -1.05,
     "sessions_since": 6,
-    "last_rvol": 0.69,
+    "last_rvol": 0.7,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -1684,7 +1684,7 @@
     "change_since_pct": 2.3,
     "from_peak_pct": 0.0,
     "sessions_since": 8,
-    "last_rvol": 0.82,
+    "last_rvol": 0.83,
     "catalyst_label": "Resultados trimestrales",
     "appearances": 1
    },

@@ -309,16 +309,16 @@
      "published": "2026-11-06T18:54:06+00:00"
     },
     {
-     "title": "Firefly Aerospace (FLY), Is Its 59% Undervaluation Case Enough?",
-     "source": "Simply Wall St",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeE9CVlprUGN0X2hXVlBvYmZNc1hYbklabGxRT08xUFlhdG1xajM2aVpYYnpQallKZE52LXA4VmFlaE14cExCS3lGZUpFa09ERTNabVJyUTdrWkNaVmZHQTJaMmFkaFJMVVNud01GOUtTZUpCcmlmZkxqR2ttMlJXQnVkWmsyaGNrRDNEY0pEb0FFRV82cE94VDFqUWtNaDRnU2JkOXQ1dHlSMTJfa1FVZ2ZPMmdSOWhZMlpvbWN3WW04WkFUUEE5VUdFX1dpdGJjNWFVTdIB2gFBVV95cUxObXhNVVdhaU1nZjBJYVRkcnh1cUhLWHMtTERrR0h1M2Z3TGdTcXhaYl90X1luNEdSY1JMcF9UQnRsX1JyQ2dMSDZrd3ZEVWZyN3lVRjZOc3FJaEZFRWx3NGwzVk5zTmY1ZFB4dWdNUDZZc3huZEUtZEZ6S0ZPcGROUkZDdDJJSkNFZDdVd3hRT0FGSEM4Vm91c00yVDRYa2lIaGtRWHJxUWxWaTZYVUJoV0dkWWQya3FxOFRjV0tLeHo2N2N2M0p6YmM1UzdNX3JqT3pfNlBKREw0Zw?oc=5",
-     "published": "2026-11-06T22:23:05+00:00"
-    },
-    {
      "title": "Cedar Park's Firefly Aerospace signs $1.3B deal",
      "source": "KVUE",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmpSQlJOLS1Td04wcmh6N1cwQ0JnVnBNdkVYOXZVWlcxUUhxanAzUkk2cTZmMGtzN2psVG1sSmFHSGdaTnVsRGlTcVJPaTZrRWJQWC13Zlhvb0UzeWlWOFgyVTRIOHdHRHZpcXZNM3BnaWJaeFhPN3czMC1NNkpnMnpGN3JvSUY2RHVJeTdLV3E0My02cmx6amlvUHJFNW40QlJUOXVKMXZld3B1MkZaM3gtdUtmOGtaVHVFSm40cVdTVGc?oc=5",
      "published": "2026-11-06T22:16:11+00:00"
+    },
+    {
+     "title": "Firefly Aerospace (FLY), Is Its 59% Undervaluation Case Enough?",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeE9CVlprUGN0X2hXVlBvYmZNc1hYbklabGxRT08xUFlhdG1xajM2aVpYYnpQallKZE52LXA4VmFlaE14cExCS3lGZUpFa09ERTNabVJyUTdrWkNaVmZHQTJaMmFkaFJMVVNud01GOUtTZUpCcmlmZkxqR2ttMlJXQnVkWmsyaGNrRDNEY0pEb0FFRV82cE94VDFqUWtNaDRnU2JkOXQ1dHlSMTJfa1FVZ2ZPMmdSOWhZMlpvbWN3WW04WkFUUEE5VUdFX1dpdGJjNWFVTdIB2gFBVV95cUxObXhNVVdhaU1nZjBJYVRkcnh1cUhLWHMtTERrR0h1M2Z3TGdTcXhaYl90X1luNEdSY1JMcF9UQnRsX1JyQ2dMSDZrd3ZEVWZyN3lVRjZOc3FJaEZFRWx3NGwzVk5zTmY1ZFB4dWdNUDZZc3huZEUtZEZ6S0ZPcGROUkZDdDJJSkNFZDdVd3hRT0FGSEM4Vm91c00yVDRYa2lIaGtRWHJxUWxWaTZYVUJoV0dkWWQya3FxOFRjV0tLeHo2N2N2M0p6YmM1UzdNX3JqT3pfNlBKREw0Zw?oc=5",
+     "published": "2026-11-06T22:23:05+00:00"
     },
     {
      "title": "FireFly Aerospace announces $1.3B rocket engine pact with AST SpaceMobile",
@@ -344,7 +344,7 @@
     "label": "Contrato / alianza",
     "quality": 0.6,
     "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
-    "confidence": 0.9
+    "confidence": 1
    },
    "earnings_event": {
     "timing": "upcoming",

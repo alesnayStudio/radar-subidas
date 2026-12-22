@@ -75,10 +75,12 @@ PATTERNS = {
     "fda": r"\bfda\b|approv(al|es|ed)|phase\s*(1|2|3|i{1,3})\b|\btrial\b|clinical|topline|breakthrough therapy|\bema\b"
            # "Shares Gain 15% on Psoriasis Data"
            r"|\b(psoriasis|cancer|tumou?r|leukemia|lymphoma|obesity|depression|alzheimer\S*|hair-loss|asthma|eczema)\b.{0,20}\bdata\b",
-    "analyst": r"\bupgrad(?!\w* (their |its )?(servers|systems|devices|hardware|infrastructure|networks?|pcs?|fleet)\b)|price target (raise|hike|boost)|raises? (price )?target|initiat\w* (coverage|at)|overweight|outperform|buy rating|bullish (call|on)|top (\d{4} )?picks?\b"
+    "analyst": r"\bupgrad(?!\w* (their |its )?(servers|systems|devices|hardware|infrastructure|networks?|pcs?|fleet)\b)|price target (raise|hike|boost)|raises? (price )?target|initiat\w* (coverage|at)|overweight|(?<!will )(?<!could )(?<!can )\boutperform\b|buy rating|bullish (call|on)|top (\d{4} )?picks?\b"
                # "Morgan Stanley Call Sends TeraWulf Stock Surging", "Goldman says ... mispriced"
                r"|\b(morgan stanley|goldman|jpmorgan|j\.?p\.? ?morgan|bank of america|bofa|citi(group)?|ubs|barclays|wells fargo|jefferies|bernstein|deutsche bank|evercore|piper sandler|raymond james|mizuho|btig|needham|wedbush|oppenheimer|cantor|truist|stifel|hsbc|kepler)\b.{0,40}\b(call|says|sees|names|picks|bullish|upgrade)",
-    "contract": r"contract|partnership|partners with|(?<!credit )agreement(?! to sell)|collaborat|awarded|\border\b|deal with|selected (by|as)",
+    "contract": r"contract|partnership|partners with|(?<!credit )agreement(?! to sell)|collaborat|awarded|\border\b|deal with|selected (by|as)"
+                # "AT&T, Verizon and T-Mobile Pick Satellite Partner", "AST SpaceMobile Lands AT&T/T-Mobile/Verizon D2D Deal"
+                r"|\bpick(s|ed)?\b.{0,40}\bpartner\b|\b(lands?|inks?|signs?|secures?|wins?)\b.{0,40}\bdeal\b",
     "corporate": r"spin-?off|completes? (the )?separation|separation from|begins (trading|operations) as|\bipo\b|trading debut|debut|added to (the )?(s&p|nasdaq|russell)|join(s|ing)? (the )?(s&p|nasdaq-100|russell)|index (inclusion|addition)"
                  r"|(smallcap 600|midcap 400|s&p 500|nasdaq-100) (addition|entry|inclusion|debut)"
                  r"|\b(to sell|sells|selling|sale of)\b.{0,60}\b(segment|division|business|unit)\b",

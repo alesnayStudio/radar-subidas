@@ -625,7 +625,7 @@
     "label": "Biotech / FDA / ensayo",
     "quality": 0.5,
     "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 1.0
+    "confidence": 1
    },
    "score_parts": {
     "move": 1.3,

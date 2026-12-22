@@ -1121,20 +1121,8 @@
    "market_time": 1795467602,
    "market_date": "2026-11-23",
    "market_state": "PREPRE",
-   "score": 43.9,
+   "score": 37.9,
    "news": [
-    {
-     "title": "Amphenol Corp. Cl A stock outperforms competitors on strong trading day",
-     "source": "MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd0dtSGFJMTh0YzlQRVlublY0WW5OWC1vZkt1cTB6VEdrNlpmVnVsNU1XdlRGYVZ0dWV6WmdEaU9SenhDS05uX0gyOGpvMG9nNldNWnNfanpUSlN2N0FDTW5wX2hEYnVlLXBHMzYxVjh2d0JKMTZDZXlzZGR1WkVDXzlxUWtXLS1DUVc0LWtwazlKZzA4RDdWWWszNGFPTk9GVFJneW5xN2NURFltYVk1Vlp5RlVqZTlSUXlyQmJJeENqaVE3QVVJMzZ3?oc=5",
-     "published": "2026-11-23T21:30:00+00:00"
-    },
-    {
-     "title": "A Look at Amphenol Corp (APH) After 11.0% Gain -- GF Value $91.34 vs Price $77.41",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlpHOV9OelZLd3A2c0xkM0lWdkpUWkwwckpUci1zaDdQRTBBR3VLVUQtcG5oUzJRSGVRTWtLR1hjVVpxN3hUQTlITWRmM1d0ZnVKdlNhMm9kc2xfUkZuRXlSUWc3Ykg3Sm1SUnlWNWVRRi1uWnlPNG5lX2xodUc5Y2syMEdXSW9zNlZaSGpGY3BlTVI3X3dIaU5ZdVI1QnRKMWJzTzgyR3J5aFFrVXc?oc=5",
-     "published": "2026-11-23T23:03:33+00:00"
-    },
     {
      "title": "Why Amphenol (APH) Stock Is Up Today: AI Hardware Rally on Nvidi",
      "source": "GuruFocus",
@@ -1146,6 +1134,18 @@
      "source": "GuruFocus.com",
      "link": "https://finance.yahoo.com/markets/stocks/articles/why-amphenol-aph-stock-today-173033919.html",
      "published": "2026-11-23T17:30:33+00:00"
+    },
+    {
+     "title": "Amphenol Corp. Cl A stock outperforms competitors on strong trading day",
+     "source": "MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd0dtSGFJMTh0YzlQRVlublY0WW5OWC1vZkt1cTB6VEdrNlpmVnVsNU1XdlRGYVZ0dWV6WmdEaU9SenhDS05uX0gyOGpvMG9nNldNWnNfanpUSlN2N0FDTW5wX2hEYnVlLXBHMzYxVjh2d0JKMTZDZXlzZGR1WkVDXzlxUWtXLS1DUVc0LWtwazlKZzA4RDdWWWszNGFPTk9GVFJneW5xN2NURFltYVk1Vlp5RlVqZTlSUXlyQmJJeENqaVE3QVVJMzZ3?oc=5",
+     "published": "2026-11-23T21:30:00+00:00"
+    },
+    {
+     "title": "A Look at Amphenol Corp (APH) After 11.0% Gain -- GF Value $91.34 vs Price $77.41",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlpHOV9OelZLd3A2c0xkM0lWdkpUWkwwckpUci1zaDdQRTBBR3VLVUQtcG5oUzJRSGVRTWtLR1hjVVpxN3hUQTlITWRmM1d0ZnVKdlNhMm9kc2xfUkZuRXlSUWc3Ykg3Sm1SUnlWNWVRRi1uWnlPNG5lX2xodUc5Y2syMEdXSW9zNlZaSGpGY3BlTVI3X3dIaU5ZdVI1QnRKMWJzTzgyR3J5aFFrVXc?oc=5",
+     "published": "2026-11-23T23:03:33+00:00"
     },
     {
      "title": "3 Reasons Why Amphenol (APH) Is a Great Growth Stock",
@@ -1173,17 +1173,17 @@
     }
    ],
    "catalyst": {
-    "type": "analyst",
-    "label": "Mejora de analista",
-    "quality": 0.6,
-    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
     "confidence": 0.3
    },
    "earnings_event": null,
    "score_parts": {
     "move": 5.0,
     "rvol": 2.3,
-    "catalyst": 18.0,
+    "catalyst": 12.0,
     "close": 8.6,
     "size": 10.0
    },

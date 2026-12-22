@@ -264,7 +264,7 @@
     "label": "Resultados trimestrales",
     "quality": 0.85,
     "note": "Mira si además mejoran previsiones: es lo que sostiene la subida.",
-    "confidence": 1.0
+    "confidence": 1
    },
    "earnings_event": null,
    "score_parts": {
