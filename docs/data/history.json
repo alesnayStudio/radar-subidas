@@ -13686,7 +13686,7 @@
    "thermo": 63,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -1.84,
     "5": null,
     "20": null
    },
@@ -13718,7 +13718,7 @@
    "thermo": 63,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -6.38,
     "5": null,
     "20": null
    },
@@ -13750,7 +13750,7 @@
    "thermo": 63,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -2.2,
     "5": null,
     "20": null
    },
@@ -13782,7 +13782,7 @@
    "thermo": 63,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 4.3,
     "5": null,
     "20": null
    },
@@ -13813,6 +13813,134 @@
    "spy_change": -0.38,
    "thermo": 63,
    "quality": "C",
+   "returns": {
+    "1": 3.11,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "SA",
+   "name": "Seabridge Gold Inc.",
+   "rank": 1,
+   "score": 40.4,
+   "price": 24.65,
+   "change_pct": 14.54,
+   "rvol": 2.4,
+   "catalyst": "fda",
+   "catalyst_label": "Biotech / FDA / ensayo",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -38.47,
+   "close_strength": 0.88,
+   "day_gap": 5.11,
+   "size_pts": 2.1,
+   "avg_dollar_vol": 22.1,
+   "spy_change": 0.4,
+   "thermo": 68,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "UUUU",
+   "name": "Energy Fuels Inc.",
+   "rank": 2,
+   "score": 40.1,
+   "price": 6.55,
+   "change_pct": 7.55,
+   "rvol": 4.49,
+   "catalyst": "acquisition",
+   "catalyst_label": "Compra / fusión con otra empresa",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -97.27,
+   "close_strength": 0.25,
+   "day_gap": 5.75,
+   "size_pts": 1.2,
+   "avg_dollar_vol": 63.8,
+   "spy_change": 0.4,
+   "thermo": 68,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "ALM",
+   "name": "Almonty Industries Inc.",
+   "rank": 3,
+   "score": 22.6,
+   "price": 9.21,
+   "change_pct": 10.3,
+   "rvol": 2.8,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -62.27,
+   "close_strength": 0.45,
+   "day_gap": 5.75,
+   "size_pts": 2.1,
+   "avg_dollar_vol": 61.9,
+   "spy_change": 0.4,
+   "thermo": 68,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "BHF",
+   "name": "Brighthouse Financial, Inc.",
+   "rank": 4,
+   "score": 22.0,
+   "price": 28.09,
+   "change_pct": 8.29,
+   "rvol": 2.52,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 2,
+   "ath_status": "rebound",
+   "pct_from_ath": -62.55,
+   "close_strength": 0.89,
+   "day_gap": 0.31,
+   "size_pts": 1.0,
+   "avg_dollar_vol": 38.3,
+   "spy_change": 0.4,
+   "thermo": 68,
+   "quality": "A",
    "returns": {
     "1": null,
     "5": null,

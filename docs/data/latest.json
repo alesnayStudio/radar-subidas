@@ -1,6 +1,6 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T21:41:15+00:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T21:41:08+00:00",
  "market_state": "POST",
  "filters": {
   "min_change_pct": 6.0,
@@ -10,57 +10,57 @@
   "min_rvol": 1.5
  },
  "universe": {
-  "raw_gainers": 11,
-  "passed_filters": 5
+  "raw_gainers": 16,
+  "passed_filters": 4
  },
  "market": {
   "SPY": {
    "label": "S&P 500",
-   "change_pct": -0.38
+   "change_pct": 0.4
   },
   "QQQ": {
    "label": "Nasdaq 100",
-   "change_pct": -1.3
+   "change_pct": -0.11
   },
   "IWM": {
    "label": "Russell 2000",
-   "change_pct": -0.75
+   "change_pct": -0.31
   }
  },
  "sentiment": {
-  "score": 63,
+  "score": 68,
   "label": "Bueno",
   "icon": "🌤️",
   "parts": [
    {
     "key": "trend",
     "label": "Tendencia",
-    "score": 60,
-    "text": "S&P 500 +1.4% vs media 20 sesiones, -1.2% vs media 50"
+    "score": 73,
+    "text": "S&P 500 +2.2% vs media 20 sesiones, -0.5% vs media 50"
    },
    {
     "key": "momentum",
     "label": "Impulso",
     "score": 100,
-    "text": "S&P 500 +6.2% en 5 sesiones"
+    "text": "S&P 500 +7.0% en 5 sesiones"
    },
    {
     "key": "fear",
     "label": "Calma (VIX)",
-    "score": 74,
-    "text": "VIX 17.4 (menos de 15 = calma, más de 25 = miedo)"
+    "score": 84,
+    "text": "VIX 15.7 (menos de 15 = calma, más de 25 = miedo)"
    },
    {
     "key": "breadth",
     "label": "Amplitud",
-    "score": 9,
-    "text": "11 acciones subieron más del 6%"
+    "score": 20,
+    "text": "16 acciones subieron más del 6%"
    },
    {
     "key": "follow",
     "label": "Seguimiento",
-    "score": 70,
-    "text": "Las selecciones de las últimas 5 sesiones: +1.2% de media al día siguiente (50)"
+    "score": 61,
+    "text": "Las selecciones de las últimas 5 sesiones: +0.7% de media al día siguiente (50)"
    }
   ]
  },
@@ -73,77 +73,303 @@
  },
  "top": [
   {
-   "symbol": "MP",
-   "name": "MP Materials Corp.",
+   "symbol": "SA",
+   "name": "Seabridge Gold Inc.",
    "exchange": "NYSE",
-   "price": 40.83,
-   "day_high": 42.44,
-   "prev_close": 35.83,
-   "change_pct": 13.95,
-   "gap_pct": 7.01,
-   "close_strength": 0.67,
-   "volume": 33892405,
-   "avg_volume": 6298033,
-   "rvol": 5.38,
-   "dollar_volume": 1383826896,
-   "market_cap": 7278681600,
-   "pe": null,
-   "pct_from_52w_high": -46.84,
+   "price": 24.65,
+   "day_high": 24.94,
+   "prev_close": 21.52,
+   "change_pct": 14.54,
+   "gap_pct": 5.11,
+   "close_strength": 0.88,
+   "volume": 2151871,
+   "avg_volume": 897559,
+   "rvol": 2.4,
+   "dollar_volume": 53043620,
+   "market_cap": 2664168448,
+   "pe": 52.446808,
+   "pct_from_52w_high": -38.47,
    "above_sma50": true,
    "above_sma200": false,
-   "earnings_ts": 1803589200,
-   "market_time": 1797973202,
-   "market_date": "2026-12-22",
+   "earnings_ts": 1806004800,
+   "market_time": 1798059602,
+   "market_date": "2026-12-23",
    "market_state": "POST",
-   "score": 47.8,
+   "score": 40.4,
    "news": [
     {
-     "title": "MP Materials shares rose 13% as traders weighed...",
-     "source": "Pluang",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSXZlcFc5LWV6MktsSWxTMmRjaS1mZzFwX0RQRDVicHRCNjRnRnBkVUxXSE0yWkZfU3N6cTUyMHlGTlhLQ2llYzl0am1pX3N5Q2pFdE9FaU0xYVA5ZHhyZUk2QkdvMThLWEJzNXN0NUxuOTZwYnZHYkVaUnlxbjdLNUdtd2FTaW5iYmJ6UWhlZ2hVNEoyakE?oc=5",
-     "published": "2026-12-22T20:16:16+00:00"
+     "title": "Seabridge Gold jumps 12% as British Columbia restores key mining approval",
+     "source": "Proactive",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/seabridge-gold-jumps-12-british-170500078.html",
+     "published": "2026-12-23T17:05:00+00:00"
     },
     {
-     "title": "MP Materials Price Forecast — MP ($39.81) $48.90 Upside Target on Jan. 1 Magnet Ban and $110 NdPr Floor",
-     "source": "TradingNEWS",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZGxZYVZaZUtaNmQ2TVJ3R2dERE5BQk1seWNfdHRPTFlDeUlfMEIzQUtqNjFfWXB5QXR0OWRfWXM2NjNEMWM4NmtPeFNsUWdnRnowcmMxalJ4TWp0d0hsdTYtV2t1cFNDTC1rdkI5WjRma29kYnNPRU9UWFlIejB6WFlfYXVWd2FtUWVSZmtHSFRSRmNNQ2RETzVzV0dXWm1Fa3hXOUtuNTM1Z0FjYUd1NFAwaDNhSU0?oc=5",
-     "published": "2026-12-22T18:09:24+00:00"
+     "title": "Seabridge Gold stock jumps as BC reaffirms KSM mine certificate",
+     "source": "Investing.com",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-stock-jumps-bc-163813999.html",
+     "published": "2026-12-23T16:38:13+00:00"
     },
     {
-     "title": "Why Is MP Materials (NYSE:MP) Climbing 12.08% as Rare Earth Shares Rally Before a January Magnet Rule?",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYzYyUEFHbHI5RVUzaTlCYm40Y3JLS3J1ekxHMGFQc2ZyMFczN1BSYzBlZjlNMGg3a09RTldsSkYzeUtCZFg0VWVSYVk4QjBUZ2doZUhtN3hkdHBLNUZyck1lMGFoTjBFM3I5OERTc2Q2bnVkZEFveFhVSVVnX3V3VUJRM0VRb0hhNndraXRxbXVubDUtb0hmeFpWeExURE5XVEo5N0R2bVB3RFVQM2FBNDNld3hINDYySmxYOEpESnBOekt4LUE?oc=5",
-     "published": "2026-12-22T17:45:00+00:00"
+     "title": "Seabridge Gold Gets Regulatory Certainty to Advance KSM Project in British Columbia",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/seabridge-gold-gets-regulatory-certainty-132955797.html",
+     "published": "2026-12-23T13:29:55+00:00"
     },
     {
-     "title": "Why Did MP Materials (NYSE:MP), USA Rare Earth (NASDAQ:USAR), KBR (NYSE:KBR) and Chagee (NASDAQ:CHA) Climb Against a Falling Tech Tape?",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObW1aYjlZVFoxRWFIMzk2dmxPdzc3U2c4NUNJSml5RmJ1dlF0Tl9GOTl1cEM3ZXhtV05uSDVBOW1LdG4wZWcwN2VPbVhEV3puSEtoTjcxelBlVDRienNrbFZuc0EtekkzaHpYVFJ2N3hwUktYRWpnWDNrbVFoWExyWXVER0NwdG5IMmIwcjcydU5tN2hrTVdHT1NoTjVJZUt3TUY3aXV6SlM5ZF81WVNHV1g2bGhVb0hTeXlWd1h2Q0QwdklhM1A2OWNVMXlTanRFbkotTWpaMFFma3RCRjl3d0wzVVZOQQ?oc=5",
-     "published": "2026-12-22T17:45:00+00:00"
+     "title": "Province's Failure to Follow B.C. Supreme Court-ordered Consultation on Seabridge's KSM Mine Means New Legal Challenge from TSKLH",
+     "source": "CNW Group",
+     "link": "https://finance.yahoo.com/energy/articles/provinces-failure-b-c-supreme-130000205.html",
+     "published": "2026-12-23T13:00:00+00:00"
     },
     {
-     "title": "What Pushed MP Materials (NYSE:MP), USA Rare Earth (NASDAQ:USAR), KBR (NYSE:KBR) and Chagee (NASDAQ:CHA) Higher as Tech Shares Sank?",
-     "source": "Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSTFUZHU4cmtVTW55LWxySldzMmdJQ2g5QUx5SHRYc0s4MjA0TmhicjJ2OXdXZC1MRFlxQzNvNFlORWJEeEU2V0ZkVE9DUEJ0cmkxLUF1aWNpTW9pcE00M1lhc3B0RVAxMGVKWkhramNSX0RZdmlncmVyd0JOYUJLeWcySXRLV0swbTRla3BrS291ZTlURXNiRmFCNURzdnA2VFNpWmF2bEVrMkhjU2tGU2I0Q2lFUGR5WF9XcE5BMHBjOG1tMmVjTjFFbWZVOHNsVEtzanE2Q2ZfTFUwQVZEZWZSUG91bU0?oc=5",
-     "published": "2026-12-22T17:43:00+00:00"
+     "title": "Seabridge Gold Inc. (TSX:SEA) KSM Project Reconfirmed as Substantially Started by BC Environmental Assessment Office",
+     "source": "CanadianMarkets.news",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-inc-tsx-sea-123220555.html",
+     "published": "2026-12-23T12:32:20+00:00"
     },
     {
-     "title": "What Drove MP Materials (NYSE:MP) Up 12.08% Today as Rare Earth Stocks Gained Ahead of a January Rule?",
-     "source": "Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHFPaHJrR0ozZFF4eW1HS0pteFZKUk1Zd0h0RmNSR1VoNHlrdUhQdHRUSGNUWFVhRkZKZ0ZYUkJQZUp0c0dGNG1SZ25uUmhoaEt4VFZNNGhmcE5xZFpJUG9GXzc5YnNoUFg0dUpiSk13OHgwZXNLVXd5Slh1X2g3RlVCaEJVazJPZUtRTUNEMi11TGlscWYwRlpPUFZZVF9veFBnRVhpX2tXWDZ6b2RIUHRJUVFLdzdmWHdfNmpTSE1XejNBOEtxUDA0MA?oc=5",
-     "published": "2026-12-22T17:43:00+00:00"
+     "title": "Seabridge Gold's KSM Project Determined to be Substantially Started",
+     "source": "TMX Newsfile",
+     "link": "https://finance.yahoo.com/markets/commodities/articles/seabridge-golds-ksm-project-determined-123000259.html",
+     "published": "2026-12-23T12:30:00+00:00"
     },
     {
-     "title": "US Midday Movers: MP Materials Surges 11% as Tech Stocks Tumble",
-     "source": "Business Upturn",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMEVXR0dEQjJWVnRmWklBNG9YTzJydHhKM3B5N3ltWWFaQnhUM3psYlZEeUVlcGV6TkRIam1sYm5aNEtRVmg0ZjgzdnotSnRkVzRUcl9zNlRqbER1TWIzM2hmYk5TUFRYMDdDRkVBRTBkOE1ETWFRbXQxRU1iVDR6WVh5SDFIU0NRTy14TE1GYVVWb0QxWjVsZnh4VFNIVWhHVWlPYUdyd25uRnFVREVfQVBVYUk?oc=5",
-     "published": "2026-12-22T17:25:00+00:00"
+     "title": "Seabridge Gold (TSX:SEA) Stock Could Look Expensive On Its Earnings Story",
+     "source": "Simply Wall St.",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-tsx-sea-stock-071026423.html",
+     "published": "2026-12-23T07:10:26+00:00"
     },
     {
-     "title": "Why US chip export restrictions are driving MP Materials stock higher?",
-     "source": "Invezz",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY19qOVRQSG96VkR0aHpnRGM3dzc5dGtjWEFSZEY1M2FlVWdGMXBBNnZoVkJvT19hbTdEMWVGMlgydWdQTlpKMlI5YS1GN0hhaFBMNnVCTlR6UXVoeS1fMGpabnlvWnNoU2k2Ykp0dWZNM09jOUJVeVJzeHpacXZsdFpYaVJYaW5aSlVLQ0tGaE9wVGZwdXVnMnBYTXdwc1VEZVVJUXRPbEI4Z3ZN?oc=5",
-     "published": "2026-12-22T17:09:54+00:00"
+     "title": "Seabridge Gold (TSX:SEA) Rallies On Analyst Optimism But Is The Valuation Already Priced In",
+     "source": "Simply Wall St.",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/seabridge-gold-tsx-sea-rallies-060907794.html",
+     "published": "2026-12-23T06:09:07+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "fda",
+    "label": "Biotech / FDA / ensayo",
+    "quality": 0.5,
+    "note": "Muy volátil: puede revertir con fuerza.",
+    "confidence": 0.3
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 8.5,
+    "rvol": 6.0,
+    "catalyst": 15.0,
+    "close": 8.8,
+    "size": 2.1
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -38.47,
+    "ath": 40.06,
+    "ath_date": "2026-03-02",
+    "prior_ath": 40.06,
+    "listed_since": "2004-04-20",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 0,
+    "max": 6,
+    "piotroski": "3/8"
+   }
+  },
+  {
+   "symbol": "UUUU",
+   "name": "Energy Fuels Inc.",
+   "exchange": "NYSE American",
+   "price": 6.55,
+   "day_high": 7.0,
+   "prev_close": 6.09,
+   "change_pct": 7.55,
+   "gap_pct": 5.75,
+   "close_strength": 0.25,
+   "volume": 43718580,
+   "avg_volume": 9747469,
+   "rvol": 4.49,
+   "dollar_volume": 286356699,
+   "market_cap": 1734622976,
+   "pe": null,
+   "pct_from_52w_high": -76.52,
+   "above_sma50": false,
+   "above_sma200": false,
+   "earnings_ts": 1803589200,
+   "market_time": 1798059600,
+   "market_date": "2026-12-23",
+   "market_state": "POST",
+   "score": 40.1,
+   "news": [
+    {
+     "title": "Energy Fuels to buy Australian monazite for the manufacture of magnets",
+     "source": "Charged EVs",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTEJaa1dtR3pIVlQ0ZkRqdDBIOFZBSUxpSS12OUNUd3BWbGU1aGFwUWdTa1ItWU9mNEp2cHJCNkxka2Q5MWtzVnhpeGR0V09VSmZIWW8zQ0ZndE53YzR3YjhVVEd4aFdHMmhBVWJjOEJSMnJFM0dxZm5abWFJLVhWNUtreDlOOU1CYnFtVWp2QWI0WVBVQUpYQTJRc21ZLTNCc3lIamZ3?oc=5",
+     "published": "2026-12-23T19:20:48+00:00"
+    },
+    {
+     "title": "Why Energy Fuels (UUUU) Stock Is Up Today: China Rare-Earth Export Ban Report",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGhFWFhfSU94eks1T0QtV3h3UXhQeEsyRHFJRVdqdnVKR2c0ZmhBbVBCcmNFb0VldTRyUERzN0pyX013TE9uNzUtcDh0SzRmekhxaHU0V0lGTS1nSV9XdDI3cmp2clJvdy1aUWFzRzFOdTAzbUdzSU9lNlg2aDg2S2g4bi11aWlsWnhxdDVZa3JZV1VCMDBwTnlESjRDczJjbW1wMi1NMHRrRDZVekRaa2xR?oc=5",
+     "published": "2026-12-23T20:52:00+00:00"
+    },
+    {
+     "title": "Why Energy Fuels Stock Popped on Wednesday",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdVFLQkZBYzd6MHNrdlJOSkpCbmdxRFdHQ3RyN3M1TmZnR3B3bk1aRWs1ckhDZnk5Tml5RmE2N2ZZd0RIQWY3Rjl4LUZQemM4SFVfMy16MTc1SGZ1ekhtdVJRZGtGUE5DT2prdHpNUXR1NHVlRl96V2p6RTVaVXRDRmNicDFsaGN6N3AtT204bDdxN2dvbFJ3WnBBbDNGVGVRWmZ3T2RjTkJzYTJLTGRBc3JTcC04RC1YT01BZ2k3eDVmZVpiX0E?oc=5",
+     "published": "2026-12-23T19:35:57+00:00"
+    },
+    {
+     "title": "Energy Fuels Jumps 14% as Beijing Weighs Rare Earth Export Ban and Supply Chain Takes Shape",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQS0MzbVFISGtnenlibVZjVVBQdUtubEdqZGR4bVRvcnNlQklya2otYThGcDlCRkl0QVpsWVBYcV9fTzhyTWJZTGVaV19RbWl5dlZMX3ZUUVJoVjQ0blZNZmVVNlBiSUc0d2FHUWkzYURGdC0tODA3c0lXWkJURzF0NFdET2wyMVJXNnpJa2I3bVRtSU1QM1BZQlpkRHNZVm9EV1Uxc0lOWm9ET3hsSURtSzFzcEprT3h3RzBfbXFfQVpOTGdMYmc4MHBtd0dGUEdTbF8tSEptYjNMdlZzOHc5dTlEMXJGZFRpQ1lfZmVkM1hhdDdOcnJUVTlIR3hsSTA?oc=5",
+     "published": "2026-12-23T19:12:51+00:00"
+    },
+    {
+     "title": "Convert Energy Fuels Inc. xStock to Euro (UUUUX to EUR)",
+     "source": "BeInCrypto",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SWkxtb25uaVhZR0ZWUG1QWkxGUTJkUXl0MTVKZjlIRkxWc3lOWjhXVG83OUJOQzVkbmJudmRXak5JXzNFdGlaakhKbkZGRmEwSUI1MEFtZW4xTDEyZWRkUmxxTWxYMnF5UnI1SC1waw?oc=5",
+     "published": "2026-12-23T16:35:51+00:00"
+    },
+    {
+     "title": "Convert Energy Fuels Inc. xStock to Us dollar (UUUUX to USD)",
+     "source": "BeInCrypto",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QSlpQRzFITVh4LVlLRVY5aU5OcDNnbFFCMXE3RlJPMGdSdFNuWDI5c3c3TjVLcWRCLWJaLXVNdW56dEdwam1lcEIwZWdsOGxDTWVadEdIc05NamxaMk5NZ1gzWEdJN2haQTNGODM0cw?oc=5",
+     "published": "2026-12-23T16:33:28+00:00"
+    },
+    {
+     "title": "Energy Fuels (UUUU) Jumps on China Rare-Earth Export Ban Report",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTllWRWp3TzFaS21vTWQwZFN4VGZINEpJZDRQY0VqekdqbGZ1VWFWQi1lTFFEdFdHSEFrYXBQbGFKeF9Id2J6QUVuMTIzay02aG5lSnVpQ2JTdkREMzFlYk9TalM0TGpFSXVPdTdfbmdMejNjVTZ1bmhDS3ZnYXRydW1adXN5SXdXYjhyVmV4MTVvNWxDbmhiVUZrVTNUeGNW?oc=5",
+     "published": "2026-12-23T16:07:03+00:00"
+    },
+    {
+     "title": "Energy Fuels adds over 7% amid report of China weighing wider rare-earth curbs (UUUU)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNlpKVU1BX2J5WWhVMm1oT2FMUkxQUTlja3FTeXk4NDhBdnh5SGR5ajNRa1VIemlMaHBBNDVqOHEtS1U5U09jY0ZqaV9YdWd4ZngzLTNZbjVPemhtcUxCUGtubGZCNGVPOXFleGJkRHJON3lSa25wQzE5MkZTRWIwWTN1VjBscVh6UzE4MGNyN0dTeDR6NGUyaUM0THBQdkJXdUExVF9HN1V2REc4cnI3WExFUjJYQQ?oc=5",
+     "published": "2026-12-23T15:48:24+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "acquisition",
+    "label": "Compra / fusión con otra empresa",
+    "quality": 0.5,
+    "note": "El mercado premia la operación; vigila cómo se financia y si la aprueban reguladores.",
+    "confidence": 0.3
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 1.5,
+    "rvol": 19.9,
+    "catalyst": 15.0,
+    "close": 2.5,
+    "size": 1.2
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -97.27,
+    "ath": 240.0,
+    "ath_date": "2007-04-13",
+    "prior_ath": 240.0,
+    "listed_since": "2007-03-19",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 0,
+    "max": 9,
+    "piotroski": "2/9"
+   }
+  },
+  {
+   "symbol": "ALM",
+   "name": "Almonty Industries Inc.",
+   "exchange": "NasdaqCM",
+   "price": 9.21,
+   "day_high": 9.72,
+   "prev_close": 8.35,
+   "change_pct": 10.3,
+   "gap_pct": 5.75,
+   "close_strength": 0.45,
+   "volume": 18797062,
+   "avg_volume": 6719440,
+   "rvol": 2.8,
+   "dollar_volume": 173120941,
+   "market_cap": 2631023616,
+   "pe": 54.17647,
+   "pct_from_52w_high": -62.27,
+   "above_sma50": true,
+   "above_sma200": false,
+   "earnings_ts": 1806523200,
+   "market_time": 1798059601,
+   "market_date": "2026-12-23",
+   "market_state": "POST",
+   "score": 22.6,
+   "news": [
+    {
+     "title": "Almonty Industries surges as Sangdong mine hits steady-state",
+     "source": "Investing.com",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/almonty-industries-surges-sangdong-mine-191238684.html",
+     "published": "2026-12-23T19:12:38+00:00"
+    },
+    {
+     "title": "Why Is Almonty Industries (NASDAQ:ALM) Jumping 13.65% After Its Sangdong Tungsten Plant Reached Steady State?",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNODlSNHZvS3ZaSm5YYlkyajVUSGdJdllNb01DVm5IWUNWd1hvZXdCOUplSTV5MFVEamVmNUt0V2JDM29vaG1YZEVXVHFpclJVT2Y4SUNla2x0ZWR1WW5IOWYzWVhGM1oyWHQwSWVMQVVvM0NCV2E1T0lSNk0yQUFSUXJYRmU5enZsQy03RDMyMDlDRkNOeTlsdVN2X0NuaVcxUXdXNVRaa1B2N3RCelp4WWhuRXFQMXh0LWRoMHdaREU0eDNQVlFlREpHblE4eVJi?oc=5",
+     "published": "2026-12-23T17:53:00+00:00"
+    },
+    {
+     "title": "Which of the Top 5 Critical Mineral Gainers Is Best Placed if China Tightens Rare Earth Curbs: MP Materials (NYSE:MP), USA Rare Earth (NASDAQ:USAR), Almonty Industries (NASDAQ:ALM), Seabridge Gold (NYSE:SA) or Mosaic (NYSE:MOS)?",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPRzJvcGU4RlhnU0wwZDN5MDE2RjdjT1R6dVhNZEJ1al9pZEVVczE3c2U5LW5NWE9hblQxMEJ5WE9BbnVxMU1aeE4xaVhGaE1KVjZqR1pxMktfR0pVbGVZcUJaMG14clg1MWJCZC1Za0pzRVZKVkVKdmdSbmE5VVZLMzlVUG9leVFjRkx0UG9nQ0lJV3ZWOG9WUFBKQndOSWhEQm5KY2MwbFhiRFhXTEFVY2gtRDhPajNlVUJXLXctLVpZcXlfSXNkNE4xR3I5UE5aWnM5U0J3V1RkcDN0ekU4U2d1QWZvZ1JaSEZicXJfSVNCaW9XWURHRUNZR3hxemNWdkVVcVZCNkdiaHhRRkh2YjNURm5mWW1MTWhpWDBsMEs0SEluemYtQ0cxSnRlS0ZPOWpQbVRlUWJLaVMxUmRPWGpCczBmOUlhb25mZDFGcENWaVFfTGROamlyUTA?oc=5",
+     "published": "2026-12-23T17:53:00+00:00"
+    },
+    {
+     "title": "Almonty Industries (NASDAQ:ALM) Shares Up 12% - What's Next?",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUzdySURfRFRIT201QmItcGxHQnU3ejJ6Y2VLRm5LbEFHUHdqYVhHSlVoZE1TWkVTTlREenpWRGphc2NzbVhBSF9ySUFkZUFNSGhuU0hCRWUzM0czcm80dE1OaUNGSTkxTnN6Mm5hV2VnUE5QMHhQNUFtYmtTQ0NnMVphMlBadC1GdjJKY3M2LXJJbklIMTRhN3pIOVF2RkhtejVPX2lubDdIa1V4TUQtWXBXaw?oc=5",
+     "published": "2026-12-23T17:12:29+00:00"
+    },
+    {
+     "title": "ALM Stock Jumps 10% as Sangdong Plant Hits Steady State",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0Iya2lrVU1aN1FpVVdhWExRRXpyOWtnWlNvek82Z2otMUVLR0VlMVVpZUhUT0dsMjhYQU1NWDZnTGxIaG5ydFNiU1pqSDZ5V2J4SG9jS18wcW5FVl9LdjhuaEpIN3FQOVNBYmUxVVlqZE9CSGo5YklnMVM2dkRXc0poR3VJZm4xV2NwWGxRVDRYNW1NLU9fSw?oc=5",
+     "published": "2026-12-23T16:05:02+00:00"
+    },
+    {
+     "title": "Almonty Industries Stock Jumps 10% as Sangdong Tungsten Mine Hits 24/7 Steady State and Tungsten Rally Builds",
+     "source": "International Business Times Australia",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMXpHSU9qTWUtTnQwLU0ySGxERWJqcThETU51YkxfVmFaRUZDR2tnSFlRdXNqajdZaGVVczFEQjlHMjVrV3lhbHpkTU9VNXhFZzA3cXhsTXpLNjhfWEhGNGxhX2xzVW5rMDAyS20xMjJnZnVyWENtMkFjM0FVdkpZTXdCMA?oc=5",
+     "published": "2026-12-23T15:50:56+00:00"
+    },
+    {
+     "title": "Almonty Industries advances 10%, extending gains to third session (ALM)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTGkyaWhEV2F5NTAxQkkxR01BNmFNYXE1cHdvMjZiNkZjQmFwcmpvRXZ6XzFoa0hYd0dzWG41cTdsSXpoX1lSQnpkSnpLN3NSb0JFVW90Q3N4N0VCMF9NY1RHN1QtbDZVTlN4Q3hzVW5QUUIyWmpXOFBmMmNOVUN0SHQ4a19QemJrZkZVR256dTNpdDcwenl3VEZBbnBBZWpOZUI4?oc=5",
+     "published": "2026-12-23T15:34:25+00:00"
+    },
+    {
+     "title": "Almonty Industries Inc. (ALM.SW) Company Profile & Facts - Yahoo Finance",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9La0UzckxPRmROX0xzUDlYWE5LdEdJNzE1cWxaTEZibkNJNmo0ZnBUYjcxQnBBVGw4cDZ3cmVZdzRvRWI1Vl9pR1RpWDN0ajJmX1NxVW83NWFLRjlYMk5F?oc=5",
+     "published": "2026-12-23T11:47:23+00:00"
     }
    ],
    "reaction_report": null,
@@ -156,11 +382,11 @@
    },
    "earnings_event": null,
    "score_parts": {
-    "move": 7.9,
-    "rvol": 25.9,
+    "move": 4.3,
+    "rvol": 8.7,
     "catalyst": 3.0,
-    "close": 6.7,
-    "size": 4.3
+    "close": 4.5,
+    "size": 2.1
    },
    "appearance": {
     "count": 1,
@@ -171,11 +397,11 @@
     "status": "rebound",
     "suspect": false,
     "basis": "splits",
-    "pct_from_ath": -59.27,
-    "ath": 100.25,
-    "ath_date": "2025-10-14",
-    "prior_ath": 100.25,
-    "listed_since": "2020-06-22",
+    "pct_from_ath": -62.27,
+    "ath": 24.41,
+    "ath_date": "2026-04-17",
+    "prior_ath": 24.41,
+    "listed_since": "2013-06-17",
     "short_history": false
    },
    "quality": {
@@ -186,303 +412,71 @@
    }
   },
   {
-   "symbol": "FLO",
-   "name": "Flowers Foods, Inc.",
-   "exchange": "NYSE",
-   "price": 5.33,
-   "day_high": 5.49,
-   "prev_close": 4.56,
-   "change_pct": 16.89,
-   "gap_pct": 9.65,
-   "close_strength": 0.73,
-   "volume": 25414627,
-   "avg_volume": 8583752,
-   "rvol": 2.96,
-   "dollar_volume": 135459962,
-   "market_cap": 1130394112,
-   "pe": 35.533333,
-   "pct_from_52w_high": -56.1,
+   "symbol": "BHF",
+   "name": "Brighthouse Financial, Inc.",
+   "exchange": "NasdaqGS",
+   "price": 28.09,
+   "day_high": 28.41,
+   "prev_close": 25.94,
+   "change_pct": 8.29,
+   "gap_pct": 0.31,
+   "close_strength": 0.89,
+   "volume": 3436141,
+   "avg_volume": 1363593,
+   "rvol": 2.52,
+   "dollar_volume": 96521201,
+   "market_cap": 1615519232,
+   "pe": 3.0074947,
+   "pct_from_52w_high": -57.95,
    "above_sma50": false,
    "above_sma200": false,
-   "earnings_ts": 1802984400,
-   "market_time": 1797973203,
-   "market_date": "2026-12-22",
+   "earnings_ts": 1803330000,
+   "market_time": 1798059601,
+   "market_date": "2026-12-23",
    "market_state": "POST",
-   "score": 31.2,
+   "score": 22.0,
    "news": [
     {
-     "title": "Large Shareholder Demands Changes at Flowers Foods",
-     "source": "www.foodprocessing.com",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbGYtVTZGai1ZeHVLR1RUblNVMmk1aVR1RGVmZXExQmlISHU5WjVPRzU5RjRQU3hGbHlPaERhakF6dDdTZlQzd3dNN3NILW82VFNDcnV0QmRwZ0RldmJKdnFiMXdFaXJqcjdQTVBpaDFMWE1BY1cwWXVqdVhrYmlLRUt6QzVnNFBJai1MeHF4OHVxWmtwWlpuMC1qazQ2MGlNb2NLTU95XzYzZHNOMkd1Uk55TjctZDd3WUwtM2pqdENhWEZSUExVTjlabi1iVGJVcVk4eDhZWTI?oc=5",
-     "published": "2026-12-22T20:23:57+00:00"
-    },
-    {
-     "title": "An Activist Investor Just Took a Big Stake in Flowers Foods. Is the Stock Finally a Buy?",
-     "source": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOFhqSU5wTDY3MWxWT0NlOUlEX0VHbUhKTHNzbHkxaWxXODdoQzZSc0hVUmF5bnhuMllhWS1KUnNYOUxFZ1pMNUlvUWJfODJqMlBVempfUnNmeVN0VG1vdkc4NlpOWEZSbm9lSDJlLVpRVm9kUjhLa1ZWRTBSSGtmbGhBUTVadkxuZWZ3SWk4UzIxeFJqQ3ZyT3FBZ05na2w5YUxjMVRrVmhBMHNfRDRFLWZvejg1T2FQa1p1SlFOY2dtRWRHUnVXNENOdl9scllicjlPclI1TUVlS0E1N2dJQlBabGxKYlVNMy01bDNBT2F2X0FKZDZreUF2TlJhWTJ4?oc=5",
-     "published": "2026-12-22T18:51:03+00:00"
-    },
-    {
-     "title": "Activist Investor Hestia Urges Board Changes at Flowers Foods",
-     "source": "Bloomberg.com",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWEN0VjJHNlE5QW9jaXZmbVBMcGJoZWY3TkhuS2oxTXZKMlRYQnluZldFb01CLTBheEZLMVFmR2ZQcFF3bGZPV3J4TjhvWTk0bGZXa1E1MnNiaUhYWWc1NUl0VVdIMFUwaGVPVUk5UWVKNXlaY3RIUmlja2s1SUxERExHMlJHZXV1RG14dzdzS1lyY3BuMXNCeWZQMHhPNExFRnpaeTJDSWNleXJwLWpQZ2h3?oc=5",
-     "published": "2026-12-22T18:35:21+00:00"
-    },
-    {
-     "title": "Why Is Flowers Foods Stock Soaring Tuesday? - Flowers Foods (NYSE:FLO)",
-     "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMEVpblVRX3EwUHZ1RmpjNFFsMkhGOEpaNU5vYXlIb1UwTGRFUVYyNUhRZGVKT1RKUzRfV3ZPMkdSS0hLeVJfR01adTVobV9OT29YN3BwWnNmRnlTZnlpcmc0elQyaFd2SUEtTlJKM01NYjhTVXhBUE9xcmI1ellRZVVJSnZGY1lxN2RxVWxidFBQVFYtMmd1U293NnItdi16LXVxVk9pSXJKOTdnUzdidHc3UG5HT1hseGprNV96SWw2VnlSQ01uMldubmZmekNYeGxVYlBaOHpQVVdWSldHMw?oc=5",
-     "published": "2026-12-22T18:29:48+00:00"
-    },
-    {
-     "title": "FLO Stock On Track For Biggest Single-Day Gain In Over 20 Years As Hestia Pushes For Board Changes",
-     "source": "Mena FN",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEVObVVNSEctc2lpM1k5eUJMSlhTc2M1aGU5dGJ5TzZhaFQ2cVM5SllOR1dnTlM2U0VGMUZKeTBONkFlNmRxRWtXc2lfS2dSaG9DQjVBYi01OVQ0eEZGSlZlWERFMDBIaGtDQVZXaHlZY0lHVEJTS2xCMjZSWU9ZY1VZMU9aRDhRZ1k3MW9NeGZRcHByU042endCZDJra0hPN1J3RU9ybzN2Slk1eFFHMmktVkJMeXNoYS1WMlpneVM0SjF6QWJN?oc=5",
-     "published": "2026-12-22T17:45:17+00:00"
-    },
-    {
-     "title": "Flowers Foods shares surged 19% after Hestia di...",
-     "source": "Pluang",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaDNXN1lMTW1YdEREckFxRGkyd0JZR1V3LWNIT0VSY3ZEdlVkQ1Y1TnpmVEwwR1JwbTZLZnV2LXlkUmJXU2kzcFRoQ1NtNjVoZ3VPdXRDVDJyX0wzNHpxSENZV096NFRTbVZjMVNGeDF2RVh1VmUyYV84MW1DZVpBSzNuTkpJUG1sNmNKYk9oQQ?oc=5",
-     "published": "2026-12-22T17:06:42+00:00"
-    },
-    {
-     "title": "Why Flowers Foods (FLO) Stock Is Jumping Today: Activist Hestia Takes 7.2% Stake",
+     "title": "Is Brighthouse Financial (BHF) a Bargain After 6.4% Drop?",
      "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR2JEOEFJMDktSW1rODJqYlkxZTIzV2FlX2ItblpPZUJpZWwwa0lvRWt0WjhNZmNSaEl1Vm5lQ0dsZHUwc0ZZN25pOHpNUUNKajZ2WG4zSmw0Yks2SVBOdlQ5UV8xWjIyN1RZZkpnaVpfbGtmWEs1Y1cxcFFDTGNFR1g0d040Ml9HS25oeW5SZVcxdk4yTUJIUEdFNk15ZllxYUJmYndrUklscEdjNjhVc3FDQm8?oc=5",
-     "published": "2026-12-22T16:55:03+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUXJnVlNYMnBFZHYtXzhkNDRBUDRxRDNTaGVHTXlWOGVsdmVXQjF0Zi1mbXM4RFpXLWU0T25RWks4QVkwM1FHM0JDNENDOUtPVkttbFFLeUFIRXN5TUEzazN4bU1RTER1dDU5S2gtVHF2SlBVckFUZDdGREhhWlh4Mk93VC1XdllHT3FiZ0p2N2EtYXh1NXc?oc=5",
+     "published": "2026-12-23T00:31:10+00:00"
     },
     {
-     "title": "Flowers Foods shares surge as activist investor Hestia pushes for overhaul",
-     "source": "Proactive financial news",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRk5lZjYwVVlLZGo5ZVEzQjJsUjhtVUxrR2dpMWVfR0NRSERlTHR0MV9RQUdzWEVFU19sTm5nZU5NQkZJNV9XZnM0cmdFdF9MZWJnVkVFSExRN1VJTW9RMUI1MzVFUllzZVBkX3RrbjhKY1lsZUJXbUJUV21nWm9xbU1OLWJkVnVCbzdmQ2tlUGZ1VlQxMkJIWE9KQ0hXQTkzRmNHcjFrXzhMYko1QzN2bnQxalRCSmpMcUdUREl1VWh1dmVtQVVTa0NSZTlZai1YSVhfbldxZDJQVE4yaUE?oc=5",
-     "published": "2026-12-22T16:34:00+00:00"
-    }
-   ],
-   "reaction_report": null,
-   "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
-   },
-   "earnings_event": null,
-   "score_parts": {
-    "move": 10.9,
-    "rvol": 9.7,
-    "catalyst": 3.0,
-    "close": 7.3,
-    "size": 0.3
-   },
-   "appearance": {
-    "count": 1,
-    "previous": [],
-    "window": 10
-   },
-   "ath": {
-    "status": "rebound",
-    "suspect": false,
-    "basis": "splits",
-    "pct_from_ath": -82.33,
-    "ath": 30.16,
-    "ath_date": "2022-12-02",
-    "prior_ath": 30.16,
-    "listed_since": "1980-03-17",
-    "short_history": false
-   },
-   "quality": {
-    "grade": "C",
-    "points": 3,
-    "max": 9,
-    "piotroski": "4/9"
-   }
-  },
-  {
-   "symbol": "KODK",
-   "name": "Eastman Kodak Company",
-   "exchange": "NYSE",
-   "price": 10.93,
-   "day_high": 11.16,
-   "prev_close": 10.2,
-   "change_pct": 7.16,
-   "gap_pct": 0.69,
-   "close_strength": 0.75,
-   "volume": 4673291,
-   "avg_volume": 1196598,
-   "rvol": 3.91,
-   "dollar_volume": 51079071,
-   "market_cap": 1072233024,
-   "pe": null,
-   "pct_from_52w_high": -26.5,
-   "above_sma50": true,
-   "above_sma200": true,
-   "earnings_ts": 1804798800,
-   "market_time": 1797973202,
-   "market_date": "2026-12-22",
-   "market_state": "POST",
-   "score": 28.0,
-   "news": [
-    {
-     "title": "Eastman Kodak film lands on Dune: Part Three in 65mm and 16mm",
-     "source": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uelNETVN3YjQ5Q0wzWm1wdUlpdWVUYTEzeE1KOXI2dUVCZkdiTTJZcmttQ1VlTHFuRDhmcWxPMDRmU1Y4bzNEeFRZRjZRMHl6X2dCaXdPaHJhdE1hQTlfY1pnV0M2NVlZci1XRWZnenV5Vnl1LVVsQktsZndhZw?oc=5",
-     "published": "2026-12-22T20:57:29+00:00"
-    },
-    {
-     "title": "Eastman Kodak (NYSE:KODK) Sees Large Volume Increase - What's Next?",
-     "source": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFFYY3NveGdkWElpQjFZQ21qQUdwZVdnc1ExZWZIUlBKcVJzak9KeUFFQ1c0MnpobkljRGtHc3ZSUmlvZ1hNUmFxV0JwY1RYWHdpWThadEd6ckdUcXkweENGR1ZSZElHS2hVRFBJRWZqWVkwcWtnb2xQRHdhYzlzT1ZNdzR5NWVTX1NKc2p3ZTBPdDZNckplWVl2dE5abDhhbTdIZ2swaTFrSzBZdGk2QjBtOURaX09VSW82T2d3?oc=5",
-     "published": "2026-12-22T18:04:24+00:00"
-    },
-    {
-     "title": "Eastman Kodak (KODK) Stock Price, Chart & Analysis",
-     "source": "www.debelegger.nl",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HdDc3LVFaMHctelc4VWthTjVNWU9sMmdyZV9DeWVfV01xR0N0YkVnUUR0el9VMnFqYUZiLWh6SVgtZng4MFVWSnN6eDl1V1NEV0JHcQ?oc=5",
-     "published": "2026-12-22T17:43:01+00:00"
-    },
-    {
-     "title": "Eastman Kodak Company Market Cap – NYSE:KODK",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PSG5XS0VjRFc0c0RtTnotc0ZQazBXMkRQTXY1Um5JY0h0TDhaRy1vU1VGSWtka2xLQU52VU1TQXh4SnFmNE00TVZFNWZIRlJ0bGFYMUtWbEdqV3N3N1VFeDloWnpSdlMxNTdDUlpTdjJMSGo5Y1ZZ?oc=5",
-     "published": "2026-12-22T14:12:17+00:00"
-    },
-    {
-     "title": "Kodak Shares Jump as Microfilm Returns After Strong Quarter",
-     "source": "Kalkine India",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOGl6Zmh2TXJNQ00yRGJKMFFTYU5xbEpzU0ZzVFpwbHFoUHlycjQ1XzBfcHhiT1dWeTdPVHZiczRSLVJGNlF4Z0xMb2Znc0NSeVYzRkxDWktxdV95TFhUYkx5dWxYQlhzX19WRzI3MWdwOUhNOFpNdWd3VWsxeDZDbGdqZWlPTGY2bjBaMWxhSExPUVRBMEJVLTY1c1VkNEo5eGpjaWVKcC1DcFFjUnVxSFhNSk1KV1o5b1VTaENkb1FMdWRWLTg0YjdWYzE1UV9CTDZLQnJEeEItQ1IzM2N5X3hjYl94WnZ6d2w0OA?oc=5",
-     "published": "2026-12-21T12:23:00+00:00"
-    },
-    {
-     "title": "Weekly Recap: Kodak revenue rises 3% and plans 2027 microfilm restart",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWDdEd0JuSTlKZ0ZVUlVXUDdpV1FtcFRadlIwbnlJOUlJSG4xNHpMWFBwWmt2ZG1fVEVQaXB5Uk5iWjhjcmROQU5iN08xNWsyQThyT2k0dzBCOGtsd0tFR0JxUnJGdUQtUEZuVlNwZ3FHWExTNmt3YWl3aVl4WEdveV9GUlZiQUhFQkxjY1VlRGJfVVVvX1o5eWpwRDcyWTUzQjQ0STg1QmRCNDNIUUJFTFhnZnppQVNHaDNmMkpaay1tWktaWmQwYw?oc=5",
-     "published": "2026-12-21T11:00:00+00:00"
-    },
-    {
-     "title": "Kodak Revives Microfilm to Combat Cyber Threats and Supply Shortages",
-     "source": "Thailand Business News",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaEdZVnJzbEpCLXhjdWVYNTBtNDlPRVh6dk5RbFg3dkZ4UU5kSnUwUjUtNWJqSVhnMlVHUFQ5b2RYck5BUnl0ekFNYkNvdmVsWDBHM1Z5ZDFvMXJXU0k1cDNYMTcyNmtkRkczbk5ZNzN5bjdKTnhINnExNXhQTUowZXd2RFI0UmlRV1lyTW1ReTA5SXhZeEZNN0JQX2IzWWE3RGhRU0JqUldqcjlqc1ZiRW9tV1pDaFNTWGpZ?oc=5",
-     "published": "2026-12-21T10:40:55+00:00"
-    },
-    {
-     "title": "Eastman Kodak shares jump 3.55% as 149% three-year run puts valuation in focus",
-     "source": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdVpMR3lHc244ZXE2UWhEZWFhd1RHdUFQZ2lpbXp4eXVPd3l5dzhqOEFnM3RBMmY3bDVpbm1IQ0I2ZWNpWEFHaWNaN3pKNEFrVzY1ZHFzZTlOc1FWRlJ2MXl3blgtanB2VFRaLWlabmFVdHdxeVdwUzVWZzJVeWQ2WkdQemZsMWJfY3ZKRy1Pcl9sb3hmMTM4MmVVdC1OOUF3T1lNcEdYX1daa1dUS25kNUdVMkhFZw?oc=5",
-     "published": "2026-12-20T01:22:00+00:00"
-    }
-   ],
-   "reaction_report": null,
-   "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
-   },
-   "earnings_event": null,
-   "score_parts": {
-    "move": 1.2,
-    "rvol": 16.1,
-    "catalyst": 3.0,
-    "close": 7.5,
-    "size": 0.2
-   },
-   "appearance": {
-    "count": 1,
-    "previous": [],
-    "window": 10
-   },
-   "ath": {
-    "status": "rebound",
-    "suspect": false,
-    "basis": "splits",
-    "pct_from_ath": -81.78,
-    "ath": 60.0,
-    "ath_date": "2020-07-29",
-    "prior_ath": 60.0,
-    "listed_since": "2013-09-23",
-    "short_history": false
-   },
-   "quality": {
-    "grade": "C",
-    "points": 3,
-    "max": 9,
-    "piotroski": "6/9"
-   }
-  },
-  {
-   "symbol": "USAR",
-   "name": "USA Rare Earth, Inc.",
-   "exchange": "NasdaqGM",
-   "price": 5.58,
-   "day_high": 5.94,
-   "prev_close": 5.2,
-   "change_pct": 7.31,
-   "gap_pct": 0.77,
-   "close_strength": 0.52,
-   "volume": 60265526,
-   "avg_volume": 17775942,
-   "rvol": 3.39,
-   "dollar_volume": 336281635,
-   "market_cap": 2094285184,
-   "pe": null,
-   "pct_from_52w_high": -82.99,
-   "above_sma50": false,
-   "above_sma200": false,
-   "earnings_ts": 1806350400,
-   "market_time": 1797973200,
-   "market_date": "2026-12-22",
-   "market_state": "POST",
-   "score": 23.7,
-   "news": [
-    {
-     "title": "USA Rare Earth Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events",
-     "source": "CryptoRank",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU05VdXB4bElrVHlNalhIZHlSYm92TGtLZWljMjc3WDhER3Zfb0FhWEszOHh2WHB5SnY0ampwVnBMYVVuSi00ZlZLcFNEOVhqcGJMazJUOWJkLWxsLVdXWENPSXZ0eGpKOWE5RzJ4VjFSSjZfSEhvSzkwVkFuZldKbDZXLXI?oc=5",
-     "published": "2026-12-22T21:13:21+00:00"
-    },
-    {
-     "title": "'The Concern That Matters Is Beijing, and That Is Where Rare Earths Come In,' Says Dan Ives. MP Materials Just Jumped 13% as Traders Brace for China Retaliation",
-     "source": "24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUWRBSzl0RnNod2tNOU9nNTZTUUpMenV6RVVXSGtVQ3dQNTZtQUVLNmQtQ3JrUVJvZHRYSXN4UjdUbmxCSHV4RkhHczhpd1RMc2pucWtRZEc5R1gxWFhzakRVekJmdXdCenNLVUI4b05xZjY5WDhoNXh1QTNNei1VXzFlMkZnOHZlcWRFblloRjBBUU9SRHVzb3pkYnFway16RV8zckZCcGNfTUZ0Z1l4RmpRRWZOYVlsNDFSZ2dNd0RLS1dMRW9Bc0Q3ZllPNXZRdUtIdjJIVmhlX1p5bVNjMjlac0FFbWwxLWw5TWl3WTFQLUk4WGNmN1gwSVZzS2xVOGl3R25LVk41SmR1aG81eDBzZFp4X2ZTZzg0V3NwSE1BbWNK?oc=5",
-     "published": "2026-12-22T19:53:00+00:00"
-    },
-    {
-     "title": "USAR Stock Jumps 5.5% on Heavy Call Options Buying",
+     "title": "BHF Stock Hits 52-Week Low as Brighthouse Restarts Sale",
      "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFR1ZG5LTjAtMm9Mem9qZ1o1aDNTdldnOXJoa3lFZDBjblNrdGZvcUEwbUZteGVOYXFsLVNfNFFwVkpaWkJhMWpZTGlDeXhFWTcwc2hqR1pxTWNsbDVWbnI4ZERpWnNUOVNuRzlJajZzMGFzaG85WTRoSHlaeWpMQk1hR0ZGdkJYSEFNNDdVd3k?oc=5",
-     "published": "2026-12-22T18:45:16+00:00"
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2xGYW8wUE5iUzBEVWN0MEZUWVJWUUZhSkIyalphcjROeHpld3EtbUI3NUhtcFdQUGQzSnA5Rktpd2lUWHFvblY3NklJdlJ1cDRzUldjcE5WMFBMQWpyMWItZzZzd2UxNUZZOW9oUlNCOHJmVWh4dGxxWnJreFgzOGNpcXVnUnN2MFVLUzJtVzVfSWdUbXV4Nw?oc=5",
+     "published": "2026-12-22T20:05:34+00:00"
     },
     {
-     "title": "USA Rare Earth, Inc. Market Cap – NASDAQ:USAR",
+     "title": "Brighthouse Financial Shares Fall 7% and Touch a 52-Week Low",
+     "source": "www.tokenpost.com",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpS2JrTFpPeUpKWE1PSEk1N2xfRkZYaXRaZGdqbTJYVmFNUy1teW04Vmg5Y096akFjNVZwd3JNMmRsVHN1bjRwZjBEejY4V3RqUVdWMXB4cmlGZw?oc=5",
+     "published": "2026-12-22T18:21:17+00:00"
+    },
+    {
+     "title": "Brighthouse Financial retreats 7%, touching a new 52-week low (BHF)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeVZFb0dybE12a0tOSUh6WGhxbm02bS16c3ZjelJ5dG9pcUcxUldSUnZyRXBHUERPUTVsanB3OU01OEp6bTFIWm1lVGpCUERaekRBNkRqenJ6Vm9vZko1SDFFeGRWZ2NxS0p4YmhwY3hYaE8ySnFla2Mwd2lveHo3OXBCUnk4Z3VqZnBVWGlzU0Q3YjZ0MEJMdDlPa2pIUzRrUWZzVmZFQXI?oc=5",
+     "published": "2026-12-22T18:15:10+00:00"
+    },
+    {
+     "title": "Brighthouse Financial stock hits 52-week low at $26.77",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVRHdEdaNTlXSmN6UjRSRW96UXZVNkdpdFFMRklGUUdoQjZoMWtuVkVYSExHTkV1YVl5QUgzTU9EbHppUFplQ3N6QXd5a3NNOWFOaHZIaXgtY19VaVFHbkNRWDRYNEZLdE9qbnQ3NzQxV2k2bHBrVzMzNXcybDdBSS16bV9VRzY1c0VBMXlSbFV4YTNoVm1YdThabnNTcEllYW9pNjduZF81VVZp?oc=5",
+     "published": "2026-12-22T15:16:53+00:00"
+    },
+    {
+     "title": "Brighthouse Financial, Inc. Market Cap – NASDAQ:BHF",
      "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEZVljdnhkWmJOMlY4LWc4amo4N19ScXhrdk1ZeW9JMGJkeWxvRS1uazFoeERZMFpieFNsMm53Z0hmeDZLYk5WN3lDRXBYeU5BaUwzbEJCdktVN1FkUXBsM3ktbFg3RGFjQ2pLT3RaQ19BN2I3ZEoyemFn?oc=5",
-     "published": "2026-12-22T18:28:41+00:00"
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tY05iaVZIX0c2eWdKcTQ3Y3B6QjhHdjVXRy0zRERVdG5qQmtvczAtTndORkc1bldiZ08xWmFXT0h6TGN4MUdvMnBtMlZMNi1qOGJ6Z2JJVFliNEdhbU9HdVNHd01nT2NDZlN4RU16S3U5UkRmclB6Tg?oc=5",
+     "published": "2026-12-22T12:44:59+00:00"
     },
     {
-     "title": "Why Did USA Rare Earth (USAR) Move Today?",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTZtLV9TVEsxWlpqakp5UzJHcktFSGVDV3VVTVdDQXJrWDU0VUc2ck1lQ2hpalhXVU1MUzZ0dnhYQW9WS3pSQW94VnRaMEhkWUg2b1FUc3VCbmJoOGRtaUZ1X1pVZkxnUVN6MTQyWDhVZlFndG1xbngzY2VacnI2Z3dWcFAwcVllMUdyS1N0ZWs?oc=5",
-     "published": "2026-12-22T18:12:22+00:00"
-    },
-    {
-     "title": "USA Rare Earth (NASDAQ:USAR) Sees Strong Trading Volume - Here's Why",
-     "source": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTlhCWjEtS2kwUWpZOGEwbGRSWE0wakc0bVpndXV5Wk44X1B4NG44YTNTSkhSeHQ4S2dFNXZZdzRxeWpPMUFadVhTSHJJdWpDTGItNEV2bmpva2pYM01xUGRDYmZPbWFkcmlqOENaa1pTeGlWVExkNC0ta3NmNGllRUhfSjQ2R1BpWVphSU9lUkwxNFRmNGg0QW15Nkp1Qkp3Rk9sUDB1alVjME5GZm9mN2NMaklsVGdHVjhWSlJUa00?oc=5",
-     "published": "2026-12-22T18:04:24+00:00"
-    },
-    {
-     "title": "What Pushed USA Rare Earth (NASDAQ:USAR) Up 5.96% on Heavy Trading After a Harsh December?",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTNQcWZTaVVMejRQRzlIZzdRUmFULU04Z3YxM1B6aTJ3VGF3cHRsTXRmSXgxZjNQOVRldnBudUFtV091MEtGMVlxTWk5Ql92SGp6MW5hUUl3a2dQRy02dU5ZVm5QRXE5dG8wS1dWRUEyU2Y5UjNfaXFrYVJxNGZwSzFfODB0bUdmZERtZ2JncEJBT0k2QXlmamFRTFpmT1JidTlpRHRHVGx4T2xXSFVIYlJ1S05QQQ?oc=5",
-     "published": "2026-12-22T17:45:00+00:00"
-    },
-    {
-     "title": "Why Did MP Materials (NYSE:MP), USA Rare Earth (NASDAQ:USAR), KBR (NYSE:KBR) and Chagee (NASDAQ:CHA) Climb Against a Falling Tech Tape?",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObW1aYjlZVFoxRWFIMzk2dmxPdzc3U2c4NUNJSml5RmJ1dlF0Tl9GOTl1cEM3ZXhtV05uSDVBOW1LdG4wZWcwN2VPbVhEV3puSEtoTjcxelBlVDRienNrbFZuc0EtekkzaHpYVFJ2N3hwUktYRWpnWDNrbVFoWExyWXVER0NwdG5IMmIwcjcydU5tN2hrTVdHT1NoTjVJZUt3TUY3aXV6SlM5ZF81WVNHV1g2bGhVb0hTeXlWd1h2Q0QwdklhM1A2OWNVMXlTanRFbkotTWpaMFFma3RCRjl3d0wzVVZOQQ?oc=5",
-     "published": "2026-12-22T17:45:00+00:00"
+     "title": "Brighthouse Financial, Inc. (BHF.MX) Seasonal returns chart",
+     "source": "Yahoo Finance Australia",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8teHB0T25tOEdycTF6bkFUUjV0cnJjMVJXSWN5bGlGVkprQThBTVIwa09icWRyUFBVMXNXNmgyYVFrZzJXVzNpWlh4RVZ6d0NDRjg4amZYRXdLV1NKMVlSNXp2YXQ?oc=5",
+     "published": "2026-12-21T12:45:31+00:00"
     }
    ],
    "reaction_report": null,
@@ -495,121 +489,65 @@
    },
    "earnings_event": null,
    "score_parts": {
-    "move": 1.3,
-    "rvol": 12.6,
+    "move": 2.3,
+    "rvol": 6.8,
     "catalyst": 3.0,
-    "close": 5.2,
-    "size": 1.6
-   },
-   "appearance": {
-    "count": 1,
-    "previous": [],
-    "window": 10
-   },
-   "ath": {
-    "status": "rebound",
-    "suspect": false,
-    "basis": "splits",
-    "pct_from_ath": -87.31,
-    "ath": 43.98,
-    "ath_date": "2025-10-13",
-    "prior_ath": 43.98,
-    "listed_since": "2023-07-17",
-    "short_history": false
-   },
-   "quality": {
-    "grade": "C",
-    "points": 1,
-    "max": 8,
-    "piotroski": "4/8"
-   }
-  },
-  {
-   "symbol": "NAT",
-   "name": "Nordic American Tankers Limited",
-   "exchange": "NYSE",
-   "price": 7.39,
-   "day_high": 7.41,
-   "prev_close": 6.87,
-   "change_pct": 7.57,
-   "gap_pct": 0.44,
-   "close_strength": 0.96,
-   "volume": 7952936,
-   "avg_volume": 5049290,
-   "rvol": 1.58,
-   "dollar_volume": 58772197,
-   "market_cap": 1564837376,
-   "pe": 12.525424,
-   "pct_from_52w_high": -16.78,
-   "above_sma50": true,
-   "above_sma200": true,
-   "earnings_ts": 1803562200,
-   "market_time": 1797973202,
-   "market_date": "2026-12-22",
-   "market_state": "POST",
-   "score": 15.7,
-   "news": [
-    {
-     "title": "Nordic American Tankers Ltd (NYSE: NAT) – Vice Chairman Alexander Hansson accumulates more shares in NAT",
-     "source": "GlobeNewswire",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/nordic-american-tankers-ltd-nyse-143600559.html",
-     "published": "2026-12-21T14:36:00+00:00"
-    }
-   ],
-   "reaction_report": null,
-   "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
-   },
-   "earnings_event": null,
-   "score_parts": {
-    "move": 1.6,
-    "rvol": 0.5,
-    "catalyst": 3.0,
-    "close": 9.6,
+    "close": 8.9,
     "size": 1.0
    },
    "appearance": {
-    "count": 1,
-    "previous": [],
+    "count": 2,
+    "previous": [
+     "2026-12-14"
+    ],
     "window": 10
    },
    "ath": {
     "status": "rebound",
     "suspect": false,
     "basis": "splits",
-    "pct_from_ath": -86.67,
-    "ath": 55.45,
-    "ath_date": "2005-02-28",
-    "prior_ath": 55.45,
-    "listed_since": "1997-09-30",
+    "pct_from_ath": -62.55,
+    "ath": 75.0,
+    "ath_date": "2017-07-17",
+    "prior_ath": 75.0,
+    "listed_since": "2017-07-17",
     "short_history": false
    },
    "quality": {
-    "grade": "C",
-    "points": 3,
-    "max": 9,
-    "piotroski": "5/9"
+    "grade": "A",
+    "points": 6,
+    "max": 7,
+    "piotroski": "6/7"
    }
   }
  ],
  "holding_up": {
-  "tracked": 83,
+  "tracked": 73,
   "items": [
    {
     "symbol": "LIFE",
     "name": "Ethos Technologies Inc.",
     "picked_on": "2026-12-11",
     "picked_price": 38.32,
-    "price": 45.9,
-    "change_since_pct": 19.78,
+    "price": 45.89,
+    "change_since_pct": 19.75,
     "from_peak_pct": 0.0,
     "sessions_since": 7,
-    "last_rvol": 0.56,
+    "last_rvol": 0.35,
     "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "appearances": 1
+   },
+   {
+    "symbol": "NET",
+    "name": "Cloudflare, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 343.54,
+    "price": 395.37,
+    "change_since_pct": 15.09,
+    "from_peak_pct": -0.66,
+    "sessions_since": 5,
+    "last_rvol": 0.27,
+    "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
    {
@@ -617,103 +555,12 @@
     "name": "Lemonade, Inc.",
     "picked_on": "2026-12-15",
     "picked_price": 37.81,
-    "price": 44.24,
-    "change_since_pct": 17.01,
-    "from_peak_pct": -1.25,
+    "price": 43.33,
+    "change_since_pct": 14.6,
+    "from_peak_pct": -3.28,
     "sessions_since": 5,
-    "last_rvol": 0.64,
+    "last_rvol": 0.58,
     "catalyst_label": "Mejora de analista",
-    "appearances": 1
-   },
-   {
-    "symbol": "XPEV",
-    "name": "XPeng Inc.",
-    "picked_on": "2026-12-10",
-    "picked_price": 8.54,
-    "price": 9.9,
-    "change_since_pct": 15.93,
-    "from_peak_pct": -1.79,
-    "sessions_since": 8,
-    "last_rvol": 0.67,
-    "catalyst_label": "Sin noticia clara",
-    "appearances": 1
-   },
-   {
-    "symbol": "APP",
-    "name": "AppLovin Corporation",
-    "picked_on": "2026-12-08",
-    "picked_price": 433.38,
-    "price": 497.6,
-    "change_since_pct": 14.82,
-    "from_peak_pct": 0.0,
-    "sessions_since": 10,
-    "last_rvol": 0.75,
-    "catalyst_label": "Mejora de analista",
-    "appearances": 1
-   },
-   {
-    "symbol": "FRHC",
-    "name": "Freedom Holdings Corp.",
-    "picked_on": "2026-12-08",
-    "picked_price": 172.6,
-    "price": 196.61,
-    "change_since_pct": 13.91,
-    "from_peak_pct": -0.03,
-    "sessions_since": 10,
-    "last_rvol": 0.66,
-    "catalyst_label": "Sin noticia clara",
-    "appearances": 2
-   },
-   {
-    "symbol": "NET",
-    "name": "Cloudflare, Inc.",
-    "picked_on": "2026-12-15",
-    "picked_price": 343.54,
-    "price": 388.59,
-    "change_since_pct": 13.11,
-    "from_peak_pct": -2.36,
-    "sessions_since": 5,
-    "last_rvol": 0.47,
-    "catalyst_label": "Mejora de analista",
-    "appearances": 1
-   },
-   {
-    "symbol": "FRNM",
-    "name": "Freenome, Inc.",
-    "picked_on": "2026-12-10",
-    "picked_price": 9.31,
-    "price": 10.53,
-    "change_since_pct": 13.1,
-    "from_peak_pct": -5.65,
-    "sessions_since": 8,
-    "last_rvol": 0.94,
-    "catalyst_label": "Biotech / FDA / ensayo",
-    "appearances": 1
-   },
-   {
-    "symbol": "RLAY",
-    "name": "Relay Therapeutics, Inc.",
-    "picked_on": "2026-12-15",
-    "picked_price": 22.81,
-    "price": 25.51,
-    "change_since_pct": 11.84,
-    "from_peak_pct": 0.0,
-    "sessions_since": 5,
-    "last_rvol": 0.81,
-    "catalyst_label": "Biotech / FDA / ensayo",
-    "appearances": 1
-   },
-   {
-    "symbol": "SKYD",
-    "name": "Skydance Corporation",
-    "picked_on": "2026-12-14",
-    "picked_price": 7.74,
-    "price": 8.64,
-    "change_since_pct": 11.63,
-    "from_peak_pct": 0.0,
-    "sessions_since": 6,
-    "last_rvol": 1.08,
-    "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
    {
@@ -721,77 +568,77 @@
     "name": "Broadcom Inc.",
     "picked_on": "2026-12-11",
     "picked_price": 350.15,
-    "price": 388.94,
-    "change_since_pct": 11.08,
-    "from_peak_pct": -2.71,
+    "price": 399.65,
+    "change_since_pct": 14.14,
+    "from_peak_pct": -0.04,
     "sessions_since": 7,
-    "last_rvol": 0.66,
+    "last_rvol": 0.49,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
    {
-    "symbol": "PL",
-    "name": "Planet Labs PBC",
-    "picked_on": "2026-12-09",
-    "picked_price": 11.82,
-    "price": 13.04,
-    "change_since_pct": 10.32,
-    "from_peak_pct": -7.78,
-    "sessions_since": 9,
-    "last_rvol": 0.67,
-    "catalyst_label": "Contrato / alianza",
+    "symbol": "RLAY",
+    "name": "Relay Therapeutics, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 22.81,
+    "price": 25.95,
+    "change_since_pct": 13.77,
+    "from_peak_pct": 0.0,
+    "sessions_since": 5,
+    "last_rvol": 0.83,
+    "catalyst_label": "Biotech / FDA / ensayo",
     "appearances": 1
    },
    {
-    "symbol": "CRTO",
-    "name": "Criteo S.A.",
-    "picked_on": "2026-12-08",
-    "picked_price": 24.3,
-    "price": 26.68,
-    "change_since_pct": 9.79,
-    "from_peak_pct": 0.0,
-    "sessions_since": 10,
-    "last_rvol": 1.07,
+    "symbol": "FRNM",
+    "name": "Freenome, Inc.",
+    "picked_on": "2026-12-10",
+    "picked_price": 9.31,
+    "price": 10.41,
+    "change_since_pct": 11.82,
+    "from_peak_pct": -6.72,
+    "sessions_since": 8,
+    "last_rvol": 0.37,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "XPEV",
+    "name": "XPeng Inc.",
+    "picked_on": "2026-12-10",
+    "picked_price": 8.54,
+    "price": 9.47,
+    "change_since_pct": 10.89,
+    "from_peak_pct": -6.05,
+    "sessions_since": 8,
+    "last_rvol": 0.85,
     "catalyst_label": "Sin noticia clara",
-    "appearances": 2
+    "appearances": 1
    },
    {
     "symbol": "SHOP",
     "name": "Shopify Inc.",
     "picked_on": "2026-12-11",
     "picked_price": 161.28,
-    "price": 176.01,
-    "change_since_pct": 9.13,
+    "price": 178.48,
+    "change_since_pct": 10.66,
     "from_peak_pct": 0.0,
     "sessions_since": 7,
-    "last_rvol": 1.44,
+    "last_rvol": 0.45,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
    {
-    "symbol": "ORCL",
-    "name": "Oracle Corporation",
-    "picked_on": "2026-12-15",
-    "picked_price": 108.32,
-    "price": 118.06,
-    "change_since_pct": 8.99,
-    "from_peak_pct": -2.41,
-    "sessions_since": 5,
-    "last_rvol": 0.62,
-    "catalyst_label": "Resultados trimestrales",
-    "appearances": 1
-   },
-   {
-    "symbol": "RPD",
-    "name": "Rapid7, Inc.",
+    "symbol": "SKYD",
+    "name": "Skydance Corporation",
     "picked_on": "2026-12-14",
-    "picked_price": 18.62,
-    "price": 20.19,
-    "change_since_pct": 8.43,
-    "from_peak_pct": -2.13,
+    "picked_price": 7.74,
+    "price": 8.48,
+    "change_since_pct": 9.56,
+    "from_peak_pct": 0.0,
     "sessions_since": 6,
-    "last_rvol": 0.8,
-    "catalyst_label": "Movimiento sectorial / macro",
+    "last_rvol": 0.65,
+    "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
    {
@@ -799,38 +646,38 @@
     "name": "Endeavour Silver Corp.",
     "picked_on": "2026-12-16",
     "picked_price": 7.79,
-    "price": 8.37,
-    "change_since_pct": 7.45,
-    "from_peak_pct": -4.56,
+    "price": 8.48,
+    "change_since_pct": 8.86,
+    "from_peak_pct": -3.31,
     "sessions_since": 4,
-    "last_rvol": 0.72,
+    "last_rvol": 0.6,
     "catalyst_label": "OPA / la compran",
     "appearances": 1
    },
    {
-    "symbol": "FTNT",
-    "name": "Fortinet, Inc.",
-    "picked_on": "2026-12-08",
-    "picked_price": 184.56,
-    "price": 196.73,
-    "change_since_pct": 6.59,
-    "from_peak_pct": 0.0,
-    "sessions_since": 10,
-    "last_rvol": 0.66,
-    "catalyst_label": "Mejora de analista",
-    "appearances": 3
+    "symbol": "ORCL",
+    "name": "Oracle Corporation",
+    "picked_on": "2026-12-15",
+    "picked_price": 108.32,
+    "price": 117.82,
+    "change_since_pct": 8.77,
+    "from_peak_pct": -2.61,
+    "sessions_since": 5,
+    "last_rvol": 0.3,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
    },
    {
-    "symbol": "SAIL",
-    "name": "SailPoint, Inc.",
-    "picked_on": "2026-12-08",
-    "picked_price": 26.19,
-    "price": 27.64,
-    "change_since_pct": 5.54,
-    "from_peak_pct": -3.79,
-    "sessions_since": 10,
-    "last_rvol": 0.54,
-    "catalyst_label": "Resultados trimestrales",
+    "symbol": "PL",
+    "name": "Planet Labs PBC",
+    "picked_on": "2026-12-09",
+    "picked_price": 11.82,
+    "price": 12.82,
+    "change_since_pct": 8.46,
+    "from_peak_pct": -9.34,
+    "sessions_since": 9,
+    "last_rvol": 0.51,
+    "catalyst_label": "Contrato / alianza",
     "appearances": 1
    },
    {
@@ -838,64 +685,12 @@
     "name": "Beta Bionics, Inc.",
     "picked_on": "2026-12-15",
     "picked_price": 24.18,
-    "price": 25.42,
-    "change_since_pct": 5.13,
-    "from_peak_pct": -2.57,
-    "sessions_since": 5,
-    "last_rvol": 0.61,
-    "catalyst_label": "Sin noticia clara",
-    "appearances": 1
-   },
-   {
-    "symbol": "DDOG",
-    "name": "Datadog, Inc.",
-    "picked_on": "2026-12-15",
-    "picked_price": 187.03,
-    "price": 196.45,
-    "change_since_pct": 5.04,
-    "from_peak_pct": -3.77,
-    "sessions_since": 5,
-    "last_rvol": 0.49,
-    "catalyst_label": "Sin noticia clara",
-    "appearances": 1
-   },
-   {
-    "symbol": "KMX",
-    "name": "CarMax, Inc.",
-    "picked_on": "2026-12-17",
-    "picked_price": 56.29,
-    "price": 59.06,
-    "change_since_pct": 4.92,
-    "from_peak_pct": -1.98,
-    "sessions_since": 3,
-    "last_rvol": 0.73,
-    "catalyst_label": "Resultados trimestrales",
-    "appearances": 1
-   },
-   {
-    "symbol": "MU",
-    "name": "Micron Technology, Inc.",
-    "picked_on": "2026-12-09",
-    "picked_price": 739.08,
-    "price": 773.91,
-    "change_since_pct": 4.71,
-    "from_peak_pct": -9.99,
-    "sessions_since": 9,
-    "last_rvol": 0.69,
-    "catalyst_label": "Financiación / recompra",
-    "appearances": 2
-   },
-   {
-    "symbol": "MANE",
-    "name": "Veradermics, Incorporated",
-    "picked_on": "2026-12-15",
-    "picked_price": 147.17,
-    "price": 152.58,
-    "change_since_pct": 3.68,
+    "price": 26.2,
+    "change_since_pct": 8.35,
     "from_peak_pct": 0.0,
     "sessions_since": 5,
-    "last_rvol": 0.91,
-    "catalyst_label": "Biotech / FDA / ensayo",
+    "last_rvol": 0.32,
+    "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
    {
@@ -903,76 +698,37 @@
     "name": "Damora Therapeutics, Inc.",
     "picked_on": "2026-12-14",
     "picked_price": 31.98,
-    "price": 33.07,
-    "change_since_pct": 3.41,
-    "from_peak_pct": -2.62,
-    "sessions_since": 6,
-    "last_rvol": 0.61,
-    "catalyst_label": "Biotech / FDA / ensayo",
-    "appearances": 1
-   },
-   {
-    "symbol": "LSCC",
-    "name": "Lattice Semiconductor Corporation",
-    "picked_on": "2026-12-17",
-    "picked_price": 181.36,
-    "price": 187.38,
-    "change_since_pct": 3.32,
-    "from_peak_pct": -1.42,
-    "sessions_since": 3,
-    "last_rvol": 0.77,
-    "catalyst_label": "Mejora de analista",
-    "appearances": 4
-   },
-   {
-    "symbol": "BRVE",
-    "name": "Braveheart Bio, Inc.",
-    "picked_on": "2026-12-14",
-    "picked_price": 34.26,
-    "price": 35.34,
-    "change_since_pct": 3.15,
-    "from_peak_pct": -11.47,
-    "sessions_since": 6,
-    "last_rvol": 0.69,
-    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
-    "appearances": 1
-   },
-   {
-    "symbol": "CHWY",
-    "name": "Chewy, Inc.",
-    "picked_on": "2026-12-09",
-    "picked_price": 26.38,
-    "price": 27.18,
-    "change_since_pct": 3.03,
-    "from_peak_pct": -3.27,
-    "sessions_since": 9,
-    "last_rvol": 0.65,
-    "catalyst_label": "Resultados + mejora de previsiones",
-    "appearances": 1
-   },
-   {
-    "symbol": "MRNA",
-    "name": "Moderna, Inc.",
-    "picked_on": "2026-12-17",
-    "picked_price": 242.05,
-    "price": 249.31,
-    "change_since_pct": 3.0,
+    "price": 34.42,
+    "change_since_pct": 7.63,
     "from_peak_pct": 0.0,
-    "sessions_since": 3,
-    "last_rvol": 0.89,
+    "sessions_since": 6,
+    "last_rvol": 0.93,
     "catalyst_label": "Biotech / FDA / ensayo",
     "appearances": 1
    },
    {
-    "symbol": "BB",
-    "name": "BlackBerry Limited",
-    "picked_on": "2026-12-18",
-    "picked_price": 12.72,
-    "price": 13.09,
-    "change_since_pct": 2.91,
-    "from_peak_pct": -2.24,
-    "sessions_since": 2,
-    "last_rvol": 0.97,
+    "symbol": "KMX",
+    "name": "CarMax, Inc.",
+    "picked_on": "2026-12-17",
+    "picked_price": 56.29,
+    "price": 59.78,
+    "change_since_pct": 6.2,
+    "from_peak_pct": -0.78,
+    "sessions_since": 3,
+    "last_rvol": 0.7,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "ABVX",
+    "name": "ABIVAX Société Anonyme",
+    "picked_on": "2026-12-15",
+    "picked_price": 77.31,
+    "price": 81.85,
+    "change_since_pct": 5.87,
+    "from_peak_pct": 0.0,
+    "sessions_since": 5,
+    "last_rvol": 1.06,
     "catalyst_label": "Resultados trimestrales",
     "appearances": 1
    },
@@ -981,11 +737,128 @@
     "name": "A10 Networks, Inc.",
     "picked_on": "2026-12-18",
     "picked_price": 44.19,
-    "price": 45.31,
-    "change_since_pct": 2.53,
-    "from_peak_pct": -0.83,
+    "price": 46.48,
+    "change_since_pct": 5.18,
+    "from_peak_pct": 0.0,
     "sessions_since": 2,
-    "last_rvol": 0.77,
+    "last_rvol": 0.53,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "DDOG",
+    "name": "Datadog, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 187.03,
+    "price": 195.2,
+    "change_since_pct": 4.37,
+    "from_peak_pct": -4.38,
+    "sessions_since": 5,
+    "last_rvol": 0.35,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "MU",
+    "name": "Micron Technology, Inc.",
+    "picked_on": "2026-12-09",
+    "picked_price": 739.08,
+    "price": 771.03,
+    "change_since_pct": 4.32,
+    "from_peak_pct": -10.33,
+    "sessions_since": 9,
+    "last_rvol": 0.56,
+    "catalyst_label": "Financiación / recompra",
+    "appearances": 2
+   },
+   {
+    "symbol": "AFRM",
+    "name": "Affirm Holdings, Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 66.17,
+    "price": 68.99,
+    "change_since_pct": 4.26,
+    "from_peak_pct": 0.0,
+    "sessions_since": 7,
+    "last_rvol": 0.6,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "MANE",
+    "name": "Veradermics, Incorporated",
+    "picked_on": "2026-12-15",
+    "picked_price": 147.17,
+    "price": 153.34,
+    "change_since_pct": 4.19,
+    "from_peak_pct": 0.0,
+    "sessions_since": 5,
+    "last_rvol": 0.93,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "MRNA",
+    "name": "Moderna, Inc.",
+    "picked_on": "2026-12-17",
+    "picked_price": 242.05,
+    "price": 252.12,
+    "change_since_pct": 4.16,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 0.51,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "BB",
+    "name": "BlackBerry Limited",
+    "picked_on": "2026-12-18",
+    "picked_price": 12.72,
+    "price": 13.15,
+    "change_since_pct": 3.38,
+    "from_peak_pct": -1.79,
+    "sessions_since": 2,
+    "last_rvol": 1.21,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "WOR",
+    "name": "Worthington Enterprises, Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 64.95,
+    "price": 67.01,
+    "change_since_pct": 3.17,
+    "from_peak_pct": 0.0,
+    "sessions_since": 4,
+    "last_rvol": 0.55,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "RPD",
+    "name": "Rapid7, Inc.",
+    "picked_on": "2026-12-14",
+    "picked_price": 18.62,
+    "price": 19.19,
+    "change_since_pct": 3.06,
+    "from_peak_pct": -6.98,
+    "sessions_since": 6,
+    "last_rvol": 0.96,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "PS",
+    "name": "Pershing Square Inc.",
+    "picked_on": "2026-12-21",
+    "picked_price": 37.56,
+    "price": 38.67,
+    "change_since_pct": 2.96,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 0.67,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -994,12 +867,38 @@
     "name": "Marriott Vacations Worldwide Corporation",
     "picked_on": "2026-12-09",
     "picked_price": 120.66,
-    "price": 123.51,
-    "change_since_pct": 2.36,
-    "from_peak_pct": -3.02,
+    "price": 123.33,
+    "change_since_pct": 2.21,
+    "from_peak_pct": -3.16,
     "sessions_since": 9,
-    "last_rvol": 0.89,
+    "last_rvol": 0.86,
     "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "NVDA",
+    "name": "NVIDIA Corporation",
+    "picked_on": "2026-12-17",
+    "picked_price": 137.77,
+    "price": 140.81,
+    "change_since_pct": 2.21,
+    "from_peak_pct": -0.45,
+    "sessions_since": 3,
+    "last_rvol": 0.62,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "CHWY",
+    "name": "Chewy, Inc.",
+    "picked_on": "2026-12-09",
+    "picked_price": 26.38,
+    "price": 26.89,
+    "change_since_pct": 1.93,
+    "from_peak_pct": -4.31,
+    "sessions_since": 9,
+    "last_rvol": 0.46,
+    "catalyst_label": "Resultados + mejora de previsiones",
     "appearances": 1
    },
    {
@@ -1007,38 +906,12 @@
     "name": "Trimble Inc.",
     "picked_on": "2026-12-16",
     "picked_price": 55.48,
-    "price": 56.67,
-    "change_since_pct": 2.14,
+    "price": 56.42,
+    "change_since_pct": 1.69,
     "from_peak_pct": 0.0,
     "sessions_since": 4,
-    "last_rvol": 0.83,
+    "last_rvol": 0.53,
     "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
-    "appearances": 1
-   },
-   {
-    "symbol": "WOR",
-    "name": "Worthington Enterprises, Inc.",
-    "picked_on": "2026-12-16",
-    "picked_price": 64.95,
-    "price": 66.19,
-    "change_since_pct": 1.91,
-    "from_peak_pct": -1.02,
-    "sessions_since": 4,
-    "last_rvol": 0.61,
-    "catalyst_label": "Resultados trimestrales",
-    "appearances": 1
-   },
-   {
-    "symbol": "PS",
-    "name": "Pershing Square Inc.",
-    "picked_on": "2026-12-21",
-    "picked_price": 37.56,
-    "price": 38.02,
-    "change_since_pct": 1.22,
-    "from_peak_pct": 0.0,
-    "sessions_since": 1,
-    "last_rvol": 0.86,
-    "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
    {
@@ -1046,50 +919,76 @@
     "name": "Bristow Group Inc.",
     "picked_on": "2026-12-18",
     "picked_price": 39.32,
-    "price": 39.78,
-    "change_since_pct": 1.17,
-    "from_peak_pct": -0.75,
+    "price": 39.95,
+    "change_since_pct": 1.6,
+    "from_peak_pct": -0.32,
     "sessions_since": 2,
-    "last_rvol": 0.64,
+    "last_rvol": 0.55,
     "catalyst_label": "Sin noticia clara",
     "appearances": 1
+   },
+   {
+    "symbol": "DNTH",
+    "name": "Dianthus Therapeutics, Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 100.71,
+    "price": 102.22,
+    "change_since_pct": 1.5,
+    "from_peak_pct": -2.75,
+    "sessions_since": 7,
+    "last_rvol": 0.55,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 2
+   },
+   {
+    "symbol": "LSCC",
+    "name": "Lattice Semiconductor Corporation",
+    "picked_on": "2026-12-17",
+    "picked_price": 181.36,
+    "price": 183.9,
+    "change_since_pct": 1.4,
+    "from_peak_pct": -3.25,
+    "sessions_since": 3,
+    "last_rvol": 1.07,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 4
    },
    {
     "symbol": "MOD",
     "name": "Modexus Solutions, Inc.",
     "picked_on": "2026-12-09",
     "picked_price": 251.0,
-    "price": 253.34,
-    "change_since_pct": 0.93,
+    "price": 253.65,
+    "change_since_pct": 1.06,
     "from_peak_pct": 0.0,
     "sessions_since": 9,
-    "last_rvol": 0.42,
+    "last_rvol": 0.18,
     "catalyst_label": "OPA / la compran",
     "appearances": 2
    },
    {
-    "symbol": "AFRM",
-    "name": "Affirm Holdings, Inc.",
-    "picked_on": "2026-12-11",
-    "picked_price": 66.17,
-    "price": 66.64,
-    "change_since_pct": 0.71,
-    "from_peak_pct": -2.72,
-    "sessions_since": 7,
-    "last_rvol": 0.61,
-    "catalyst_label": "Mejora de analista",
+    "symbol": "PRM",
+    "name": "Perimeter Group Inc.",
+    "picked_on": "2026-12-14",
+    "picked_price": 31.5,
+    "price": 31.67,
+    "change_since_pct": 0.54,
+    "from_peak_pct": -1.28,
+    "sessions_since": 6,
+    "last_rvol": 0.27,
+    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
     "appearances": 1
    },
    {
-    "symbol": "HSAI",
-    "name": "Hesai Group",
-    "picked_on": "2026-12-21",
-    "picked_price": 17.39,
-    "price": 17.39,
-    "change_since_pct": 0.03,
-    "from_peak_pct": 0.0,
-    "sessions_since": 1,
-    "last_rvol": 1.35,
+    "symbol": "VOYG",
+    "name": "Voyager Technologies, Inc.",
+    "picked_on": "2026-12-18",
+    "picked_price": 22.92,
+    "price": 22.93,
+    "change_since_pct": 0.04,
+    "from_peak_pct": -3.29,
+    "sessions_since": 2,
+    "last_rvol": 0.52,
     "catalyst_label": "Contrato / alianza",
     "appearances": 1
    }

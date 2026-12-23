@@ -2,13 +2,13 @@
  "catalysts": {
   "all": {
    "label": "Todas",
-   "count": 432,
+   "count": 436,
    "horizons": {
     "1": {
-     "n": 427,
-     "avg": -0.11,
+     "n": 432,
+     "avg": -0.12,
      "median": 0.0,
-     "win_rate": 49.2,
+     "win_rate": 49.1,
      "avg_excess": 0.1
     },
     "5": {
@@ -56,12 +56,12 @@
   },
   "none": {
    "label": "Sin noticia clara",
-   "count": 65,
+   "count": 67,
    "horizons": {
     "1": {
-     "n": 60,
-     "avg": -1.7,
-     "median": -1.65,
+     "n": 65,
+     "avg": -1.61,
+     "median": -1.72,
      "win_rate": 40.0,
      "avg_excess": -1.41
     },
@@ -245,7 +245,7 @@
   },
   "fda": {
    "label": "Biotech / FDA / ensayo",
-   "count": 38,
+   "count": 39,
    "horizons": {
     "1": {
      "n": 38,
@@ -326,7 +326,7 @@
   },
   "acquisition": {
    "label": "Compra / fusión con otra empresa",
-   "count": 6,
+   "count": 7,
    "horizons": {
     "1": {
      "n": 6,
@@ -355,13 +355,13 @@
  "appearance": {
   "first": {
    "label": "Primera aparición",
-   "count": 386,
+   "count": 389,
    "horizons": {
     "1": {
-     "n": 381,
+     "n": 386,
      "avg": 0.04,
      "median": 0.01,
-     "win_rate": 50.1,
+     "win_rate": 50.0,
      "avg_excess": 0.24
     },
     "5": {
@@ -382,7 +382,7 @@
   },
   "repeat": {
    "label": "Repetidora (2ª vez o más)",
-   "count": 46,
+   "count": 47,
    "horizons": {
     "1": {
      "n": 46,
@@ -487,7 +487,7 @@
   },
   "mid": {
    "label": "↗️ Entre un 5% y un 50% por debajo",
-   "count": 198,
+   "count": 199,
    "horizons": {
     "1": {
      "n": 198,
@@ -514,13 +514,13 @@
   },
   "rebound": {
    "label": "↩️ Rebote (más de un 50% por debajo)",
-   "count": 187,
+   "count": 190,
    "horizons": {
     "1": {
-     "n": 182,
-     "avg": -0.16,
-     "median": -0.01,
-     "win_rate": 48.9,
+     "n": 187,
+     "avg": -0.17,
+     "median": -0.03,
+     "win_rate": 48.7,
      "avg_excess": -0.02
     },
     "5": {
@@ -543,7 +543,7 @@
  "quality_buckets": {
   "A": {
    "label": "Calidad A",
-   "count": 75,
+   "count": 76,
    "horizons": {
     "1": {
      "n": 75,
@@ -597,13 +597,13 @@
   },
   "C": {
    "label": "Calidad C",
-   "count": 216,
+   "count": 219,
    "horizons": {
     "1": {
-     "n": 211,
-     "avg": -0.23,
+     "n": 216,
+     "avg": -0.24,
      "median": -0.09,
-     "win_rate": 47.9,
+     "win_rate": 47.7,
      "avg_excess": -0.04
     },
     "5": {
@@ -662,13 +662,13 @@
   },
   "mid": {
    "label": "Media (40 a 55)",
-   "count": 131,
+   "count": 133,
    "horizons": {
     "1": {
-     "n": 130,
-     "avg": -0.26,
-     "median": -0.22,
-     "win_rate": 46.9,
+     "n": 131,
+     "avg": -0.27,
+     "median": -0.23,
+     "win_rate": 46.6,
      "avg_excess": 0.02
     },
     "5": {
@@ -689,13 +689,13 @@
   },
   "low": {
    "label": "Baja (menos de 40)",
-   "count": 124,
+   "count": 126,
    "horizons": {
     "1": {
-     "n": 120,
-     "avg": -0.99,
+     "n": 124,
+     "avg": -0.97,
      "median": -0.74,
-     "win_rate": 43.3,
+     "win_rate": 43.5,
      "avg_excess": -0.93
     },
     "5": {
