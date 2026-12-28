@@ -1,0 +1,684 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T21:41:15+00:00",
+ "market_state": "POST",
+ "filters": {
+  "min_change_pct": 6.0,
+  "min_market_cap": 1000000000,
+  "min_price": 5.0,
+  "min_dollar_volume": 10000000,
+  "min_rvol": 1.5
+ },
+ "universe": {
+  "raw_gainers": 4,
+  "passed_filters": 2
+ },
+ "market": {
+  "SPY": {
+   "label": "S&P 500",
+   "change_pct": -0.22
+  },
+  "QQQ": {
+   "label": "Nasdaq 100",
+   "change_pct": -0.32
+  },
+  "IWM": {
+   "label": "Russell 2000",
+   "change_pct": -0.32
+  }
+ },
+ "sentiment": {
+  "score": 55,
+  "label": "Neutral",
+  "icon": "⛅",
+  "parts": [
+   {
+    "key": "trend",
+    "label": "Tendencia",
+    "score": 81,
+    "text": "S&P 500 +2.4% vs media 20 sesiones, +0.4% vs media 50"
+   },
+   {
+    "key": "momentum",
+    "label": "Impulso",
+    "score": 69,
+    "text": "S&P 500 +1.5% en 5 sesiones"
+   },
+   {
+    "key": "fear",
+    "label": "Calma (VIX)",
+    "score": 86,
+    "text": "VIX 15.4 (menos de 15 = calma, más de 25 = miedo)"
+   },
+   {
+    "key": "breadth",
+    "label": "Amplitud",
+    "score": 0,
+    "text": "4 acciones subieron más del 6%"
+   },
+   {
+    "key": "follow",
+    "label": "Seguimiento",
+    "score": 39,
+    "text": "Las selecciones de las últimas 5 sesiones: -0.7% de media al día siguiente (39)"
+   }
+  ]
+ },
+ "score_weights": {
+  "move": 20,
+  "rvol": 30,
+  "catalyst": 30,
+  "close": 10,
+  "size": 10
+ },
+ "top": [
+  {
+   "symbol": "USAR",
+   "name": "USA Rare Earth, Inc.",
+   "exchange": "NasdaqGM",
+   "price": 6.89,
+   "day_high": 7.15,
+   "prev_close": 6.09,
+   "change_pct": 13.13,
+   "gap_pct": 10.34,
+   "close_strength": 0.73,
+   "volume": 142948429,
+   "avg_volume": 21687725,
+   "rvol": 6.59,
+   "dollar_volume": 985629418,
+   "market_cap": 2587831040,
+   "pe": null,
+   "pct_from_52w_high": -78.98,
+   "above_sma50": false,
+   "above_sma200": false,
+   "earnings_ts": 1806350400,
+   "market_time": 1798491600,
+   "market_date": "2026-12-28",
+   "market_state": "POST",
+   "score": 58.5,
+   "news": [
+    {
+     "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning.",
+     "source": "Yahoo Finance",
+     "link": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html",
+     "published": "2026-12-28T19:15:40+00:00"
+    },
+    {
+     "title": "Rare earth stocks jump as Trump says he will let China chip bill become law",
+     "source": "Investing.com",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/rare-earth-stocks-jump-trump-150850933.html",
+     "published": "2026-12-28T15:08:50+00:00"
+    },
+    {
+     "title": "USA Rare Earth Surges 30% in Five Trading Sessions as China Weighs Export Restrictions. The Rare Earths Ex-China ETF Gains 12%",
+     "source": "24/7 Wall St.",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-surges-30-172348753.html",
+     "published": "2026-12-28T17:23:48+00:00"
+    },
+    {
+     "title": "USA Rare Earth Stock Jumps 20% in a Week and Is Still 80% Below Its June High",
+     "source": "24/7 Wall St.",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-jumps-162339352.html",
+     "published": "2026-12-28T16:23:39+00:00"
+    },
+    {
+     "title": "USA Rare Earth Stock Could Make Investors Richer in 2027. Here’s the One Thing That Has to Go Right.",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-stock-could-162003757.html",
+     "published": "2026-12-28T16:20:03+00:00"
+    },
+    {
+     "title": "Why USA Rare Earth Stock Is Rising Today While the S&P 500 Falls",
+     "source": "Motley Fool",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/why-usa-rare-earth-stock-162003255.html",
+     "published": "2026-12-28T16:20:03+00:00"
+    },
+    {
+     "title": "MP Materials Climbs 4% and USA Rare Earth Jumps 8% After Trump Says He’ll Let the China Chip Export Bill Become Law Without His Signature",
+     "source": "24/7 Wall St.",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-climbs-4-usa-141313053.html",
+     "published": "2026-12-28T14:13:13+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.3
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 7.1,
+    "rvol": 30.0,
+    "catalyst": 12.0,
+    "close": 7.3,
+    "size": 2.1
+   },
+   "appearance": {
+    "count": 2,
+    "previous": [
+     "2026-12-22"
+    ],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -84.32,
+    "ath": 43.98,
+    "ath_date": "2025-10-13",
+    "prior_ath": 43.98,
+    "listed_since": "2023-07-17",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 1,
+    "max": 8,
+    "piotroski": "4/8"
+   }
+  },
+  {
+   "symbol": "NLST",
+   "name": "Netlist, Inc.",
+   "exchange": "NasdaqGS",
+   "price": 6.25,
+   "day_high": 6.32,
+   "prev_close": 5.34,
+   "change_pct": 17.04,
+   "gap_pct": -2.43,
+   "close_strength": 0.94,
+   "volume": 7394763,
+   "avg_volume": 1891233,
+   "rvol": 3.91,
+   "dollar_volume": 46217269,
+   "market_cap": 2425260032,
+   "pe": 25.0,
+   "pct_from_52w_high": -12.22,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": 1804021200,
+   "market_time": 1798491600,
+   "market_date": "2026-12-28",
+   "market_state": "POST",
+   "score": 41.4,
+   "news": [],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "none",
+    "label": "Sin noticia clara",
+    "quality": 0.1,
+    "note": "Precaución: subida sin catalizador identificable.",
+    "confidence": 0.0
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 11.0,
+    "rvol": 16.1,
+    "catalyst": 3.0,
+    "close": 9.4,
+    "size": 1.9
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -50.55,
+    "ath": 12.64,
+    "ath_date": "2007-01-16",
+    "prior_ath": 12.64,
+    "listed_since": "2006-12-11",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 3,
+    "max": 8,
+    "piotroski": "6/9"
+   }
+  }
+ ],
+ "holding_up": {
+  "tracked": 70,
+  "items": [
+   {
+    "symbol": "USAR",
+    "name": "USA Rare Earth, Inc.",
+    "picked_on": "2026-12-22",
+    "picked_price": 5.58,
+    "price": 6.89,
+    "change_since_pct": 23.57,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 4.24,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "LIFE",
+    "name": "Ethos Technologies Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 38.32,
+    "price": 46.58,
+    "change_since_pct": 21.56,
+    "from_peak_pct": 0.0,
+    "sessions_since": 10,
+    "last_rvol": 0.42,
+    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "appearances": 1
+   },
+   {
+    "symbol": "LMND",
+    "name": "Lemonade, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 37.81,
+    "price": 43.75,
+    "change_since_pct": 15.71,
+    "from_peak_pct": -2.34,
+    "sessions_since": 8,
+    "last_rvol": 0.85,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "RPD",
+    "name": "Rapid7, Inc.",
+    "picked_on": "2026-12-14",
+    "picked_price": 18.62,
+    "price": 21.53,
+    "change_since_pct": 15.63,
+    "from_peak_pct": -1.37,
+    "sessions_since": 9,
+    "last_rvol": 0.84,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 350.15,
+    "price": 404.12,
+    "change_since_pct": 15.41,
+    "from_peak_pct": 0.0,
+    "sessions_since": 10,
+    "last_rvol": 0.43,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "SKYD",
+    "name": "Skydance Corporation",
+    "picked_on": "2026-12-14",
+    "picked_price": 7.74,
+    "price": 8.92,
+    "change_since_pct": 15.25,
+    "from_peak_pct": 0.0,
+    "sessions_since": 9,
+    "last_rvol": 0.47,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "NET",
+    "name": "Cloudflare, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 343.54,
+    "price": 393.82,
+    "change_since_pct": 14.64,
+    "from_peak_pct": -1.05,
+    "sessions_since": 8,
+    "last_rvol": 0.28,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "RLAY",
+    "name": "Relay Therapeutics, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 22.81,
+    "price": 25.21,
+    "change_since_pct": 10.52,
+    "from_peak_pct": -2.85,
+    "sessions_since": 8,
+    "last_rvol": 0.35,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "UUUU",
+    "name": "Energy Fuels Inc.",
+    "picked_on": "2026-12-23",
+    "picked_price": 6.55,
+    "price": 7.14,
+    "change_since_pct": 9.01,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.81,
+    "catalyst_label": "Compra / fusión con otra empresa",
+    "appearances": 1
+   },
+   {
+    "symbol": "ORCL",
+    "name": "Oracle Corporation",
+    "picked_on": "2026-12-15",
+    "picked_price": 108.32,
+    "price": 117.71,
+    "change_since_pct": 8.67,
+    "from_peak_pct": -2.7,
+    "sessions_since": 8,
+    "last_rvol": 0.41,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "SHOP",
+    "name": "Shopify Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 161.28,
+    "price": 175.07,
+    "change_since_pct": 8.55,
+    "from_peak_pct": -2.73,
+    "sessions_since": 10,
+    "last_rvol": 0.42,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "KMX",
+    "name": "CarMax, Inc.",
+    "picked_on": "2026-12-17",
+    "picked_price": 56.29,
+    "price": 61.01,
+    "change_since_pct": 8.39,
+    "from_peak_pct": 0.0,
+    "sessions_since": 6,
+    "last_rvol": 0.52,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "EXK",
+    "name": "Endeavour Silver Corp.",
+    "picked_on": "2026-12-16",
+    "picked_price": 7.79,
+    "price": 8.4,
+    "change_since_pct": 7.83,
+    "from_peak_pct": -4.22,
+    "sessions_since": 7,
+    "last_rvol": 0.44,
+    "catalyst_label": "OPA / la compran",
+    "appearances": 1
+   },
+   {
+    "symbol": "DMRA",
+    "name": "Damora Therapeutics, Inc.",
+    "picked_on": "2026-12-14",
+    "picked_price": 31.98,
+    "price": 34.34,
+    "change_since_pct": 7.38,
+    "from_peak_pct": -1.86,
+    "sessions_since": 9,
+    "last_rvol": 1.11,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "BBNX",
+    "name": "Beta Bionics, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 24.18,
+    "price": 25.77,
+    "change_since_pct": 6.58,
+    "from_peak_pct": -1.83,
+    "sessions_since": 8,
+    "last_rvol": 0.29,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "NAT",
+    "name": "Nordic American Tankers Limited",
+    "picked_on": "2026-12-22",
+    "picked_price": 7.39,
+    "price": 7.79,
+    "change_since_pct": 5.41,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 0.62,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "ATEN",
+    "name": "A10 Networks, Inc.",
+    "picked_on": "2026-12-18",
+    "picked_price": 44.19,
+    "price": 46.3,
+    "change_since_pct": 4.77,
+    "from_peak_pct": -0.39,
+    "sessions_since": 5,
+    "last_rvol": 0.62,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "TRMB",
+    "name": "Trimble Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 55.48,
+    "price": 57.76,
+    "change_since_pct": 4.12,
+    "from_peak_pct": -0.9,
+    "sessions_since": 7,
+    "last_rvol": 0.51,
+    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "appearances": 1
+   },
+   {
+    "symbol": "DDOG",
+    "name": "Datadog, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 187.03,
+    "price": 194.53,
+    "change_since_pct": 4.01,
+    "from_peak_pct": -4.71,
+    "sessions_since": 8,
+    "last_rvol": 0.31,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "ABVX",
+    "name": "ABIVAX Société Anonyme",
+    "picked_on": "2026-12-15",
+    "picked_price": 77.31,
+    "price": 80.24,
+    "change_since_pct": 3.79,
+    "from_peak_pct": -1.97,
+    "sessions_since": 8,
+    "last_rvol": 0.61,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "AFRM",
+    "name": "Affirm Holdings, Inc.",
+    "picked_on": "2026-12-11",
+    "picked_price": 66.17,
+    "price": 68.36,
+    "change_since_pct": 3.31,
+    "from_peak_pct": -0.91,
+    "sessions_since": 10,
+    "last_rvol": 0.4,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "MP",
+    "name": "MP Materials Corp.",
+    "picked_on": "2026-12-22",
+    "picked_price": 40.83,
+    "price": 42.09,
+    "change_since_pct": 3.09,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 2.72,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "NVDA",
+    "name": "NVIDIA Corporation",
+    "picked_on": "2026-12-17",
+    "picked_price": 137.77,
+    "price": 141.85,
+    "change_since_pct": 2.96,
+    "from_peak_pct": 0.0,
+    "sessions_since": 6,
+    "last_rvol": 0.53,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "RDWR",
+    "name": "Radware Ltd.",
+    "picked_on": "2026-12-18",
+    "picked_price": 47.5,
+    "price": 48.88,
+    "change_since_pct": 2.91,
+    "from_peak_pct": 0.0,
+    "sessions_since": 5,
+    "last_rvol": 0.58,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "WOR",
+    "name": "Worthington Enterprises, Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 64.95,
+    "price": 66.77,
+    "change_since_pct": 2.8,
+    "from_peak_pct": -0.36,
+    "sessions_since": 7,
+    "last_rvol": 0.51,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "NTSK",
+    "name": "Netskope, Inc.",
+    "picked_on": "2026-12-18",
+    "picked_price": 39.29,
+    "price": 40.38,
+    "change_since_pct": 2.77,
+    "from_peak_pct": 0.0,
+    "sessions_since": 5,
+    "last_rvol": 0.46,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "BB",
+    "name": "BlackBerry Limited",
+    "picked_on": "2026-12-18",
+    "picked_price": 12.72,
+    "price": 13.04,
+    "change_since_pct": 2.52,
+    "from_peak_pct": -2.61,
+    "sessions_since": 5,
+    "last_rvol": 0.92,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "CMPS",
+    "name": "COMPASS Pathways plc",
+    "picked_on": "2026-12-17",
+    "picked_price": 11.21,
+    "price": 11.44,
+    "change_since_pct": 2.05,
+    "from_peak_pct": -0.61,
+    "sessions_since": 6,
+    "last_rvol": 0.88,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "PS",
+    "name": "Pershing Square Inc.",
+    "picked_on": "2026-12-21",
+    "picked_price": 37.56,
+    "price": 38.2,
+    "change_since_pct": 1.7,
+    "from_peak_pct": -1.22,
+    "sessions_since": 4,
+    "last_rvol": 0.51,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "ALM",
+    "name": "Almonty Industries Inc.",
+    "picked_on": "2026-12-23",
+    "picked_price": 9.21,
+    "price": 9.36,
+    "change_since_pct": 1.63,
+    "from_peak_pct": 0.0,
+    "sessions_since": 2,
+    "last_rvol": 1.09,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "MANE",
+    "name": "Veradermics, Incorporated",
+    "picked_on": "2026-12-15",
+    "picked_price": 147.17,
+    "price": 149.08,
+    "change_since_pct": 1.3,
+    "from_peak_pct": -2.78,
+    "sessions_since": 8,
+    "last_rvol": 0.52,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "RBLX",
+    "name": "Roblox Corporation",
+    "picked_on": "2026-12-21",
+    "picked_price": 78.08,
+    "price": 78.48,
+    "change_since_pct": 0.51,
+    "from_peak_pct": 0.0,
+    "sessions_since": 4,
+    "last_rvol": 0.63,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 2
+   },
+   {
+    "symbol": "XENE",
+    "name": "Xenon Pharmaceuticals Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 52.86,
+    "price": 53.0,
+    "change_since_pct": 0.26,
+    "from_peak_pct": -5.64,
+    "sessions_since": 7,
+    "last_rvol": 0.4,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   }
+  ],
+  "window": 10
+ }
+}
