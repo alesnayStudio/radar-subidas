@@ -1177,7 +1177,7 @@
     "label": "Movimiento sectorial / macro",
     "quality": 0.4,
     "note": "Sube con su sector; depende del contexto general.",
-    "confidence": 0.3
+    "confidence": 0.36
    },
    "earnings_event": null,
    "score_parts": {

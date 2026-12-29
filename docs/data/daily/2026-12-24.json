@@ -95,25 +95,13 @@
    "market_time": 1798135202,
    "market_date": "2026-12-24",
    "market_state": "POST",
-   "score": 67.7,
+   "score": 61.7,
    "news": [
     {
      "title": "Ares Infrastructure Equity fund managed by Ares Management Corporation entered into a definitive agreement to acquire XPLR Infrastructure, LP.",
      "source": "marketscreener.com",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSTBtbUxzSy0yTFlxZmc3NjRpWEV1dGpxUkVzQi01MlFLSmpqbzZiQlJCbkpSR29tSFVIcTMwRzkwd0pmN0FmOW1Ja2VrdDRtMnJwazdqM2w1NFJRN1RBMVoyMHo0VnMzbHg3UWJCSzl3dkh4aDBNUXJGQTJVVG84OGJhMFZkMW1DdXVBQnNxVEoxNmRxNnRmOWJFblJQX1k0Wm1fVVhGNnQtVHlwVkc2NFJOU3FvSEFTSVp1ZXg0RVpETmVRNTJ0WVhydkdLaFJfQ1FGWmU2UDB4VmtrTXFxTmF0dzlDODNi?oc=5",
      "published": "2026-12-24T19:05:35+00:00"
-    },
-    {
-     "title": "NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal",
-     "source": "Simply Wall St.",
-     "link": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-keep-30-201737777.html",
-     "published": "2026-12-24T20:17:37+00:00"
-    },
-    {
-     "title": "XPLR Infrastructure Just Doubled, But Unitholders Aren't The Biggest Winners (Rating Downgrade)",
-     "source": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUW1ORVhfb2RIaklIUXQ2NnBjWmxRWm5mUFMzVEZ1aFV5MVZYMFFjcWVZS1REdF9pRjEwZ3ZjRVRQMmU0UHBid2w1NDBIYzRkZW5ZaEdxQ0FhZmtfb0RhbkdQZWUxaUgta0xtb294SWdkQWpDcW9xM1hLTnlEUXRiOExkdlNkWW4xekZMeEdLSUl3U25Yemk3MWNfTFlmTl9iRW04OXJGZ3IwaFdaX1RFQms2VVkxQQ?oc=5",
-     "published": "2026-12-24T18:59:54+00:00"
     },
     {
      "title": "XPLR Infrastructure agrees to $11 cash buyout",
@@ -126,6 +114,18 @@
      "source": "TIKR",
      "link": "https://finance.yahoo.com/markets/stocks/articles/xplr-infrastructure-soars-97-cash-165617536.html",
      "published": "2026-12-24T16:56:17+00:00"
+    },
+    {
+     "title": "NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal",
+     "source": "Simply Wall St.",
+     "link": "https://finance.yahoo.com/energy/articles/nextera-energy-nee-keep-30-201737777.html",
+     "published": "2026-12-24T20:17:37+00:00"
+    },
+    {
+     "title": "XPLR Infrastructure Just Doubled, But Unitholders Aren't The Biggest Winners (Rating Downgrade)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUW1ORVhfb2RIaklIUXQ2NnBjWmxRWm5mUFMzVEZ1aFV5MVZYMFFjcWVZS1REdF9pRjEwZ3ZjRVRQMmU0UHBid2w1NDBIYzRkZW5ZaEdxQ0FhZmtfb0RhbkdQZWUxaUgta0xtb294SWdkQWpDcW9xM1hLTnlEUXRiOExkdlNkWW4xekZMeEdLSUl3U25Yemk3MWNfTFlmTl9iRW04OXJGZ3IwaFdaX1RFQms2VVkxQQ?oc=5",
+     "published": "2026-12-24T18:59:54+00:00"
     },
     {
      "title": "Why XPLR Infrastructure Stock Nearly Doubled Today",
@@ -148,17 +148,17 @@
    ],
    "reaction_report": null,
    "catalyst": {
-    "type": "acquisition",
-    "label": "Compra / fusión con otra empresa",
-    "quality": 0.5,
-    "note": "El mercado premia la operación; vigila cómo se financia y si la aprueban reguladores.",
-    "confidence": 0.3
+    "type": "takeover",
+    "label": "OPA / la compran",
+    "quality": 0.3,
+    "note": "Si la compran, el precio se queda pegado al de la oferta: poco recorrido.",
+    "confidence": 0.4
    },
    "earnings_event": null,
    "score_parts": {
     "move": 20.0,
     "rvol": 30.0,
-    "catalyst": 15.0,
+    "catalyst": 9.0,
     "close": 2.7,
     "size": 0.0
    },
@@ -208,8 +208,14 @@
    "market_time": 1798135201,
    "market_date": "2026-12-24",
    "market_state": "POST",
-   "score": 42.5,
+   "score": 57.5,
    "news": [
+    {
+     "title": "AGLT Stock Jumps on $300M Digit 5 Robot Orders",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEVXaGxyQ01Uc2xGWm1LRHNoOGFtQU9IMk5WM1ZudjZWbnpZV0dfQXFxT21aTHZiNlExdjYzWFczV1hMeFlUeV9ya0Rsd0FEZ3VaTzNMcGR5eUdHeVdBbUEwM25CbXlIMm1HYlJlUl94RnpBbUNSTE9NZ283WTNZb2V4TjhjazNEcGpSYg?oc=5",
+     "published": "2026-12-24T17:08:16+00:00"
+    },
     {
      "title": "Top Movers: Agility Robotics Surges 22% in Thin Christmas Eve Trade",
      "source": "Business Upturn",
@@ -227,12 +233,6 @@
      "source": "Benzinga",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONURmV0JXNXhXWDJLTnFwelVfc2NiVkpMVDdzR1RtcjhBazhaNncyV05wblQwOUNKcTNFTmNsdDYwbEZNTmY5VHFZWEpuZGIyYzg0OEVqVm1PRTZPbEJURnN4U2JtcXlhWXlEREN5ZTlMUWYyYzVubXBOUzhOWUVha2xDYWpERm5mQk12VEpZd1F4dlRiaWk1MjUxQUE1SVRCUjctYzhZQQ?oc=5",
      "published": "2026-12-24T17:28:33+00:00"
-    },
-    {
-     "title": "AGLT Stock Jumps on $300M Digit 5 Robot Orders",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEVXaGxyQ01Uc2xGWm1LRHNoOGFtQU9IMk5WM1ZudjZWbnpZV0dfQXFxT21aTHZiNlExdjYzWFczV1hMeFlUeV9ya0Rsd0FEZ3VaTzNMcGR5eUdHeVdBbUEwM25CbXlIMm1HYlJlUl94RnpBbUNSTE9NZ283WTNZb2V4TjhjazNEcGpSYg?oc=5",
-     "published": "2026-12-24T17:08:16+00:00"
     },
     {
      "title": "AGLT Stock Jumps 21% on GXO, AGCO and Digit 5 News",
@@ -261,17 +261,17 @@
    ],
    "reaction_report": null,
    "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
+    "type": "contract",
+    "label": "Contrato / alianza",
+    "quality": 0.6,
+    "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
+    "confidence": 0.2
    },
    "earnings_event": null,
    "score_parts": {
     "move": 16.8,
     "rvol": 10.8,
-    "catalyst": 3.0,
+    "catalyst": 18.0,
     "close": 8.7,
     "size": 3.2
    },

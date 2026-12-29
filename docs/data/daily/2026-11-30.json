@@ -924,7 +924,7 @@
    ],
    "catalyst": {
     "type": "corporate",
-    "label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "label": "Evento corporativo (índice, spin-off, activista, permiso)",
     "quality": 0.5,
     "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
     "confidence": 0.3

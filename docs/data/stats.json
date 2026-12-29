@@ -56,14 +56,14 @@
   },
   "none": {
    "label": "Sin noticia clara",
-   "count": 69,
+   "count": 66,
    "horizons": {
     "1": {
-     "n": 68,
-     "avg": -1.67,
-     "median": -1.65,
-     "win_rate": 41.2,
-     "avg_excess": -1.5
+     "n": 65,
+     "avg": -1.44,
+     "median": -1.09,
+     "win_rate": 43.1,
+     "avg_excess": -1.34
     },
     "5": {
      "n": 57,
@@ -83,14 +83,14 @@
   },
   "takeover": {
    "label": "OPA / la compran",
-   "count": 27,
+   "count": 28,
    "horizons": {
     "1": {
-     "n": 27,
-     "avg": 0.39,
-     "median": 0.2,
-     "win_rate": 59.3,
-     "avg_excess": 0.67
+     "n": 28,
+     "avg": 0.36,
+     "median": 0.17,
+     "win_rate": 57.1,
+     "avg_excess": 0.64
     },
     "5": {
      "n": 27,
@@ -137,14 +137,14 @@
   },
   "sector": {
    "label": "Movimiento sectorial / macro",
-   "count": 14,
+   "count": 16,
    "horizons": {
     "1": {
-     "n": 13,
-     "avg": -2.35,
-     "median": -2.03,
-     "win_rate": 30.8,
-     "avg_excess": -2.04
+     "n": 15,
+     "avg": -1.96,
+     "median": -1.84,
+     "win_rate": 33.3,
+     "avg_excess": -1.74
     },
     "5": {
      "n": 13,
@@ -163,15 +163,15 @@
    }
   },
   "corporate": {
-   "label": "Evento corporativo (spin-off, índice, salida a bolsa)",
-   "count": 10,
+   "label": "Evento corporativo (índice, spin-off, activista, permiso)",
+   "count": 12,
    "horizons": {
     "1": {
-     "n": 10,
-     "avg": -2.15,
-     "median": -2.58,
-     "win_rate": 30.0,
-     "avg_excess": -1.83
+     "n": 12,
+     "avg": -2.58,
+     "median": -2.98,
+     "win_rate": 25.0,
+     "avg_excess": -2.02
     },
     "5": {
      "n": 9,
@@ -191,14 +191,14 @@
   },
   "contract": {
    "label": "Contrato / alianza",
-   "count": 19,
+   "count": 20,
    "horizons": {
     "1": {
-     "n": 19,
-     "avg": 0.29,
-     "median": 2.31,
-     "win_rate": 63.2,
-     "avg_excess": 0.79
+     "n": 20,
+     "avg": -0.28,
+     "median": 1.17,
+     "win_rate": 60.0,
+     "avg_excess": 0.2
     },
     "5": {
      "n": 17,
@@ -245,14 +245,14 @@
   },
   "fda": {
    "label": "Biotech / FDA / ensayo",
-   "count": 39,
+   "count": 38,
    "horizons": {
     "1": {
-     "n": 39,
-     "avg": 0.86,
-     "median": 0.7,
-     "win_rate": 53.8,
-     "avg_excess": 0.38
+     "n": 38,
+     "avg": 0.97,
+     "median": 0.99,
+     "win_rate": 55.3,
+     "avg_excess": 0.49
     },
     "5": {
      "n": 36,
@@ -326,14 +326,14 @@
   },
   "acquisition": {
    "label": "Compra / fusión con otra empresa",
-   "count": 8,
+   "count": 6,
    "horizons": {
     "1": {
-     "n": 8,
-     "avg": 1.02,
-     "median": 0.98,
+     "n": 6,
+     "avg": 0.91,
+     "median": 0.84,
      "win_rate": 50.0,
-     "avg_excess": 1.12
+     "avg_excess": 1.14
     },
     "5": {
      "n": 6,
@@ -635,14 +635,14 @@
  "score_buckets": {
   "high": {
    "label": "Alta (55 o más)",
-   "count": 179,
+   "count": 181,
    "horizons": {
     "1": {
-     "n": 178,
-     "avg": 0.59,
-     "median": 0.22,
-     "win_rate": 54.5,
-     "avg_excess": 0.84
+     "n": 180,
+     "avg": 0.51,
+     "median": 0.18,
+     "win_rate": 53.9,
+     "avg_excess": 0.77
     },
     "5": {
      "n": 177,
@@ -662,14 +662,14 @@
   },
   "mid": {
    "label": "Media (40 a 55)",
-   "count": 135,
+   "count": 133,
    "horizons": {
     "1": {
-     "n": 134,
-     "avg": -0.35,
+     "n": 132,
+     "avg": -0.33,
      "median": -0.29,
-     "win_rate": 46.3,
-     "avg_excess": -0.08
+     "win_rate": 46.2,
+     "avg_excess": -0.01
     },
     "5": {
      "n": 128,
@@ -693,10 +693,10 @@
    "horizons": {
     "1": {
      "n": 126,
-     "avg": -0.93,
-     "median": -0.55,
-     "win_rate": 44.4,
-     "avg_excess": -0.9
+     "avg": -0.86,
+     "median": -0.46,
+     "win_rate": 45.2,
+     "avg_excess": -0.88
     },
     "5": {
      "n": 112,

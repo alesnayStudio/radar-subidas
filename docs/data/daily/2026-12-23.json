@@ -148,11 +148,11 @@
    ],
    "reaction_report": null,
    "catalyst": {
-    "type": "fda",
-    "label": "Biotech / FDA / ensayo",
+    "type": "corporate",
+    "label": "Evento corporativo (índice, spin-off, activista, permiso)",
     "quality": 0.5,
-    "note": "Muy volátil: puede revertir con fuerza.",
-    "confidence": 0.3
+    "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
+    "confidence": 0.6
    },
    "earnings_event": null,
    "score_parts": {
@@ -208,14 +208,8 @@
    "market_time": 1798059600,
    "market_date": "2026-12-23",
    "market_state": "POST",
-   "score": 40.1,
+   "score": 37.1,
    "news": [
-    {
-     "title": "Energy Fuels to buy Australian monazite for the manufacture of magnets",
-     "source": "Charged EVs",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTEJaa1dtR3pIVlQ0ZkRqdDBIOFZBSUxpSS12OUNUd3BWbGU1aGFwUWdTa1ItWU9mNEp2cHJCNkxka2Q5MWtzVnhpeGR0V09VSmZIWW8zQ0ZndE53YzR3YjhVVEd4aFdHMmhBVWJjOEJSMnJFM0dxZm5abWFJLVhWNUtreDlOOU1CYnFtVWp2QWI0WVBVQUpYQTJRc21ZLTNCc3lIamZ3?oc=5",
-     "published": "2026-12-23T19:20:48+00:00"
-    },
     {
      "title": "Why Energy Fuels (UUUU) Stock Is Up Today: China Rare-Earth Export Ban Report",
      "source": "GuruFocus",
@@ -223,16 +217,28 @@
      "published": "2026-12-23T20:52:00+00:00"
     },
     {
-     "title": "Why Energy Fuels Stock Popped on Wednesday",
-     "source": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdVFLQkZBYzd6MHNrdlJOSkpCbmdxRFdHQ3RyN3M1TmZnR3B3bk1aRWs1ckhDZnk5Tml5RmE2N2ZZd0RIQWY3Rjl4LUZQemM4SFVfMy16MTc1SGZ1ekhtdVJRZGtGUE5DT2prdHpNUXR1NHVlRl96V2p6RTVaVXRDRmNicDFsaGN6N3AtT204bDdxN2dvbFJ3WnBBbDNGVGVRWmZ3T2RjTkJzYTJLTGRBc3JTcC04RC1YT01BZ2k3eDVmZVpiX0E?oc=5",
-     "published": "2026-12-23T19:35:57+00:00"
-    },
-    {
      "title": "Energy Fuels Jumps 14% as Beijing Weighs Rare Earth Export Ban and Supply Chain Takes Shape",
      "source": "AD HOC NEWS",
      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQS0MzbVFISGtnenlibVZjVVBQdUtubEdqZGR4bVRvcnNlQklya2otYThGcDlCRkl0QVpsWVBYcV9fTzhyTWJZTGVaV19RbWl5dlZMX3ZUUVJoVjQ0blZNZmVVNlBiSUc0d2FHUWkzYURGdC0tODA3c0lXWkJURzF0NFdET2wyMVJXNnpJa2I3bVRtSU1QM1BZQlpkRHNZVm9EV1Uxc0lOWm9ET3hsSURtSzFzcEprT3h3RzBfbXFfQVpOTGdMYmc4MHBtd0dGUEdTbF8tSEptYjNMdlZzOHc5dTlEMXJGZFRpQ1lfZmVkM1hhdDdOcnJUVTlIR3hsSTA?oc=5",
      "published": "2026-12-23T19:12:51+00:00"
+    },
+    {
+     "title": "Energy Fuels (UUUU) Jumps on China Rare-Earth Export Ban Report",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTllWRWp3TzFaS21vTWQwZFN4VGZINEpJZDRQY0VqekdqbGZ1VWFWQi1lTFFEdFdHSEFrYXBQbGFKeF9Id2J6QUVuMTIzay02aG5lSnVpQ2JTdkREMzFlYk9TalM0TGpFSXVPdTdfbmdMejNjVTZ1bmhDS3ZnYXRydW1adXN5SXdXYjhyVmV4MTVvNWxDbmhiVUZrVTNUeGNW?oc=5",
+     "published": "2026-12-23T16:07:03+00:00"
+    },
+    {
+     "title": "Energy Fuels to buy Australian monazite for the manufacture of magnets",
+     "source": "Charged EVs",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTEJaa1dtR3pIVlQ0ZkRqdDBIOFZBSUxpSS12OUNUd3BWbGU1aGFwUWdTa1ItWU9mNEp2cHJCNkxka2Q5MWtzVnhpeGR0V09VSmZIWW8zQ0ZndE53YzR3YjhVVEd4aFdHMmhBVWJjOEJSMnJFM0dxZm5abWFJLVhWNUtreDlOOU1CYnFtVWp2QWI0WVBVQUpYQTJRc21ZLTNCc3lIamZ3?oc=5",
+     "published": "2026-12-23T19:20:48+00:00"
+    },
+    {
+     "title": "Why Energy Fuels Stock Popped on Wednesday",
+     "source": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdVFLQkZBYzd6MHNrdlJOSkpCbmdxRFdHQ3RyN3M1TmZnR3B3bk1aRWs1ckhDZnk5Tml5RmE2N2ZZd0RIQWY3Rjl4LUZQemM4SFVfMy16MTc1SGZ1ekhtdVJRZGtGUE5DT2prdHpNUXR1NHVlRl96V2p6RTVaVXRDRmNicDFsaGN6N3AtT204bDdxN2dvbFJ3WnBBbDNGVGVRWmZ3T2RjTkJzYTJLTGRBc3JTcC04RC1YT01BZ2k3eDVmZVpiX0E?oc=5",
+     "published": "2026-12-23T19:35:57+00:00"
     },
     {
      "title": "Convert Energy Fuels Inc. xStock to Euro (UUUUX to EUR)",
@@ -247,12 +253,6 @@
      "published": "2026-12-23T16:33:28+00:00"
     },
     {
-     "title": "Energy Fuels (UUUU) Jumps on China Rare-Earth Export Ban Report",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTllWRWp3TzFaS21vTWQwZFN4VGZINEpJZDRQY0VqekdqbGZ1VWFWQi1lTFFEdFdHSEFrYXBQbGFKeF9Id2J6QUVuMTIzay02aG5lSnVpQ2JTdkREMzFlYk9TalM0TGpFSXVPdTdfbmdMejNjVTZ1bmhDS3ZnYXRydW1adXN5SXdXYjhyVmV4MTVvNWxDbmhiVUZrVTNUeGNW?oc=5",
-     "published": "2026-12-23T16:07:03+00:00"
-    },
-    {
      "title": "Energy Fuels adds over 7% amid report of China weighing wider rare-earth curbs (UUUU)",
      "source": "Seeking Alpha",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNlpKVU1BX2J5WWhVMm1oT2FMUkxQUTlja3FTeXk4NDhBdnh5SGR5ajNRa1VIemlMaHBBNDVqOHEtS1U5U09jY0ZqaV9YdWd4ZngzLTNZbjVPemhtcUxCUGtubGZCNGVPOXFleGJkRHJON3lSa25wQzE5MkZTRWIwWTN1VjBscVh6UzE4MGNyN0dTeDR6NGUyaUM0THBQdkJXdUExVF9HN1V2REc4cnI3WExFUjJYQQ?oc=5",
@@ -261,17 +261,17 @@
    ],
    "reaction_report": null,
    "catalyst": {
-    "type": "acquisition",
-    "label": "Compra / fusión con otra empresa",
-    "quality": 0.5,
-    "note": "El mercado premia la operación; vigila cómo se financia y si la aprueban reguladores.",
-    "confidence": 0.3
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.42
    },
    "earnings_event": null,
    "score_parts": {
     "move": 1.5,
     "rvol": 19.9,
-    "catalyst": 15.0,
+    "catalyst": 12.0,
     "close": 2.5,
     "size": 1.2
    },

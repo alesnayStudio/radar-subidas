@@ -307,7 +307,7 @@
     "label": "OPA / la compran",
     "quality": 0.3,
     "note": "Si la compran, el precio se queda pegado al de la oferta: poco recorrido.",
-    "confidence": 0.6
+    "confidence": 0.9
    },
    "score_parts": {
     "move": 2.8,
@@ -621,7 +621,7 @@
    ],
    "catalyst": {
     "type": "corporate",
-    "label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "label": "Evento corporativo (índice, spin-off, activista, permiso)",
     "quality": 0.5,
     "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
     "confidence": 0.6

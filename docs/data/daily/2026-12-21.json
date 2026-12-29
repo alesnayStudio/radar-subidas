@@ -603,7 +603,7 @@
    "reaction_report": null,
    "catalyst": {
     "type": "corporate",
-    "label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "label": "Evento corporativo (índice, spin-off, activista, permiso)",
     "quality": 0.5,
     "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
     "confidence": 0.6
@@ -834,7 +834,7 @@
     "label": "Contrato / alianza",
     "quality": 0.6,
     "note": "Valora el tamaño del contrato frente a los ingresos de la empresa.",
-    "confidence": 0.7
+    "confidence": 0.9
    },
    "earnings_event": null,
    "score_parts": {

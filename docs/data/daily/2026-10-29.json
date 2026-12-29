@@ -890,16 +890,16 @@
      "published": "2026-10-29T20:53:06+00:00"
     },
     {
-     "title": "ADT Stock: The Home Alarm Company Is Selling for Less Than Its 2018 Listing Price",
-     "source": "Stock Titan",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS2JDaHJhQmJyV2ZhUl9XZ2hOd1RXVjRXUHIzNTh4N19rZDNIOW50MldselRpeUNuTjR5T0gwU3lXRHBWYWlqZVBiSjcxLTF5M1pGV2pMWUw0S1VKMVA1VFdwZlA3NThFZ2VqeVltLTM2UGQyRHhmdVR6U1g0OEt2VXEwVzVCb2xKYTVMdA?oc=5",
-     "published": "2026-10-29T22:40:03+00:00"
-    },
-    {
      "title": "ADT agrees to $7.6 billion buyout; more offers possible",
      "source": "TheStreet",
      "link": "https://finance.yahoo.com/markets/stocks/articles/adt-agrees-7-6-billion-212946818.html",
      "published": "2026-10-29T21:29:46+00:00"
+    },
+    {
+     "title": "ADT Stock: The Home Alarm Company Is Selling for Less Than Its 2018 Listing Price",
+     "source": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS2JDaHJhQmJyV2ZhUl9XZ2hOd1RXVjRXUHIzNTh4N19rZDNIOW50MldselRpeUNuTjR5T0gwU3lXRHBWYWlqZVBiSjcxLTF5M1pGV2pMWUw0S1VKMVA1VFdwZlA3NThFZ2VqeVltLTM2UGQyRHhmdVR6U1g0OEt2VXEwVzVCb2xKYTVMdA?oc=5",
+     "published": "2026-10-29T22:40:03+00:00"
     },
     {
      "title": "Stock Market Today, Oct. 29: ADT Surges 33% on $10 Per Share All-Cash Acquisition Deal",
@@ -919,7 +919,7 @@
     "label": "OPA / la compran",
     "quality": 0.3,
     "note": "Si la compran, el precio se queda pegado al de la oferta: poco recorrido.",
-    "confidence": 0.8
+    "confidence": 1.0
    },
    "earnings_event": {
     "timing": "upcoming",

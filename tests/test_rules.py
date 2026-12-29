@@ -143,6 +143,18 @@ class Catalysts(unittest.TestCase):
         self.assertNotEqual(kind("RIVN", "Rivian Automotive, Inc.", [  # compara dos empresas, no es un analista
             "Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why"], day="2026-12-21"), "analyst")
 
+    def test_audit_29dec_headlines(self):
+        for sym, name, title, day, want in (
+            ("SA", "Seabridge Gold Inc.", "Seabridge Gold jumps 12% as British Columbia restores key mining approval", "2026-12-23", "corporate"),
+            ("FLO", "Flowers Foods, Inc.", "Activist Investor Hestia Urges Board Changes at Flowers Foods", "2026-12-22", "corporate"),
+            ("XIFR", "XPLR Infrastructure, LP", "XPLR Infrastructure agrees to $11 cash buyout", "2026-12-24", "takeover"),
+            ("UUUU", "Energy Fuels Inc.", "Why Energy Fuels (UUUU) Stock Is Up Today: China Rare-Earth Export Ban Report", "2026-12-23", "sector"),
+            ("AGLT", "Agility Robotics, Inc.", "AGLT Stock Jumps on $300M Digit 5 Robot Orders", "2026-12-24", "contract"),
+            ("MLYS", "Mineralys Therapeutics, Inc.", "Mineralys Therapeutics wins FDA approval for blood pressure pill Lohypto", "2026-12-21", "fda"),
+        ):
+            with self.subTest(sym):
+                self.assertEqual(kind(sym, name, [title, title], day=day), want)
+
     def test_reaction_session_is_earnings(self):  # ORCL 15-dic: resultados del 14 tras el cierre
         r = {"symbol": "ORCL", "news": [{"title": "Head In The Cloud, As Everything Else Contracts For Oracle (NYSE:ORCL)"}],
              "earnings_ts": None, "market_date": "2026-12-15", "reaction_report": "2026-12-14T16:00:00-05:00"}

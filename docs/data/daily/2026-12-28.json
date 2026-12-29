@@ -146,7 +146,7 @@
     "label": "Movimiento sectorial / macro",
     "quality": 0.4,
     "note": "Sube con su sector; depende del contexto general.",
-    "confidence": 0.3
+    "confidence": 0.54
    },
    "earnings_event": null,
    "score_parts": {
@@ -258,7 +258,7 @@
     "change_since_pct": 23.57,
     "from_peak_pct": 0.0,
     "sessions_since": 3,
-    "last_rvol": 4.24,
+    "last_rvol": 4.3,
     "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
@@ -272,7 +272,20 @@
     "from_peak_pct": 0.0,
     "sessions_since": 10,
     "last_rvol": 0.42,
-    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "catalyst_label": "Evento corporativo (índice, spin-off, activista, permiso)",
+    "appearances": 1
+   },
+   {
+    "symbol": "SKYD",
+    "name": "Skydance Corporation",
+    "picked_on": "2026-12-14",
+    "picked_price": 7.7,
+    "price": 8.92,
+    "change_since_pct": 15.91,
+    "from_peak_pct": 0.0,
+    "sessions_since": 9,
+    "last_rvol": 0.5,
+    "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
    {
@@ -310,21 +323,8 @@
     "change_since_pct": 15.41,
     "from_peak_pct": 0.0,
     "sessions_since": 10,
-    "last_rvol": 0.43,
-    "catalyst_label": "Mejora de analista",
-    "appearances": 1
-   },
-   {
-    "symbol": "SKYD",
-    "name": "Skydance Corporation",
-    "picked_on": "2026-12-14",
-    "picked_price": 7.74,
-    "price": 8.92,
-    "change_since_pct": 15.25,
-    "from_peak_pct": 0.0,
-    "sessions_since": 9,
     "last_rvol": 0.47,
-    "catalyst_label": "Sin noticia clara",
+    "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
    {
@@ -363,7 +363,7 @@
     "from_peak_pct": 0.0,
     "sessions_since": 2,
     "last_rvol": 1.81,
-    "catalyst_label": "Compra / fusión con otra empresa",
+    "catalyst_label": "Movimiento sectorial / macro",
     "appearances": 1
    },
    {
@@ -375,7 +375,7 @@
     "change_since_pct": 8.67,
     "from_peak_pct": -2.7,
     "sessions_since": 8,
-    "last_rvol": 0.41,
+    "last_rvol": 0.42,
     "catalyst_label": "Resultados trimestrales",
     "appearances": 1
    },
@@ -401,7 +401,7 @@
     "change_since_pct": 8.39,
     "from_peak_pct": 0.0,
     "sessions_since": 6,
-    "last_rvol": 0.52,
+    "last_rvol": 0.55,
     "catalyst_label": "Resultados trimestrales",
     "appearances": 1
    },
@@ -466,7 +466,7 @@
     "change_since_pct": 4.77,
     "from_peak_pct": -0.39,
     "sessions_since": 5,
-    "last_rvol": 0.62,
+    "last_rvol": 0.66,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -475,12 +475,12 @@
     "name": "Trimble Inc.",
     "picked_on": "2026-12-16",
     "picked_price": 55.48,
-    "price": 57.76,
-    "change_since_pct": 4.12,
-    "from_peak_pct": -0.9,
+    "price": 57.77,
+    "change_since_pct": 4.13,
+    "from_peak_pct": -0.89,
     "sessions_since": 7,
-    "last_rvol": 0.51,
-    "catalyst_label": "Evento corporativo (spin-off, índice, salida a bolsa)",
+    "last_rvol": 0.53,
+    "catalyst_label": "Evento corporativo (índice, spin-off, activista, permiso)",
     "appearances": 1
    },
    {
@@ -518,7 +518,7 @@
     "change_since_pct": 3.31,
     "from_peak_pct": -0.91,
     "sessions_since": 10,
-    "last_rvol": 0.4,
+    "last_rvol": 0.41,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -531,8 +531,8 @@
     "change_since_pct": 3.09,
     "from_peak_pct": 0.0,
     "sessions_since": 3,
-    "last_rvol": 2.72,
-    "catalyst_label": "Sin noticia clara",
+    "last_rvol": 2.75,
+    "catalyst_label": "Movimiento sectorial / macro",
     "appearances": 1
    },
    {
@@ -583,7 +583,7 @@
     "change_since_pct": 2.77,
     "from_peak_pct": 0.0,
     "sessions_since": 5,
-    "last_rvol": 0.46,
+    "last_rvol": 0.48,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -635,7 +635,7 @@
     "change_since_pct": 1.63,
     "from_peak_pct": 0.0,
     "sessions_since": 2,
-    "last_rvol": 1.09,
+    "last_rvol": 1.12,
     "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
@@ -661,7 +661,7 @@
     "change_since_pct": 0.51,
     "from_peak_pct": 0.0,
     "sessions_since": 4,
-    "last_rvol": 0.63,
+    "last_rvol": 0.64,
     "catalyst_label": "Mejora de analista",
     "appearances": 2
    },

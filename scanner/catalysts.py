@@ -30,7 +30,7 @@ CATALYSTS = {
         "note": "Muy volátil: puede revertir con fuerza.",
     },
     "corporate": {
-        "label": "Evento corporativo (spin-off, índice, salida a bolsa)", "quality": 0.5,
+        "label": "Evento corporativo (índice, spin-off, activista, permiso)", "quality": 0.5,
         "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
     },
     "sector": {
@@ -68,7 +68,9 @@ PATTERNS = {
                 r"|(takeover|acquisition|buyout|merger|sale) talks|(takeover|buyout) (interest|approach|proposal)"
                 r"|(weigh|explor|consider)\w* .{0,25}(buyout|takeover|take-private|sale of)|take-private bid|buyout offer"
                 # "AstraZeneca made $10 billion offer for Rhythm", "Second Bidder Interest"
-                r"|\b(offer|bid|proposal) (for|to buy)\b|(second|rival|another|new) (bidder|suitor|offer)|bidder interest|bidding war",
+                r"|\b(offer|bid|proposal) (for|to buy)\b|(second|rival|another|new) (bidder|suitor|offer)|bidder interest|bidding war"
+                # XIFR 24-dic: "XPLR Infrastructure agrees to $11 cash buyout"
+                r"|agree\w* to .{0,30}\bbuyout\b|\b(all-)?cash\b.{0,25}\bbuyout\b",
     # Ella compra a otra o se fusiona
     "acquisition": r"\bacquires?\b|\bto acquire\b|acquisition of|\bmerger\b|\bmerge\b|\bto buy\b|\bbuys\b",
     "capital": r"refinanc|credit (facilit|agreement)|amend\w* .{0,20}credit|term loan|\bbuyback\b|repurchase|special dividend|debt (deal|reduction|paydown)",
@@ -80,11 +82,17 @@ PATTERNS = {
                r"|\b(morgan stanley|goldman|jpmorgan|j\.?p\.? ?morgan|bank of america|bofa|citi(group)?|ubs|barclays|wells fargo|jefferies|bernstein|deutsche bank|evercore|piper sandler|raymond james|mizuho|btig|needham|wedbush|oppenheimer|cantor|truist|stifel|hsbc|kepler)\b.{0,40}\b(call|says|sees|names|picks|bullish|upgrade)",
     "contract": r"contract|partnership|partners with|(?<!credit )agreement(?! to sell)|collaborat|awarded|\border\b|deal with|selected (by|as)"
                 # "AT&T, Verizon and T-Mobile Pick Satellite Partner", "AST SpaceMobile Lands AT&T/T-Mobile/Verizon D2D Deal"
-                r"|\bpick(s|ed)?\b.{0,40}\bpartner\b|\b(lands?|inks?|signs?|secures?|wins?)\b.{0,40}\bdeal\b",
+                r"|\bpick(s|ed)?\b.{0,40}\bpartner\b|\b(lands?|inks?|signs?|secures?|wins?)\b.{0,40}\bdeal\b"
+                # "AGLT Stock Jumps on $300M Digit 5 Robot Orders", "Humanoid Robot Orders Top $300 Million"
+                r"|\$[\d.,]+\s?([mb]|million|billion|bn)\b.{0,25}\borders\b|\borders (top|exceed|surpass)\w* \$",
     "corporate": r"spin-?off|completes? (the )?separation|separation from|begins (trading|operations) as|\bipo\b|trading debut|debut|added to (the )?(s&p|nasdaq|russell)|join(s|ing)? (the )?(s&p|nasdaq-100|russell)|index (inclusion|addition)"
                  r"|(smallcap 600|midcap 400|s&p 500|nasdaq-100) (addition|entry|inclusion|debut)"
-                 r"|\b(to sell|sells|selling|sale of)\b.{0,60}\b(segment|division|business|unit)\b",
-    "sector": r"sector|(ai|tech|chip|memory|hardware|semiconductor|neocloud|crypto|bank|energy|solar)\w*\s+(\w+\s+)?(rally|rebound|trade|selloff)\b|(market|broad|broader) rally|(lifts?|sparks?|ignites?|boosts?)\s+(\w+\s+){0,2}(stocks|shares|trade|rally)\b|stocks (are )?(rall|surg|jump|soar|ris)\w*|peers|industry|rate cut|tariff|\bfed\b|broader|\brival\b|next (takeover )?target|sympathy",
+                 r"|\b(to sell|sells|selling|sale of)\b.{0,60}\b(segment|division|business|unit)\b"
+                 # FLO 22-dic: "Activist Investor Hestia Urges Board Changes"; SA 23-dic: "British Columbia restores key mining approval"
+                 r"|\bactivist\b|\b(mining|mine|permit|project)\b.{0,20}\b(approval|approved|certificate)\b",
+    "sector": r"sector|(ai|tech|chip|memory|hardware|semiconductor|neocloud|crypto|bank|energy|solar)\w*\s+(\w+\s+)?(rally|rebound|trade|selloff)\b|(market|broad|broader) rally|(lifts?|sparks?|ignites?|boosts?)\s+(\w+\s+){0,2}(stocks|shares|trade|rally)\b|stocks (are )?(rall|surg|jump|soar|ris)\w*|peers|industry|rate cut|tariff|\bfed\b|broader|\brival\b|next (takeover )?target|sympathy"
+              # USAR, MP, UUUU 22/28-dic: tierras raras por las restricciones de China
+              r"|rare[- ]earths? (stocks|shares)|export (ban|curbs?|restrictions?|controls?)",
 }
 
 # Frases de "clickbait" que contienen "buy" pero no hablan de ninguna compra de empresa
@@ -95,7 +103,11 @@ _BUY_NOISE = re.compile(
     r"too late to buy|should you buy|(time|stocks?|reasons?|ways) to buy|buy (now|today|the dip)|"
     r"\ba buy\b|worth buying|buy or sell|buy rating|strong buy", re.I)
 # "Options Spot-On: ... Contracts Were Traded, With ... Open Interest" habla de opciones, no de un contrato
-_CONTRACT_NOISE = re.compile(r"\boptions?\b|contracts? (were )?traded|open interest", re.I)
+_CONTRACT_NOISE = re.compile(r"\boptions?\b|contracts? (were )?traded|open interest|weekly recap", re.I)
+# "approval" sin nada médico: SA 23-dic (permiso de una mina) salía como biotech
+_FDA_NOISE = re.compile(r"\b(mine|mining|permits?|merger|shareholders?|stockholders?|zoning|pipeline project)\b", re.I)
+# Comprar materia prima no es comprar una empresa: "Energy Fuels to buy Australian monazite"
+_GOODS_BUY = re.compile(r"\b(to buy|buys?|acquires?)\b.{0,30}\b(monazite|ore|concentrate|uranium|lithium|crude|feedstock)\b", re.I)
 # Directivos o fondos que compran acciones ("President Buys $1.2 Million in Company Stock", "Cathie Wood Buys $24.7M")
 # ... y también "Stephen A. Arnette Acquires 40,677 RSUs at Amentum" (AMTM 24-nov: acciones de un directivo)
 _INSIDER_BUY = re.compile(r"\b(buys?|bought|purchases?d?|acquires?|acquired)\b.{0,45}\b(shares|stock|rsus?|stock options)\b|cathie wood|\binsider\b", re.I)
@@ -157,6 +169,10 @@ def classify(headlines: list[dict], earnings_ts: int | None, market_date: str | 
             if k == "analyst" and _ANALYST_NOISE.search(title) and not _ANALYST_CHANGE.search(title):
                 continue
             if k == "contract" and _CONTRACT_NOISE.search(title):
+                continue
+            if k == "fda" and _FDA_NOISE.search(title) and not re.search(r"\bfda\b|drug|trial|clinical", title, re.I):
+                continue
+            if k == "acquisition" and _GOODS_BUY.search(title):
                 continue
             if k == "acquisition":
                 if _INSIDER_BUY.search(deal_title):
