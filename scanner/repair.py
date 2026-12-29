@@ -12,7 +12,7 @@ from datetime import date, datetime, timedelta, timezone
 
 import yfinance as yf
 
-from . import config, history
+from . import config, extras, history
 
 
 def repair(day_str: str) -> None:
@@ -22,12 +22,13 @@ def repair(day_str: str) -> None:
         print(f"{day_str} no es provisional ({day.get('market_state')}): nada que arreglar.")
         return
     d = date.fromisoformat(day_str)
-    syms = [r["symbol"] for r in day["top"]]
+    rows = day["top"] + day.get("extras", [])
+    syms = [r["symbol"] for r in rows]
     df = yf.download(syms, start=(d - timedelta(days=10)).isoformat(), end=(d + timedelta(days=1)).isoformat(),
                      auto_adjust=False, progress=False, multi_level_index=True)
     df.index = df.index.date
     fixed = {}
-    for r in day["top"]:
+    for r in rows:
         s = r["symbol"]
         try:
             o, h, l, c, v = (float(df[k][s].loc[d]) for k in ("Open", "High", "Low", "Close", "Volume"))
@@ -52,14 +53,16 @@ def repair(day_str: str) -> None:
     if json.loads(latest.read_text(encoding="utf-8")).get("date") == day_str:
         latest.write_text(json.dumps(day, indent=1, ensure_ascii=False), encoding="utf-8")
 
-    h = history.load()
-    for p in h:
+    h, ex = history.load(), extras.load()
+    for p in h + ex:
         r = fixed.get(p["symbol"]) if p["date"] == day_str else None
         if r:
             p.update(price=r["price"], change_pct=r["change_pct"], rvol=r["rvol"],
                      close_strength=r["close_strength"], day_gap=r["gap_pct"])
     history.save(h)
-    print(f"{day_str}: {len(fixed)} de {len(day['top'])} acciones corregidas. Ahora: python -m scanner.reclassify")
+    if ex:
+        extras.save(ex)
+    print(f"{day_str}: {len(fixed)} de {len(rows)} acciones corregidas. Ahora: python -m scanner.reclassify")
 
 
 if __name__ == "__main__":

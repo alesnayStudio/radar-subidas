@@ -9,7 +9,7 @@ import json
 import sys
 from datetime import date
 
-from . import ath, catalysts, config, fundamentals, history, news, paths, scoring
+from . import ath, catalysts, config, extras, fundamentals, history, news, paths, scoring
 
 
 def main():
@@ -20,11 +20,12 @@ def main():
         day = json.loads(f.read_text(encoding="utf-8"))
         if not day.get("market"):
             day["market"] = history.market_context(date.fromisoformat(day["date"]))
-        if any((r.get("ath") or {}).get("basis") != "splits" for r in day["top"]):  # falta o es de una versión anterior
-            aths = ath.ath_info(day["top"], day["date"])
-            for r in day["top"]:
+        rows = day["top"] + day.get("extras", [])  # extras: las de fuera del Top (desde el 29-dic)
+        if any((r.get("ath") or {}).get("basis") != "splits" for r in rows):  # falta o es de una versión anterior
+            aths = ath.ath_info(rows, day["date"])
+            for r in rows:
                 r["ath"] = aths.get(r["symbol"])
-        for r in day["top"]:
+        for r in rows:
             # Nota de calidad: si falta se descarga la ficha; si la ficha guardada se corrigió, se actualiza
             # (sin descargar de nuevo las demás, para no cambiar la nota de días pasados con cuentas nuevas)
             saved = fundamentals.cached(r["symbol"])
@@ -42,8 +43,8 @@ def main():
                 print(f"  {day['date']} {r['symbol']:6} {old} -> {r['catalyst']['type']}")
         f.write_text(json.dumps(day, indent=1, ensure_ascii=False), encoding="utf-8")
 
-    h = history.load()
-    for p in h:
+    h, ex = history.load(), extras.load()
+    for p in h + ex:
         r = labels.get((p["date"], p["symbol"]))
         if r:
             p.update(catalyst=r["catalyst"]["type"], catalyst_label=r["catalyst"]["label"], score=r["score"],
@@ -57,7 +58,10 @@ def main():
     h = history.update_returns(h, date.fromisoformat(last))
     history.save(h)
     history.compute_stats(h)
-    paths.update(h, date.fromisoformat(last))
+    if ex:
+        ex = history.update_returns(ex, date.fromisoformat(last))
+        extras.save(ex)
+    paths.update(h + ex, date.fromisoformat(last))
 
     # Rehace "Aguantan la subida" del último día (por si se calculó con la última vela incompleta)
     latest = json.loads(files[-1].read_text(encoding="utf-8"))

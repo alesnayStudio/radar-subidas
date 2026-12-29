@@ -41,11 +41,11 @@ def _avg_money(r: dict) -> float | None:
 
 
 def add_picks(history: list[dict], scan_date: str, top: list[dict], market: dict | None = None,
-              thermo: dict | None = None) -> list[dict]:
+              thermo: dict | None = None, first_rank: int = 1) -> list[dict]:
     """Añade el top del día. Si ya había un escaneo de esa fecha se reemplaza (re-ejecuciones)."""
     spy = ((market or {}).get("SPY") or {}).get("change_pct")
     history = [p for p in history if p["date"] != scan_date]
-    for i, r in enumerate(top, 1):
+    for i, r in enumerate(top, first_rank):
         history.append({
             "date": scan_date, "symbol": r["symbol"], "name": r["name"], "rank": i,
             "score": r["score"], "price": r["price"], "change_pct": r["change_pct"], "rvol": r["rvol"],

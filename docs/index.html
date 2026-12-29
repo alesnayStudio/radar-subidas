@@ -6,7 +6,7 @@
   <title>Radar de Subidas</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2316a34a'/><path d='M7 22l7-7 4 4 7-8' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
-  <link rel="stylesheet" href="style.css?v=2026-12-20b">
+  <link rel="stylesheet" href="style.css?v=2026-12-29a">
 </head>
 <body>
   <header class="top">
@@ -37,6 +37,10 @@
     <section id="tab-today" class="tab-panel">
       <div id="summary" class="summary"></div>
       <div id="cards" class="cards"></div>
+
+      <h2 class="section-title" id="extras-title">📋 Fuera del Top <small class="dim">(solo papel)</small></h2>
+      <p class="hint" id="extras-hint"></p>
+      <div id="extra-cards" class="cards"></div>
 
       <h2 class="section-title">Aguantan la subida</h2>
       <p class="hint" id="holders-hint"></p>
@@ -217,6 +221,7 @@
       <ul>
         <li><b>🔍 Explorador:</b> separa los resultados por cada característica (catalizador, volumen, cierre del día, hueco de apertura, mercado…) para ver qué tienen en común las ganadoras. El botón «Aplicar» añade ese grupo como filtro.</li>
         <li><b>⭐ Reglas guardadas (hasta 3):</b> cada una con su nombre y su <b>prueba con datos nuevos</b> (solo selecciones posteriores al día en que la guardaste). En el Top del día cada tarjeta indica qué reglas cumple, con su plan.</li>
+        <li><b>📋 Fuera del Top:</b> los días fuertes pasan los filtros muchas más de 10 acciones. Las que quedan fuera del Top 10 pero son de resultados, cerraron fuerte (≥ 80 %) y subieron menos de un 25 % se guardan aparte, y debajo del Top ves las que cumplen tus reglas. Son <b>solo para papel</b>: no cuentan en las estadísticas ni en el semáforo, y su resultado sale separado en el Laboratorio para comprobar si rinden igual.</li>
         <li><b>📆 Día a día:</b> por cada sesión, las acciones que cumplían la regla y cómo van, incluidas las que siguen en curso. Usa «Desde / Hasta el día» para mirar solo un periodo.</li>
         <li><b>🩹 ¿Se recuperan las que caen?:</b> de las que cayeron un X% (como si no hubiera stop), cuántas acabaron en positivo. Sirve para decidir si el stop te protege o te saca antes de tiempo.</li>
         <li><b>💰 Tamaño de cada operación:</b> cantidad fija (sin compuesto), % de la cartera (interés compuesto) o <b>según riesgo</b>: decides cuánto aceptas perder si salta el stop y el tamaño sale solo. La proyección a 3, 6 y 12 meses es orientativa, con escenario malo, medio y bueno.</li>
@@ -234,9 +239,9 @@
     <span>Uso personal · No es asesoramiento financiero</span>
   </footer>
 
-  <script src="app.js?v=2026-12-20b"></script>
-  <script src="lab-engine.js?v=2026-12-20b"></script>
-  <script src="lab.js?v=2026-12-20b"></script>
-  <script src="fund.js?v=2026-12-20b"></script>
+  <script src="app.js?v=2026-12-29a"></script>
+  <script src="lab-engine.js?v=2026-12-29a"></script>
+  <script src="lab.js?v=2026-12-29a"></script>
+  <script src="fund.js?v=2026-12-29a"></script>
 </body>
 </html>

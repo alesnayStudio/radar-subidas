@@ -188,6 +188,7 @@ function renderSummary(d) {
     <span class="pill">Última sesión cerrada: <b>${esc(fmtDate(d.date))}</b></span>
     ${isLatest && !provisional ? `<span class="pill" title="El escaneo se lanza tras el cierre de Wall Street (22:00 h en España) y se reintenta varias veces por si GitHub lo retrasa; siempre antes de la apertura siguiente">Próxima: <b>${esc(fmtDate(nextSession(d.date)))}</b>, de madrugada (como tarde ≈ 12:30 h)</span>` : ""}
     ${typeof labTodaySummary === "function" ? labTodaySummary(d) : ""}
+    ${extrasPill(d)}
     ${thermoPill(d.sentiment)}
     ${marketPill(d.market)}
     <span class="pill"><b>${d.universe.raw_gainers}</b> suben &gt;${f.min_change_pct}% · <b>${d.universe.passed_filters}</b> pasan filtros</span>
@@ -270,6 +271,10 @@ document.addEventListener("click", (e) => {
     e.target.textContent = box.hidden ? "ver detalle" : "ocultar";
     return;
   }
+  if (e.target.classList.contains("extras-btn")) {
+    $("#extras-title").scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
+  }
   if (e.target.classList.contains("rule-only-btn")) {
     const cls = `only-s${e.target.dataset.slot}`, cards = $("#cards");
     const on = !cards.classList.contains(cls);
@@ -310,7 +315,31 @@ function renderHolders(h) {
 
 let CURRENT_DAY = null;  // día mostrado (lo usa el plan de la regla guardada)
 
-function card(r, i) {
+// Resultados con cierre fuerte que no cupieron en el Top 10 (scanner/extras.py, desde el 29-dic).
+// Solo se enseñan las que cumplen alguna regla guardada; sin reglas guardadas, todas.
+const EXTRA_RANK = 10;  // la primera de fuera es la n.º 11: así los filtros por puesto también valen
+function matchingExtras(d) {
+  const list = (d.extras || []).map((r, k) => ({ r, i: EXTRA_RANK + k }));
+  const hasRules = typeof labSlots === "function" && labSlots().some(Boolean);
+  return hasRules ? list.filter(({ r, i }) => labTodaySlots(r, i, d).length) : list;
+}
+
+function renderExtras(d) {
+  const shown = matchingExtras(d), total = (d.extras || []).length;
+  $("#extras-hint").textContent = !d.extras
+    ? "En esta sesión todavía no se guardaban las acciones de fuera del Top (se guardan desde finales de diciembre de 2026)."
+    : !total ? "Ninguna acción de resultados con cierre fuerte se quedó fuera del Top en esta sesión."
+    : !shown.length ? `${total} de resultados con cierre fuerte ${total === 1 ? "se quedó" : "se quedaron"} fuera del Top, pero ninguna cumple tus reglas.`
+    : "Pasan los filtros y cumplen tus reglas, pero no cupieron en el Top 10. Apúntalas en papel, sin abrirlas: estamos comprobando si rinden igual que las del Top.";
+  $("#extra-cards").innerHTML = shown.map(({ r, i }) => card(r, i, true)).join("");
+}
+
+function extrasPill(d) {
+  const n = matchingExtras(d).length;
+  return n ? `<span class="pill" title="Acciones que cumplen tus reglas pero no cupieron en el Top 10. Están debajo del Top, solo para apuntar en papel">📋 Fuera del Top: <b>${n}</b> (solo papel) <button type="button" class="extras-btn">ver</button></span>` : "";
+}
+
+function card(r, i, extra = false) {
   const plan = typeof labTodayPlan === "function" ? labTodayPlan(r, i, CURRENT_DAY) : "";  // lab.js
   const slotCls = typeof labTodaySlots === "function" ? labTodaySlots(r, i, CURRENT_DAY).map((k) => ` rule-s${k}`).join("") : "";
   const c = r.catalyst;
@@ -327,7 +356,7 @@ function card(r, i) {
   const metric = (k, v, cls = "") => `<div class="metric"><span class="k">${k}</span><span class="v num ${cls}">${v}</span></div>`;
 
   return `
-  <article class="card${plan ? " has-rule" : ""}${slotCls}">
+  <article class="card${plan ? " has-rule" : ""}${extra ? " is-extra" : ""}${slotCls}">
     <div class="card-head">
       <div style="min-width:0">
         <div class="ticker"><span class="rank">${i + 1}</span><button type="button" class="symbol sym-link" data-fund="${esc(r.symbol)}" title="Ver ficha financiera">${esc(r.symbol)}</button>${typeof qualityBadge === "function" ? qualityBadge(r.quality, true) : ""}${athBadge(r.ath)}${repeatBadge(r.appearance)}</div>
@@ -346,6 +375,7 @@ function card(r, i) {
     ${earningsWarning(r.earnings_event)}
     ${gapWarning(r)}
     ${noNewsWarning(r)}
+    ${extra ? `<div class="paper-box">📝 <b>Solo papel.</b> Quedó fuera del Top 10: apúntala, pero no la operes todavía.</div>` : ""}
     ${plan}
 
     ${scoreBar(r)}
@@ -377,6 +407,7 @@ async function loadDay(date) {
   $("#cards").innerHTML = d.top.length
     ? d.top.map((r, i) => card(r, i)).join("")
     : `<p class="empty">Ninguna acción cumplió todos los filtros en esta sesión.</p>`;
+  renderExtras(d);
   renderHolders(d.holding_up);
   fillHelp(d);
   return d;

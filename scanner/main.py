@@ -11,7 +11,7 @@ import sys
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 
-from . import ath, catalysts, config, fundamentals, history, news, paths, scoring, screener, sentiment
+from . import ath, catalysts, config, extras, fundamentals, history, news, paths, scoring, screener, sentiment
 
 
 def write_json(path, data):
@@ -24,6 +24,18 @@ def update_dates_index(scan_date: str):
     dates = set(json.loads(path.read_text(encoding="utf-8"))) if path.exists() else set()
     dates.add(scan_date)
     write_json(path, sorted(dates, reverse=True))
+
+
+def analyze(r: dict) -> None:
+    """Noticias, catalizador y puntuación definitiva de una candidata (modifica r)."""
+    r["news"] = news.get_news(r["symbol"], r["name"])
+    r["catalyst"] = catalysts.classify_full(r, news.company_names(r["symbol"], r["name"]))
+    r["news"] = catalysts.key_headlines_first(r["news"], r["catalyst"]["type"])
+    timing, at = catalysts.earnings_timing(r["earnings_ts"], r["market_date"])
+    r["earnings_event"] = {"timing": timing, "at": at} if timing else None
+    r["score"], r["score_parts"] = scoring.score(r, r["catalyst"]["quality"])
+    print(f"  {r['symbol']:6} {r['change_pct']:6.1f}%  RVOL {r['rvol']:5.1f}  "
+          f"{r['catalyst']['label']:<34} score {r['score']}")
 
 
 def run(save_history: bool = True, force: bool = False):
@@ -56,21 +68,21 @@ def run(save_history: bool = True, force: bool = False):
     shortlist = candidates[: config.NEWS_CANDIDATES]
 
     for r in shortlist:
-        r["news"] = news.get_news(r["symbol"], r["name"])
-        r["catalyst"] = catalysts.classify_full(r, news.company_names(r["symbol"], r["name"]))
-        r["news"] = catalysts.key_headlines_first(r["news"], r["catalyst"]["type"])
-        timing, at = catalysts.earnings_timing(r["earnings_ts"], r["market_date"])
-        r["earnings_event"] = {"timing": timing, "at": at} if timing else None
-        r["score"], r["score_parts"] = scoring.score(r, r["catalyst"]["quality"])
-        print(f"  {r['symbol']:6} {r['change_pct']:6.1f}%  RVOL {r['rvol']:5.1f}  "
-              f"{r['catalyst']['label']:<34} score {r['score']}")
+        analyze(r)
 
     top = sorted(shortlist, key=lambda r: r["score"], reverse=True)[: config.TOP_N]
+
+    try:
+        outside = extras.select(candidates, shortlist, top, analyze)
+    except Exception as e:  # que un fallo aquí no impida publicar el top del día
+        print(f"  [fuera del top] {type(e).__name__}: {e}")
+        outside = []
+    print(f"  Fuera del Top: {len(outside)} con resultados y cierre fuerte {[r['symbol'] for r in outside]}")
 
     # Reapariciones: ¿ya salió en el top en las últimas sesiones? (no cambia la puntuación: primero
     # medimos con las estadísticas si las repetidoras rinden mejor, y solo entonces la premiaremos)
     h = history.load()
-    for r in top:
+    for r in top + outside:
         prev = history.previous_appearances(h, r["symbol"], scan_date)
         r["appearance"] = {"count": len(prev) + 1, "previous": prev, "window": config.REPEAT_WINDOW}
 
@@ -82,11 +94,11 @@ def run(save_history: bool = True, force: bool = False):
     print(f"  Aguantan la subida: {len(holders['items'])} de {holders['tracked']} vigiladas")
 
     try:
-        aths = ath.ath_info(top, scan_date)
+        aths = ath.ath_info(top + outside, scan_date)
     except Exception as e:  # un fallo aquí no debe impedir publicar el top del día
         print(f"  [máximos] {type(e).__name__}: {e}")
         aths = {}
-    for r in top:
+    for r in top + outside:
         r["ath"] = aths.get(r["symbol"])
         # Ficha financiera (se guarda aparte; en la tarjeta solo la nota de calidad)
         r["quality"] = fundamentals.summary(fundamentals.get(r["symbol"]))
@@ -121,6 +133,7 @@ def run(save_history: bool = True, force: bool = False):
         "sentiment": thermo,
         "score_weights": scoring.WEIGHTS,
         "top": top,
+        "extras": outside,  # fuera del Top (extras.py): la web las filtra con las reglas guardadas
         "holding_up": {**holders, "window": config.HOLD_WINDOW},
     }
     write_json(config.DAILY_DIR / f"{scan_date}.json", payload)
@@ -133,8 +146,15 @@ def run(save_history: bool = True, force: bool = False):
         h = history.update_returns(h, date.fromisoformat(scan_date))
         history.save(h)
         history.compute_stats(h)
+        ex = extras.load()
         try:
-            paths.update(h, date.fromisoformat(scan_date))
+            ex = history.add_picks(ex, scan_date, outside, market, thermo, first_rank=config.TOP_N + 1)
+            ex = history.update_returns(ex, date.fromisoformat(scan_date))
+            extras.save(ex)
+        except Exception as e:
+            print(f"  [fuera del top] {type(e).__name__}: {e}")
+        try:
+            paths.update(h + ex, date.fromisoformat(scan_date))
         except Exception as e:  # el Laboratorio puede esperar a mañana; el top del día no
             print(f"  [recorridos] {type(e).__name__}: {e}")
         repeats = sum(r["appearance"]["count"] > 1 for r in top)

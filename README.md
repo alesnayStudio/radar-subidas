@@ -28,6 +28,7 @@ GitHub Actions (L-V 21:30 UTC, tras el cierre)
 | `docs/data/latest.json` | Último escaneo |
 | `docs/data/daily/AAAA-MM-DD.json` | Archivo de cada día |
 | `docs/data/history.json` | Todas las selecciones con su evolución posterior |
+| `docs/data/extras.json` | Resultados con cierre fuerte que no cupieron en el Top 10 (aparte, solo papel) |
 | `docs/data/stats.json` | Estadísticas por tipo de catalizador |
 
 ## Usarlo en tu ordenador

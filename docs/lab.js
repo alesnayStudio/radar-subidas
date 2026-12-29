@@ -233,8 +233,8 @@ function labFilter(p, r) {
   return true;
 }
 
-function labRun(r, onlyFiltered = true) {
-  const picks = onlyFiltered ? LAB.picks.filter((p) => labFilter(p, r)) : LAB.picks;
+function labRun(r, onlyFiltered = true, source = LAB.picks) {
+  const picks = onlyFiltered ? source.filter((p) => labFilter(p, r)) : source;
   const trades = [];
   let noPath = 0;
   for (const p of picks) {
@@ -328,7 +328,18 @@ function labWireChart(curve) {
   });
 }
 
-function labTradesTable(trades) {
+// Las de fuera del Top 10 (extras.json) con la misma regla: van aparte para no mezclar resultados
+function labExtras(r) {
+  const { trades, s, open } = labRun(r, true, LAB.extras || []);
+  const head = `<h3 class="section-title">📋 Fuera del Top <small class="dim">(solo papel, no cuentan arriba)</small></h3>`;
+  if (!s.n) {
+    return `${head}<p class="hint">Las que cumplen esta regla pero no cupieron en el Top 10. ${open ? `Hay ${open} en curso y ninguna cerrada todavía.` : "Todavía no hay ninguna: se guardan desde finales de diciembre de 2026."}</p>`;
+  }
+  const verdict = s.n < 20 ? `Aún son pocas (${s.n}): espera a tener al menos 20-30 antes de compararlas con las del Top.` : "Compáralas con las del Top antes de decidir si se pueden operar.";
+  return `${head}<p class="hint"><b>${s.n}</b> ${s.n === 1 ? "operación cerrada" : "operaciones cerradas"} · <b>${s.winRate.toFixed(0)}%</b> de aciertos · <b class="${signCls(s.expectancy)}">${f2(s.expectancy)}</b> por operación${open ? ` · ${open} en curso` : ""}. ${verdict}</p>${labTradesTable(trades, "Operaciones de fuera del Top")}`;
+}
+
+function labTradesTable(trades, title = "Operaciones") {
   const closed = trades.filter((t) => t.status === "closed").sort((a, b) => b.entryDate.localeCompare(a.entryDate));
   if (!closed.length) return "";
   const rows = closed.map((t) => `
@@ -338,7 +349,7 @@ function labTradesTable(trades) {
       <td class="r num">${t.days}</td><td>${esc(REASONS[t.reason])}${t.ambiguous ? ' <span class="dim" title="Tocó objetivo y stop el mismo día">*</span>' : ""}</td>
       <td class="r num"><b class="${signCls(t.ret)}">${f2(t.ret)}</b></td></tr>`);
   return `
-    <h3 class="section-title">Operaciones <small class="dim">(resultado ya con costes)</small></h3>
+    <h3 class="section-title">${title} <small class="dim">(resultado ya con costes)</small></h3>
     <div class="table-wrap"><table>
       <thead><tr><th>Selección</th><th>Acción</th><th>Catalizador</th><th class="r">Hueco</th><th class="r">Entrada</th>
         <th class="r">Salida</th><th class="r">Sesiones</th><th>Motivo de salida</th><th class="r">Resultado</th></tr></thead>
@@ -700,6 +711,13 @@ function labSaveSlot(i, r, s, name) {
 
 const sameRule = (a, b) => JSON.stringify({ ...LAB_DEFAULT, ...a }) === JSON.stringify({ ...LAB_DEFAULT, ...b });
 
+// Resultado de la regla en las de fuera del Top (aparte, solo papel)
+function labExtraLine(slot) {
+  const { s, open } = labRun({ ...LAB_DEFAULT, ...slot.rule }, true, LAB.extras || []);
+  if (!s.n && !open) return "";
+  return `<div class="small">📋 Fuera del Top (papel): ${s.n ? `${s.n} ops. · ${s.winRate.toFixed(0)}% aciertos · <b class="${signCls(s.expectancy)}">${fmtPct(s.expectancy, 2)}</b>/op.` : `${open} en curso`}</div>`;
+}
+
 // Resumen de una regla guardada con datos posteriores al día en que se guardó
 function labForwardStats(slot) {
   const since = slot.savedAt.slice(0, 10);
@@ -720,6 +738,7 @@ function labSlotsHtml(r) {
     return `<div class="slot${cur ? " current" : ""}"><b>⭐${i + 1} ${esc(slot.name)}</b>${cur ? ' <span class="pos">· es la que estás viendo</span>' : ""}
       <div class="dim small">${esc(slot.desc)}</div>
       <div class="small">📅 Desde el ${esc(fmtDate(f.since))}: ${fw}</div>
+      ${labExtraLine(slot)}
       <div class="slot-btns">${cur ? "" : `<button type="button" data-slot-load="${i}">Cargar</button>`}
         <button type="button" data-slot-save="${i}">${cur ? "Guardar de nuevo" : "Sustituir por la actual"}</button>
         <button type="button" data-slot-clear="${i}">Quitar</button></div></div>`;
@@ -772,6 +791,7 @@ function labRender() {
   }
   html += labRecovery(res.trades, r);
   html += labDaily(res.trades, r);
+  html += labExtras(r);
   const slotIdx = labSlots().findIndex((x) => x && sameRule(x.rule, r));
   html = labSlotsHtml(r) + (slotIdx >= 0 ? labForward(res.trades, labSlots()[slotIdx]) : "") + html;
   $("#lab-results").innerHTML = html;
@@ -925,10 +945,11 @@ const SEMA_N = 10, SEMA_MIN = 60;
 // En la portada los datos del Laboratorio aún no están: se descargan en segundo plano (solo si hay
 // reglas guardadas) y se vuelve a pintar el resumen del día
 let LAB_DATA_PROMISE = null;
+const labGetExtras = () => getJSON("extras.json").then((x) => x.picks).catch(() => []);  // opcional: sin él todo lo demás funciona
 function labEnsureData() {
   if (LAB || LAB_DATA_PROMISE) return;
-  LAB_DATA_PROMISE = Promise.all([getJSON("history.json"), getJSON("paths.json")]).then(([h, paths]) => {
-    if (!LAB) LAB = { picks: h.picks, paths };
+  LAB_DATA_PROMISE = Promise.all([getJSON("history.json"), getJSON("paths.json"), labGetExtras()]).then(([h, paths, extras]) => {
+    if (!LAB) LAB = { picks: h.picks, paths, extras };
     if (CURRENT_DAY) renderSummary(CURRENT_DAY);
   }).catch(() => {});
 }
@@ -975,8 +996,8 @@ function labChips(container, items, name) {
 
 async function loadLab() {
   try {
-    const [h, paths] = await Promise.all([getJSON("history.json"), getJSON("paths.json")]);
-    LAB = { picks: h.picks, paths };
+    const [h, paths, extras] = await Promise.all([getJSON("history.json"), getJSON("paths.json"), labGetExtras()]);
+    LAB = { picks: h.picks, paths, extras };
   } catch (e) {
     $("#lab-results").innerHTML = `<p class="empty">No se pudieron cargar los datos del Laboratorio (${esc(e.message)}).</p>`;
     return;

@@ -7,6 +7,7 @@ import unittest
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+from scanner import extras
 from scanner.catalysts import classify, classify_full, earnings_timing
 from scanner.news import company_names, company_patterns, is_relevant
 
@@ -20,6 +21,38 @@ def ts(s: str) -> int:
 def kind(symbol, name, titles, earnings=None, day="2026-10-20"):
     news = [{"title": t} for t in titles]
     return classify(news, ts(earnings) if earnings else None, day, company_names(symbol, name))["type"]
+
+
+def cand(sym, close=0.9, change=10.0, score=50.0, reported=True):
+    """Candidata del buscador en la sesión del 17-dic, con resultados del 16 tras el cierre (o en febrero)."""
+    return {"symbol": sym, "close_strength": close, "change_pct": change, "score": score, "market_date": "2026-12-17",
+            "earnings_ts": ts("2026-12-16 16:05" if reported else "2026-12-18 16:05")}
+
+
+class Extras(unittest.TestCase):
+    def pick(self, candidates, shortlist, top, types=None):
+        seen = []
+
+        def analyze(r):
+            seen.append(r["symbol"])
+            r["catalyst"] = {"type": (types or {}).get(r["symbol"], "earnings")}
+        for r in shortlist:
+            analyze(r)
+        seen.clear()
+        return [r["symbol"] for r in extras.select(candidates, shortlist, top, analyze)], seen
+
+    def test_only_strong_earnings_outside_top(self):
+        a, b, c, d, e = cand("TOP"), cand("OK"), cand("FLOJA", close=.79), cand("LOCA", change=25), cand("CONTR")
+        got, seen = self.pick([a, b, c, d, e], [a, b, c, d, e], [a], {"CONTR": "contract"})
+        self.assertEqual(got, ["OK"])
+        self.assertEqual(seen, [])  # ya estaban analizadas: no se repiten noticias
+
+    def test_beyond_shortlist_needs_recent_report(self):  # la 26.ª en adelante solo si acaba de presentar
+        a = cand("TOP")
+        rest = [cand("B", score=40), cand("C", score=60), cand("FUTURA", reported=False), cand("FLOJA", close=.5)]
+        got, seen = self.pick([a, *rest], [a], [a])
+        self.assertEqual(got, ["C", "B"])
+        self.assertEqual(seen, ["B", "C"])
 
 
 class Catalysts(unittest.TestCase):
