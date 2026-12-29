@@ -9174,12 +9174,12 @@
    "returns": {
     "1": 15.04,
     "5": 39.59,
-    "20": null
+    "20": 5.34
    },
    "excess": {
     "1": 14.2,
     "5": 41.2,
-    "20": null
+    "20": 4.56
    },
    "size_pts": 6.1,
    "avg_dollar_vol": 134.9
@@ -9206,12 +9206,12 @@
    "returns": {
     "1": -0.49,
     "5": -0.32,
-    "20": null
+    "20": -0.37
    },
    "excess": {
     "1": -1.33,
     "5": 1.29,
-    "20": null
+    "20": -1.15
    },
    "size_pts": 2.1,
    "avg_dollar_vol": 36.8
@@ -9238,12 +9238,12 @@
    "returns": {
     "1": -6.08,
     "5": -1.59,
-    "20": null
+    "20": 5.11
    },
    "excess": {
     "1": -6.92,
     "5": 0.02,
-    "20": null
+    "20": 4.33
    },
    "size_pts": 8.7,
    "avg_dollar_vol": 76.0
@@ -9270,12 +9270,12 @@
    "returns": {
     "1": -0.96,
     "5": 4.35,
-    "20": null
+    "20": 11.86
    },
    "excess": {
     "1": -1.8,
     "5": 5.96,
-    "20": null
+    "20": 11.08
    },
    "size_pts": 10.0,
    "avg_dollar_vol": 2503.1
@@ -9302,12 +9302,12 @@
    "returns": {
     "1": 11.02,
     "5": -4.1,
-    "20": null
+    "20": 4.41
    },
    "excess": {
     "1": 10.18,
     "5": -2.49,
-    "20": null
+    "20": 3.63
    },
    "size_pts": 5.3,
    "avg_dollar_vol": 331.5
@@ -9334,12 +9334,12 @@
    "returns": {
     "1": -4.95,
     "5": -2.1,
-    "20": null
+    "20": -16.39
    },
    "excess": {
     "1": -5.79,
     "5": -0.49,
-    "20": null
+    "20": -17.17
    },
    "size_pts": 1.5,
    "avg_dollar_vol": 6.1
@@ -9366,12 +9366,12 @@
    "returns": {
     "1": -1.58,
     "5": 12.67,
-    "20": null
+    "20": 25.68
    },
    "excess": {
     "1": -2.42,
     "5": 14.28,
-    "20": null
+    "20": 24.9
    },
    "size_pts": 10.0,
    "avg_dollar_vol": 2737.3
@@ -9398,12 +9398,12 @@
    "returns": {
     "1": 8.0,
     "5": 9.24,
-    "20": null
+    "20": 81.16
    },
    "excess": {
     "1": 7.16,
     "5": 10.85,
-    "20": null
+    "20": 80.38
    },
    "size_pts": 1.5,
    "avg_dollar_vol": 25.4
@@ -9430,12 +9430,12 @@
    "returns": {
     "1": 1.63,
     "5": -2.44,
-    "20": null
+    "20": -3.18
    },
    "excess": {
     "1": 0.79,
     "5": -0.83,
-    "20": null
+    "20": -3.96
    },
    "size_pts": 10.0,
    "avg_dollar_vol": 9706.8
@@ -9462,12 +9462,12 @@
    "returns": {
     "1": 6.12,
     "5": 36.59,
-    "20": null
+    "20": 58.81
    },
    "excess": {
     "1": 5.28,
     "5": 38.2,
-    "20": null
+    "20": 58.03
    },
    "size_pts": 5.0,
    "avg_dollar_vol": 84.0
@@ -13367,12 +13367,12 @@
    "quality": "C",
    "returns": {
     "1": -4.24,
-    "5": null,
+    "5": -5.41,
     "20": null
    },
    "excess": {
     "1": -3.86,
-    "5": null,
+    "5": -6.06,
     "20": null
    }
   },
@@ -13399,12 +13399,12 @@
    "quality": "C",
    "returns": {
     "1": -3.39,
-    "5": null,
+    "5": 1.15,
     "20": null
    },
    "excess": {
     "1": -3.01,
-    "5": null,
+    "5": 0.5,
     "20": null
    }
   },
@@ -13431,12 +13431,12 @@
    "quality": "C",
    "returns": {
     "1": -5.19,
-    "5": null,
+    "5": -7.65,
     "20": null
    },
    "excess": {
     "1": -4.81,
-    "5": null,
+    "5": -8.3,
     "20": null
    }
   },
@@ -13463,12 +13463,12 @@
    "quality": "C",
    "returns": {
     "1": 1.22,
-    "5": null,
+    "5": 1.76,
     "20": null
    },
    "excess": {
     "1": 1.6,
-    "5": null,
+    "5": 1.11,
     "20": null
    }
   },
@@ -13495,12 +13495,12 @@
    "quality": "C",
    "returns": {
     "1": -2.33,
-    "5": null,
+    "5": -0.89,
     "20": null
    },
    "excess": {
     "1": -1.95,
-    "5": null,
+    "5": -1.54,
     "20": null
    }
   },
@@ -13527,12 +13527,12 @@
    "quality": "C",
    "returns": {
     "1": -2.16,
-    "5": null,
+    "5": -9.03,
     "20": null
    },
    "excess": {
     "1": -1.78,
-    "5": null,
+    "5": -9.68,
     "20": null
    }
   },
@@ -13559,12 +13559,12 @@
    "quality": "C",
    "returns": {
     "1": -8.25,
-    "5": null,
+    "5": -19.37,
     "20": null
    },
    "excess": {
     "1": -7.87,
-    "5": null,
+    "5": -20.02,
     "20": null
    }
   },
@@ -13591,12 +13591,12 @@
    "quality": "C",
    "returns": {
     "1": -5.2,
-    "5": null,
+    "5": -5.55,
     "20": null
    },
    "excess": {
     "1": -4.82,
-    "5": null,
+    "5": -6.2,
     "20": null
    }
   },
@@ -13623,12 +13623,12 @@
    "quality": "B",
    "returns": {
     "1": 0.03,
-    "5": null,
+    "5": -3.88,
     "20": null
    },
    "excess": {
     "1": 0.41,
-    "5": null,
+    "5": -4.53,
     "20": null
    }
   },
@@ -13655,12 +13655,12 @@
    "quality": "C",
    "returns": {
     "1": -1.87,
-    "5": null,
+    "5": -4.39,
     "20": null
    },
    "excess": {
     "1": -1.49,
-    "5": null,
+    "5": -5.04,
     "20": null
    }
   },
@@ -14038,12 +14038,12 @@
    "thermo": 55,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 5.0,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 5.31,
     "5": null,
     "20": null
    }
@@ -14069,6 +14069,102 @@
    "spy_change": -0.22,
    "thermo": 55,
    "quality": "C",
+   "returns": {
+    "1": 4.32,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": 4.63,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "symbol": "BEP",
+   "name": "Brookfield Renewable Partners Inc.",
+   "rank": 1,
+   "score": 39.2,
+   "price": 37.07,
+   "change_pct": 6.92,
+   "rvol": 2.74,
+   "catalyst": "capital",
+   "catalyst_label": "Financiación / recompra",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -25.67,
+   "close_strength": 0.95,
+   "day_gap": 0.23,
+   "size_pts": 7.0,
+   "avg_dollar_vol": 54.9,
+   "spy_change": -0.31,
+   "thermo": 48,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "symbol": "IONQ",
+   "name": "IonQ, Inc.",
+   "rank": 2,
+   "score": 32.3,
+   "price": 32.05,
+   "change_pct": 8.39,
+   "rvol": 2.58,
+   "catalyst": "corporate",
+   "catalyst_label": "Evento corporativo (índice, spin-off, activista, permiso)",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -62.13,
+   "close_strength": 0.18,
+   "day_gap": 8.18,
+   "size_pts": 5.9,
+   "avg_dollar_vol": 828.5,
+   "spy_change": -0.31,
+   "thermo": 48,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "symbol": "UTI",
+   "name": "Universal Technical Institute, Inc.",
+   "rank": 3,
+   "score": 25.7,
+   "price": 28.79,
+   "change_pct": 6.63,
+   "rvol": 1.58,
+   "catalyst": "acquisition",
+   "catalyst_label": "Compra / fusión con otra empresa",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -43.92,
+   "close_strength": 0.86,
+   "day_gap": 5.81,
+   "size_pts": 1.0,
+   "avg_dollar_vol": 41.8,
+   "spy_change": -0.31,
+   "thermo": 48,
+   "quality": null,
    "returns": {
     "1": null,
     "5": null,

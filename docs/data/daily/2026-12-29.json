@@ -1,0 +1,825 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T21:41:08+00:00",
+ "market_state": "POST",
+ "filters": {
+  "min_change_pct": 6.0,
+  "min_market_cap": 1000000000,
+  "min_price": 5.0,
+  "min_dollar_volume": 10000000,
+  "min_rvol": 1.5
+ },
+ "universe": {
+  "raw_gainers": 5,
+  "passed_filters": 3
+ },
+ "market": {
+  "SPY": {
+   "label": "S&P 500",
+   "change_pct": -0.31
+  },
+  "QQQ": {
+   "label": "Nasdaq 100",
+   "change_pct": -0.58
+  },
+  "IWM": {
+   "label": "Russell 2000",
+   "change_pct": -0.24
+  }
+ },
+ "sentiment": {
+  "score": 48,
+  "label": "Neutral",
+  "icon": "⛅",
+  "parts": [
+   {
+    "key": "trend",
+    "label": "Tendencia",
+    "score": 75,
+    "text": "S&P 500 +2.0% vs media 20 sesiones, +0.1% vs media 50"
+   },
+   {
+    "key": "momentum",
+    "label": "Impulso",
+    "score": 58,
+    "text": "S&P 500 +0.7% en 5 sesiones"
+   },
+   {
+    "key": "fear",
+    "label": "Calma (VIX)",
+    "score": 85,
+    "text": "VIX 15.6 (menos de 15 = calma, más de 25 = miedo)"
+   },
+   {
+    "key": "breadth",
+    "label": "Amplitud",
+    "score": 0,
+    "text": "5 acciones subieron más del 6%"
+   },
+   {
+    "key": "follow",
+    "label": "Seguimiento",
+    "score": 22,
+    "text": "Las selecciones de las últimas 5 sesiones: -1.7% de media al día siguiente (31)"
+   }
+  ]
+ },
+ "score_weights": {
+  "move": 20,
+  "rvol": 30,
+  "catalyst": 30,
+  "close": 10,
+  "size": 10
+ },
+ "top": [
+  {
+   "symbol": "BEP",
+   "name": "Brookfield Renewable Partners Inc.",
+   "exchange": "NYSE",
+   "price": 37.07,
+   "day_high": 37.2,
+   "prev_close": 34.67,
+   "change_pct": 6.92,
+   "gap_pct": 0.23,
+   "close_strength": 0.95,
+   "volume": 4058044,
+   "avg_volume": 1480927,
+   "rvol": 2.74,
+   "dollar_volume": 150431691,
+   "market_cap": 25342128128,
+   "pe": null,
+   "pct_from_52w_high": -2.75,
+   "above_sma50": true,
+   "above_sma200": true,
+   "earnings_ts": 1801229400,
+   "market_time": 1798578003,
+   "market_date": "2026-12-29",
+   "market_state": "POST",
+   "score": 39.2,
+   "news": [
+    {
+     "title": "Brookfield Renewable Partners Inc. authorizes a Buyback Plan.",
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0VDNi1rSXNYd2lCM19sLVhGX0tXSkZ4eU5yQUh2N1l2OV94YVhRMHZOZk8yX0JRN3BIYncwSUN3enhIQm4yd1pZZHpsaTFneXZhUWhpYTZGaGI0Q2J4b2NMRGtySks4WUl2YjJoNUR5X0tNNWtFOUhrVmp2VTZseE5aX0lnYnl6OXluVS1VeWVzS0lhZjctRWFzRkx5NWFlbW1MQlVpUWZsWmlST1JzdGZn?oc=5",
+     "published": "2026-12-29T20:05:36+00:00"
+    },
+    {
+     "title": "Brookfield Renewable Partners Inc. announces an Equity Buyback for 35,905,520 shares, representing 5.28% of its issued share capital.",
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMnBUYzNKbGNLRzRQY2x6c0x2SktnYTdBbFNmV21FWDRLR0NrMTgteVdlS2ozZ0RTLWNQSGhJWkhjOE1DMTd5aVA4bS1LSklNbEtVTFkwdzNmcUs3VTNfeGJOeTdsSWoxU3hRUzRVUm00eXhzNC0ydGpfOUFYZXZHelJMaXcydXI5LW4tSzhxR1h2ZERFNTJaWnF3VXhQUnZ3Q0JCdDFsdm1Vd2ttVzdQZG04YlFDaG5taDFPSmhuVGczWGxvUkV2cmlBUmtMcGhDUFpTUzNPdTBlQ1NoUE5NX0owcTJBZw?oc=5",
+     "published": "2026-12-29T20:05:32+00:00"
+    },
+    {
+     "title": "Brookfield Renewable Partners Inc. (BEP) Authorized Repurchases of Up to 35.9M Class A Shares",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMDhvR3UwaDdfbmQ3bUNMTVdKdExhOTAxTTNvZGJqTnJrYVlnd2Q5dWItcW1saXBmSjB3dmxvRDdfU1VCN1phODAxeHM0ekRlSFZEc2d5a0dWYjRJNjRMdHZuSnRXUERQeEJfN2pERGFyanRhUU1QTTlPcGMzZWY5d2Y4a2xwNGdybFRURWtFNFAtQ3RObjNVTF9IdEVWQTcxN1dSX3VsaW5RRkJrZUxHT0dzNTFWSElFc1Mwc01ZbUZPWlo1WFBVSWMyLVJ6aGZHcm1rUHFzaW5SeXVCaUQ3aEI4Vm55SGM?oc=5",
+     "published": "2026-12-29T12:00:00+00:00"
+    },
+    {
+     "title": "Brookfield Renewable Partners (NYSE:BEP) Shares Up 5.9% - Here's What Happened",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaUtaT1gtN1ktTzlrN3NQcm5WX0xwbmxwc29BcGhNQ3dEamNwaXJ5a3FuWVhCMldzTDFwUVVMUThvRXNEbDc0eGhZNnFWX2NFbHUwbUZBZG8wNHZNeHgwT05nTm5oZ0s2YjV1SmtCQnBpQUxyd3duTDFlZ05RLVJNX0ZBUmNabzFBTUpwa2FWNl9hTUVrNXFyWm14SGFZbnF4Y1RKOHI0d0IySGJMWXlLeldZMDM5VXh6Q1ZPeXFla1Jqem9WNW9qM3g5MA?oc=5",
+     "published": "2026-12-29T17:26:53+00:00"
+    },
+    {
+     "title": "(NEO: BEP) Share Price, BEP Stock News, BEP Share Price & Updates",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14bHdyQ1QtR0Q2VFY3Nzh0OExYRjJQRldua2gyM3RjNTZSV0JxR0FsN194MmMyS1hxYnNaUm14Z215bWhBUDYyQ1owRUw?oc=5",
+     "published": "2026-12-29T14:12:00+00:00"
+    },
+    {
+     "title": "What Comes Next for Brookfield Renewable Partners Inc. Class A? The Growth Drivers and Risks Shaping the Story (TSX:BEP)",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbXZPNjhZU05UWnJBOFdEVlcxX09JYXViaDN6S0Foc3dZNHA4SVNSX2NzaXR2Z1VENm5GSGljbmM5MzVwYUdyMzZ6V2RxQXdrSVRXOHRhYzJEOGt6WEM3NGY0MU12VEdySmxXY3hFOTRmWmZydU9KeXZsVE92ZlM1TllFTzhZb2FPRGRHa3NHVmM1eWFIcGE5end2OEIwdl82RFY1LWNub2M2U2wtWHZDdWFhNEhDNWQzODNnc3hXYWtVOFEwZFZXLTk5alpuSWNWNktwUmxnb2hlMzQ2TjczRDBpTQ?oc=5",
+     "published": "2026-12-29T13:45:00+00:00"
+    },
+    {
+     "title": "Renewable Power in Focus: The Outlook for Brookfield Renewable Partners Inc. Class A (TSX:BEP)",
+     "source": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRDYyN1A1MjFKZXJrUENfYUJFUmtLQ254LTFpdDdWd3dVSy1NaTNGUUhwdlpkWkdiaGd5OENSRGhOeGc5M3dXVHY0S04ybmxWbUQwd2xfd0V6MFlqM181dXYwOWhUREFTT2w3TkdranFGb2ZzeV82N1V1Mk9fVXF2T010NVJUSUowRW16RUNnU2MwX1MxeEhHWFlSOFdnX29ldFk5b19kM3J5REJDVG1neG9sUU1oclVUUWpKNm5XaUw?oc=5",
+     "published": "2026-12-29T13:42:00+00:00"
+    },
+    {
+     "title": "Brookfield Renewable Subsidiaries to Renew Normal Course Issuer Bids (NYSE/TSX:BEP)",
+     "source": "CanadianMarkets.news",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/brookfield-renewable-subsidiaries-renew-normal-120007178.html",
+     "published": "2026-12-29T12:00:07+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "capital",
+    "label": "Financiación / recompra",
+    "quality": 0.45,
+    "note": "Mejora del balance o recompra de acciones: impulso limitado salvo que cambie la tesis.",
+    "confidence": 0.8
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 0.9,
+    "rvol": 8.3,
+    "catalyst": 13.5,
+    "close": 9.5,
+    "size": 7.0
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -25.67,
+    "ath": 49.87,
+    "ath_date": "2021-01-08",
+    "prior_ath": 49.87,
+    "listed_since": "2005-11-15",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 2,
+    "max": 8,
+    "piotroski": "5/9"
+   }
+  },
+  {
+   "symbol": "IONQ",
+   "name": "IonQ, Inc.",
+   "exchange": "NYSE",
+   "price": 32.05,
+   "day_high": 34.45,
+   "prev_close": 29.57,
+   "change_pct": 8.39,
+   "gap_pct": 8.18,
+   "close_strength": 0.18,
+   "volume": 66713551,
+   "avg_volume": 25851562,
+   "rvol": 2.58,
+   "dollar_volume": 2138169310,
+   "market_cap": 14835363840,
+   "pe": 18.52601,
+   "pct_from_52w_high": -56.48,
+   "above_sma50": true,
+   "above_sma200": false,
+   "earnings_ts": 1803502800,
+   "market_time": 1798578002,
+   "market_date": "2026-12-29",
+   "market_state": "POST",
+   "score": 32.3,
+   "news": [
+    {
+     "title": "IonQ Stock Rises 5% After S&P MidCap 400 Inclusion Announcement",
+     "source": "grafa.com",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX3J1XzZfRnM5RlFULU9fNHJvclRWTmVCc3BOS3VDemh5T1lFbzVJMEhfRThhWVJtNmJGLVNwOGM2OXhqeV9fbjNiT0VicGhFVUtUb3VxTmJSQmNFdUdZTzFZbDVQeE5SVUZ5SU5RSGZIUnFoUWUycERHS0VWZE1PUFBLcE1XY0tLdzRwdWNLRGl2Rlg3?oc=5",
+     "published": "2026-12-29T20:01:00+00:00"
+    },
+    {
+     "title": "Update: IonQ to Join S&P MidCap 400; Shares Rise",
+     "source": "MT Newswires",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/ionq-join-p-midcap-400-195601041.html",
+     "published": "2026-12-29T19:56:01+00:00"
+    },
+    {
+     "title": "Dear IonQ Stock Fans, Mark Your Calendars for January 4",
+     "source": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZzRqM0NOM1dfREJpcjR1ZGQwSkNNbFJNVXdjam9wQ0lyWWpNUWFaWkw1bEtfSXAwMHNkcUppV3g3dnhXU2RidXctZ3FiWHhMTXZ0X0d6SExHTzZ1NDYzRnZLMDdSVmVwZTh6QWR1LVNGRG1Vc3daMG5WQWtDSkh1TmhsY3VaaU12MG4wSWxlOGdXZVdqVmh1b2NfRTdaNW8?oc=5",
+     "published": "2026-12-29T21:02:07+00:00"
+    },
+    {
+     "title": "IonQ Stock Gains After S&P 400 Move as Rigetti and D-Wave Shares Recover",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxONWtNOEIwTkxRU2lyUmJ4RVBPUEFTWl92R3RtMFpmeHlzTmd1ZW1FWmJWMThlTm85QjRIQVcyWDNHM0dYc1M0U1hGSmczc2J2RS1VNV9XSU8waWZmejB4RU5ub0xuLTFvYWs5OFFUOU9zbmQtcEtmTE9XYXNqcUtIMjBVS25XYXRiTlFQdEt6bi1LSHV4SXI4THY0SDg5SGZZNGUwY0FQOTlrLWwwVURVS0dPTjdpZ1BTWVhXZWJtVTZrMU9MTXkzazVzWVh1WTRmU3hoNno4V2NrT3R2Y1dHNlBlRUNmcGpteGJGTkF1VW11NDR4TGpBMGQzZG1uZGp2cy1Ya2llOER4NzZQOEVrTmhYdHB4SHJNVTlPSVJJcEREWFhLeG9ldU9WMXdZM2JWdHBKTVFWOGxKOWM?oc=5",
+     "published": "2026-12-29T20:39:42+00:00"
+    },
+    {
+     "title": "IonQ (IONQ) Up 13%, Rigetti (RGTI) 7%: Quantum Adds $2.2B - FourWeekMBA",
+     "source": "Howl.Link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsTmxTUTY3UnVQbkMzRDBYZ3VZM0VlZHd2TG1pLWxoRlpoN25rNElramc1dTJ2bVhqT3RB?oc=5",
+     "published": "2026-12-29T20:28:42+00:00"
+    },
+    {
+     "title": "Why Is IonQ Stock Up Today? Shares Jump 13.6% to $33.58 After S&P MidCap 400 Index News",
+     "source": "Around Prague",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnU1UTZ3SC1ZVGp3MC1tNnY3b0wwRi1zQkVZSGZxYzkteG42RVVkdDVpREgtQWpnN0E3V0QzaERUZ3FCeFZpMVlCZXlkS25CVVc1U0w3QlB5SWJ4RkVUWE4tZWIyUFpNc2pXYk1wLVRhd1h1WWxjS2NXYWJjZUI2TDV2VERfS0FDV1JvRjFFSWFuYTZuNG1kOWdvemJGYXQwb3U5UGhXYjAzTUwyQlZqWUZUeWo?oc=5",
+     "published": "2026-12-29T19:53:03+00:00"
+    },
+    {
+     "title": "Moderna And IonQ Shares Rise On Separate News",
+     "source": "Finimize",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAweXBNVjE2a2ZiMUZmNEpfeXRZTXJFazNHWWdXbDl1M29YaF82WXRjYzhEcWV5YnA2ZnlSTjBydUF1NWhlQTFIdmc4Yjl5OGl4VVlfQ3phS1NYUkhUdDlDSU9EYU84LVlkSW5CVVp5Nll6VWJhNHN0TzVFVUxjRTA?oc=5",
+     "published": "2026-12-29T19:26:54+00:00"
+    },
+    {
+     "title": "S&P Adds IonQ Stock to MidCap 400, and Shares Jump 13%",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOUXc3czBybXFySnZaZDZIQlVfcXBJVXBfQkp5eXNiTHBTc2hZR0R4U0Z5MEViVXNSUFZ4eEhndm9UdmNBeF9fRG9ockRITUl1RWZfVmx0ZGJDVG5Kb2l0OFlqYllvS1BveUk0b1FsQzlidlM5YnJsSTZZOXpUdEdHZ1FrSEVsVHd0cXZvdWhacTlZaWJrS2JNQmhzQlFodGFCWncwQm9udnhGTmQxLTQ3UEI4el83dWU2WWRVQmZ3LVVBa0J2ekR3UWk2SFllZklQMFBpY2RRUnFsYXZ6NGNLcDBGN21DYmc2UG1nMERxTzJRR2hRbk5HcGtBSElySXg0MHVCRnVzaTZCV2JINU83dVhuenU0V0VCdFBiU1FfUGFXQQ?oc=5",
+     "published": "2026-12-29T19:04:38+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "corporate",
+    "label": "Evento corporativo (índice, spin-off, activista, permiso)",
+    "quality": 0.5,
+    "note": "Flujos de fondos que compran o venden por obligación: el efecto suele ser temporal.",
+    "confidence": 0.4
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 2.4,
+    "rvol": 7.2,
+    "catalyst": 15.0,
+    "close": 1.8,
+    "size": 5.9
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -62.13,
+    "ath": 84.64,
+    "ath_date": "2025-10-13",
+    "prior_ath": 84.64,
+    "listed_since": "2021-01-04",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 3,
+    "max": 9,
+    "piotroski": "4/9"
+   }
+  },
+  {
+   "symbol": "UTI",
+   "name": "Universal Technical Institute, Inc.",
+   "exchange": "NYSE",
+   "price": 28.79,
+   "day_high": 28.99,
+   "prev_close": 27.0,
+   "change_pct": 6.63,
+   "gap_pct": 5.81,
+   "close_strength": 0.86,
+   "volume": 2294819,
+   "avg_volume": 1453619,
+   "rvol": 1.58,
+   "dollar_volume": 66067839,
+   "market_cap": 1586294528,
+   "pe": 46.435486,
+   "pct_from_52w_high": -43.92,
+   "above_sma50": true,
+   "above_sma200": false,
+   "earnings_ts": 1801688400,
+   "market_time": 1798578002,
+   "market_date": "2026-12-29",
+   "market_state": "POST",
+   "score": 25.7,
+   "news": [
+    {
+     "title": "Universal Technical Institute Stock Rises After Coliseum Acquires Almost 1 Million Shares",
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbEFFUTRXRmNodnB1cFBmRlphSEdCN1VFekFDdjJxa2ZubFpvckVPcTk2Vk9vdUpVZko2ZW00eW1IdnhaR3d6NVFVelhJNW9FR1BGOXZOUFVzNHpMcmhpTG80elZxSHFzSG9sVDNTaEhsVVhBV0hQUmd1STZhMF9sN1FXV1NmVDNrOEFCZVFyN0dfZ04wV1JzUU90WjlnSEJheGRPVU9JUDFHY2VvNzY5QjVsTUE2TGdrQ2FPWmhhclNZaEJfN09zOEoyX0RLRHM0LUJpZ3NxNDltdw?oc=5",
+     "published": "2026-12-29T19:28:10+00:00"
+    },
+    {
+     "title": "Why Universal Technical Institute (UTI) Stock Is Up Today: Coliseum Capital Share Buys",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOENJTUd1Tm1PQ0FsT1l4YnlHNmdjMHhHel9TWS1KNVphcHdadkpuSjNVUnRhd3k3amNwa1Z6S09HbnN4QmRJVWN2dW5ZbWhVaUhJYmw0S2pYVUZIX2JqYUlHZFg3X3NaaEtTdmoxY1RpTzFpVTEtOHlFdGZkbUNMUWxPNml6UnFBeFRkdDdoNW81OU1lVjNfdkFGaTNtZHRiR1h0UHpwMHQwcXpUanY2dEVTZzZ2dk45THBScnRLZw?oc=5",
+     "published": "2026-12-29T16:26:02+00:00"
+    },
+    {
+     "title": "Coliseum Capital Discloses 6.42% Stake in Universal Technical Institute",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWtsbHJzSEx4dHFHUEJJeEJBQ2JzWDBoNUN2Tl95VzlsUG40Q3Vlb0ktYXBUY21kWGFXRHdnOEl5cW5reGdzUi1UWTVZTlVRSTA1M2d0VC1UZGJTOHMyTzZSTGg4NFg0Z1E2TlNGQzVaeVJOcU9nTWprOW4tWVJTNnBpZU9qSlAxR2c3aWZnaUF1Yi0tRWk0WEVIMEMxQ3dPRXJJdUpmUnRWS2dE?oc=5",
+     "published": "2026-12-29T21:29:40+00:00"
+    },
+    {
+     "title": "Why Is Universal Technical Institute Stock Gaining Tuesday?",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQkhKTGhPeG5HZTlVZHY0RUU2cGFscE5JRGdRenpzN2theWtaOE9SSWVCR1BUMFNwaE9YVnZQWkdoLUZqM2Nic193TnVBS245Y1F5QmFGby1PTnhtYmZkQ2JOVi05a3JFclJCakdicXo0OWRPRlpUTy05WE9sVmNiUGIyY1ZEODQtU2g5RFZVSWk2LWFxUUdDNlJ6UnI1emt2WUVSQW9KaHFZbXNfbnhLUUluVDBYQ3FyaUdF?oc=5",
+     "published": "2026-12-29T16:00:12+00:00"
+    },
+    {
+     "title": "Why is Universal Technical Institute stock rallying today?",
+     "source": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdnRpYmstLW1LTGxXbXBWeS1VZXRjR05lQUozYXllVTNwWHYzUlYxSElQUGJYbXJEczJjamZzX053Z1hKNFp6Q1o4VU9zR2Fmak1yNVpqOGR0ZWNnVEdha1NPTTN2Q3prUzdVTFBTNUJ4UExKUU9zOXl6eURvOXZZRXRLWHVmXy0tbkFGUXFkaWJBOXFmaGpuWk9tdFdtWllNLWVreVVLUGRLb0NwOGVwRTY5a0RKRTg1SEZj?oc=5",
+     "published": "2026-12-29T15:47:38+00:00"
+    },
+    {
+     "title": "Universal Technical Institute (NYSE:UTI) Shares Gap Up Following Insider Buying Activity",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ0s2cXJZRHdUYlctbXZwOVJKZFRKQmpxbUtNR1JZMlhFbFBRNTRUYVlFNElwMmd1dWtzYXJjXzdFdHMwRzRLNGgySXhsOEFXX3NNVXA1elIzV2I0V2dxRm5RM081ckplMjB4cHdoRU9NT1o4N1dHT3FObjBXTzhkcHBRR3ZocmtmM19XaVk1ajhUVkhkeE5uMVlIbGxqRE0xYVE3ODVUbTM1b2pFZHZWX09HS1FCN1BqU2FlRTRYQ3hXLUp3RmxpNklaamNlMF9jYnFEY1YyYmVpckpNZmg0?oc=5",
+     "published": "2026-12-29T15:22:27+00:00"
+    },
+    {
+     "title": "UTI Stock Rises on Coliseum Capital Share Purchases",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVzlmaTd1WnNUV18xLTFRV2lYWVdPZnRCOS1YdGRhQ0NuT0VjRVZ0cWN3ek5PUUctVFczVmNqU0oyOUdrejVSRXUySGxtWkZtVUI0ejJEeHlzZDN1a1ZNdFZGOHpVYTRXeEZnWjNBa3J4QUtJWG54bzM5WjRDcHdLZzZDNXFOSTFqLWhlTUdqZUE5dGNN?oc=5",
+     "published": "2026-12-29T15:02:58+00:00"
+    },
+    {
+     "title": "Universal Technical Institute gains on insider buying (UTI)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSlFpTUM2dExxdjFQUEd4cFowellVRzg5QVpVQkgzT3lLSnNpOUE2bUpLQzBrQUVFNXpkLW02ckQ2dnQwaFVFdmY5VlpNWlBMakczQ01MMXU0dlVGMUs1LVZhZHRPUnpQVHRCa2RZSDUwOFU4aUpiN1lPQ0pDbUlMUHd5ZFBvbTd6MWppMG5aU1RPZjEyZFE?oc=5",
+     "published": "2026-12-29T14:29:17+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "acquisition",
+    "label": "Compra / fusión con otra empresa",
+    "quality": 0.5,
+    "note": "El mercado premia la operación; vigila cómo se financia y si la aprueban reguladores.",
+    "confidence": 0.3
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 0.6,
+    "rvol": 0.5,
+    "catalyst": 15.0,
+    "close": 8.6,
+    "size": 1.0
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -43.92,
+    "ath": 51.34,
+    "ath_date": "2026-07-08",
+    "prior_ath": 51.34,
+    "listed_since": "2003-12-18",
+    "short_history": false
+   },
+   "quality": {
+    "grade": null,
+    "points": 0,
+    "max": 1,
+    "piotroski": null
+   }
+  }
+ ],
+ "extras": [],
+ "holding_up": {
+  "tracked": 63,
+  "items": [
+   {
+    "symbol": "RPD",
+    "name": "Rapid7, Inc.",
+    "picked_on": "2026-12-14",
+    "picked_price": 18.62,
+    "price": 22.76,
+    "change_since_pct": 22.23,
+    "from_peak_pct": 0.0,
+    "sessions_since": 10,
+    "last_rvol": 0.94,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "NET",
+    "name": "Cloudflare, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 343.54,
+    "price": 397.54,
+    "change_since_pct": 15.72,
+    "from_peak_pct": -0.12,
+    "sessions_since": 9,
+    "last_rvol": 0.33,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "SKYD",
+    "name": "Skydance Corporation",
+    "picked_on": "2026-12-14",
+    "picked_price": 7.7,
+    "price": 8.68,
+    "change_since_pct": 12.79,
+    "from_peak_pct": -2.69,
+    "sessions_since": 10,
+    "last_rvol": 0.81,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "LMND",
+    "name": "Lemonade, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 37.81,
+    "price": 42.29,
+    "change_since_pct": 11.85,
+    "from_peak_pct": -5.6,
+    "sessions_since": 9,
+    "last_rvol": 0.56,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "RLAY",
+    "name": "Relay Therapeutics, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 22.81,
+    "price": 25.25,
+    "change_since_pct": 10.7,
+    "from_peak_pct": -2.7,
+    "sessions_since": 9,
+    "last_rvol": 0.34,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "NAT",
+    "name": "Nordic American Tankers Limited",
+    "picked_on": "2026-12-22",
+    "picked_price": 7.39,
+    "price": 8.18,
+    "change_since_pct": 10.69,
+    "from_peak_pct": 0.0,
+    "sessions_since": 4,
+    "last_rvol": 0.77,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "KMX",
+    "name": "CarMax, Inc.",
+    "picked_on": "2026-12-17",
+    "picked_price": 56.29,
+    "price": 60.91,
+    "change_since_pct": 8.21,
+    "from_peak_pct": -0.16,
+    "sessions_since": 7,
+    "last_rvol": 0.51,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "BBNX",
+    "name": "Beta Bionics, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 24.18,
+    "price": 25.98,
+    "change_since_pct": 7.44,
+    "from_peak_pct": -1.03,
+    "sessions_since": 9,
+    "last_rvol": 0.44,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "ATEN",
+    "name": "A10 Networks, Inc.",
+    "picked_on": "2026-12-18",
+    "picked_price": 44.19,
+    "price": 47.29,
+    "change_since_pct": 7.02,
+    "from_peak_pct": 0.0,
+    "sessions_since": 6,
+    "last_rvol": 0.51,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "ORCL",
+    "name": "Oracle Corporation",
+    "picked_on": "2026-12-15",
+    "picked_price": 108.32,
+    "price": 115.26,
+    "change_since_pct": 6.41,
+    "from_peak_pct": -4.73,
+    "sessions_since": 9,
+    "last_rvol": 0.51,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "DMRA",
+    "name": "Damora Therapeutics, Inc.",
+    "picked_on": "2026-12-14",
+    "picked_price": 31.98,
+    "price": 33.89,
+    "change_since_pct": 5.97,
+    "from_peak_pct": -3.14,
+    "sessions_since": 10,
+    "last_rvol": 0.52,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "NTSK",
+    "name": "Netskope, Inc.",
+    "picked_on": "2026-12-18",
+    "picked_price": 39.29,
+    "price": 41.49,
+    "change_since_pct": 5.6,
+    "from_peak_pct": 0.0,
+    "sessions_since": 6,
+    "last_rvol": 0.67,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "USAR",
+    "name": "USA Rare Earth, Inc.",
+    "picked_on": "2026-12-28",
+    "picked_price": 6.89,
+    "price": 7.24,
+    "change_since_pct": 5.0,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 3.7,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 2
+   },
+   {
+    "symbol": "MP",
+    "name": "MP Materials Corp.",
+    "picked_on": "2026-12-22",
+    "picked_price": 40.83,
+    "price": 42.77,
+    "change_since_pct": 4.75,
+    "from_peak_pct": 0.0,
+    "sessions_since": 4,
+    "last_rvol": 1.53,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "RDWR",
+    "name": "Radware Ltd.",
+    "picked_on": "2026-12-18",
+    "picked_price": 47.5,
+    "price": 49.72,
+    "change_since_pct": 4.67,
+    "from_peak_pct": 0.0,
+    "sessions_since": 6,
+    "last_rvol": 0.74,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "EXK",
+    "name": "Endeavour Silver Corp.",
+    "picked_on": "2026-12-16",
+    "picked_price": 7.79,
+    "price": 8.13,
+    "change_since_pct": 4.36,
+    "from_peak_pct": -7.3,
+    "sessions_since": 8,
+    "last_rvol": 0.61,
+    "catalyst_label": "OPA / la compran",
+    "appearances": 1
+   },
+   {
+    "symbol": "NLST",
+    "name": "Netlist, Inc.",
+    "picked_on": "2026-12-28",
+    "picked_price": 6.25,
+    "price": 6.52,
+    "change_since_pct": 4.32,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 3.15,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "DDOG",
+    "name": "Datadog, Inc.",
+    "picked_on": "2026-12-15",
+    "picked_price": 187.03,
+    "price": 195.04,
+    "change_since_pct": 4.28,
+    "from_peak_pct": -4.46,
+    "sessions_since": 9,
+    "last_rvol": 0.31,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "TRMB",
+    "name": "Trimble Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 55.48,
+    "price": 57.79,
+    "change_since_pct": 4.16,
+    "from_peak_pct": -0.86,
+    "sessions_since": 8,
+    "last_rvol": 0.58,
+    "catalyst_label": "Evento corporativo (índice, spin-off, activista, permiso)",
+    "appearances": 1
+   },
+   {
+    "symbol": "ALM",
+    "name": "Almonty Industries Inc.",
+    "picked_on": "2026-12-23",
+    "picked_price": 9.21,
+    "price": 9.58,
+    "change_since_pct": 4.02,
+    "from_peak_pct": 0.0,
+    "sessions_since": 3,
+    "last_rvol": 1.07,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "MRNA",
+    "name": "Moderna, Inc.",
+    "picked_on": "2026-12-17",
+    "picked_price": 242.05,
+    "price": 251.0,
+    "change_since_pct": 3.7,
+    "from_peak_pct": -0.44,
+    "sessions_since": 7,
+    "last_rvol": 0.77,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "UUUU",
+    "name": "Energy Fuels Inc.",
+    "picked_on": "2026-12-23",
+    "picked_price": 6.55,
+    "price": 6.69,
+    "change_since_pct": 2.14,
+    "from_peak_pct": -6.3,
+    "sessions_since": 3,
+    "last_rvol": 1.54,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "WOR",
+    "name": "Worthington Enterprises, Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 64.95,
+    "price": 66.33,
+    "change_since_pct": 2.12,
+    "from_peak_pct": -1.01,
+    "sessions_since": 8,
+    "last_rvol": 0.43,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "BB",
+    "name": "BlackBerry Limited",
+    "picked_on": "2026-12-18",
+    "picked_price": 12.72,
+    "price": 12.95,
+    "change_since_pct": 1.81,
+    "from_peak_pct": -3.29,
+    "sessions_since": 6,
+    "last_rvol": 0.92,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "VTOL",
+    "name": "Bristow Group Inc.",
+    "picked_on": "2026-12-18",
+    "picked_price": 39.32,
+    "price": 40.02,
+    "change_since_pct": 1.78,
+    "from_peak_pct": -0.15,
+    "sessions_since": 6,
+    "last_rvol": 0.72,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "PS",
+    "name": "Pershing Square Inc.",
+    "picked_on": "2026-12-21",
+    "picked_price": 37.56,
+    "price": 38.22,
+    "change_since_pct": 1.76,
+    "from_peak_pct": -1.16,
+    "sessions_since": 5,
+    "last_rvol": 0.32,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "NVDA",
+    "name": "NVIDIA Corporation",
+    "picked_on": "2026-12-17",
+    "picked_price": 137.77,
+    "price": 140.11,
+    "change_since_pct": 1.7,
+    "from_peak_pct": -1.23,
+    "sessions_since": 7,
+    "last_rvol": 0.51,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "ABVX",
+    "name": "ABIVAX Société Anonyme",
+    "picked_on": "2026-12-15",
+    "picked_price": 77.31,
+    "price": 78.22,
+    "change_since_pct": 1.18,
+    "from_peak_pct": -4.43,
+    "sessions_since": 9,
+    "last_rvol": 0.42,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "RBLX",
+    "name": "Roblox Corporation",
+    "picked_on": "2026-12-21",
+    "picked_price": 78.08,
+    "price": 78.98,
+    "change_since_pct": 1.15,
+    "from_peak_pct": 0.0,
+    "sessions_since": 5,
+    "last_rvol": 0.45,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 2
+   },
+   {
+    "symbol": "MANE",
+    "name": "Veradermics, Incorporated",
+    "picked_on": "2026-12-15",
+    "picked_price": 147.17,
+    "price": 148.84,
+    "change_since_pct": 1.13,
+    "from_peak_pct": -2.93,
+    "sessions_since": 9,
+    "last_rvol": 0.72,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "BHF",
+    "name": "Brighthouse Financial, Inc.",
+    "picked_on": "2026-12-23",
+    "picked_price": 28.09,
+    "price": 28.33,
+    "change_since_pct": 0.85,
+    "from_peak_pct": -0.35,
+    "sessions_since": 3,
+    "last_rvol": 0.55,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 2
+   }
+  ],
+  "window": 10
+ }
+}
