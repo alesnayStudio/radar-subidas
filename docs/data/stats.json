@@ -2,21 +2,21 @@
  "catalysts": {
   "all": {
    "label": "Todas",
-   "count": 443,
+   "count": 449,
    "horizons": {
     "1": {
-     "n": 440,
+     "n": 443,
      "avg": -0.11,
      "median": 0.0,
-     "win_rate": 49.3,
-     "avg_excess": 0.09
+     "win_rate": 49.2,
+     "avg_excess": 0.1
     },
     "5": {
-     "n": 427,
-     "avg": -0.26,
-     "median": -0.25,
-     "win_rate": 48.0,
-     "avg_excess": 0.22
+     "n": 432,
+     "avg": -0.2,
+     "median": -0.22,
+     "win_rate": 48.1,
+     "avg_excess": 0.27
     },
     "20": {
      "n": 296,
@@ -56,7 +56,7 @@
   },
   "none": {
    "label": "Sin noticia clara",
-   "count": 66,
+   "count": 69,
    "horizons": {
     "1": {
      "n": 66,
@@ -66,11 +66,11 @@
      "avg_excess": -1.25
     },
     "5": {
-     "n": 60,
-     "avg": -2.01,
-     "median": -2.75,
-     "win_rate": 40.0,
-     "avg_excess": -1.8
+     "n": 63,
+     "avg": -1.46,
+     "median": -2.42,
+     "win_rate": 41.3,
+     "avg_excess": -1.26
     },
     "20": {
      "n": 34,
@@ -110,7 +110,7 @@
   },
   "analyst": {
    "label": "Mejora de analista",
-   "count": 45,
+   "count": 46,
    "horizons": {
     "1": {
      "n": 45,
@@ -137,7 +137,7 @@
   },
   "sector": {
    "label": "Movimiento sectorial / macro",
-   "count": 16,
+   "count": 17,
    "horizons": {
     "1": {
      "n": 16,
@@ -147,10 +147,10 @@
      "avg_excess": -1.27
     },
     "5": {
-     "n": 13,
-     "avg": 4.17,
-     "median": 2.91,
-     "win_rate": 69.2,
+     "n": 14,
+     "avg": 4.08,
+     "median": 2.93,
+     "win_rate": 71.4,
      "avg_excess": 2.88
     },
     "20": {
@@ -167,18 +167,18 @@
    "count": 13,
    "horizons": {
     "1": {
-     "n": 12,
-     "avg": -2.58,
-     "median": -2.98,
-     "win_rate": 25.0,
-     "avg_excess": -2.02
+     "n": 13,
+     "avg": -1.93,
+     "median": -2.83,
+     "win_rate": 30.8,
+     "avg_excess": -1.29
     },
     "5": {
-     "n": 10,
-     "avg": 2.05,
-     "median": 1.65,
-     "win_rate": 60.0,
-     "avg_excess": 0.11
+     "n": 11,
+     "avg": 1.27,
+     "median": 1.61,
+     "win_rate": 54.5,
+     "avg_excess": -0.51
     },
     "20": {
      "n": 2,
@@ -218,14 +218,14 @@
   },
   "capital": {
    "label": "Financiación / recompra",
-   "count": 10,
+   "count": 11,
    "horizons": {
     "1": {
-     "n": 9,
-     "avg": -0.06,
-     "median": -0.57,
-     "win_rate": 33.3,
-     "avg_excess": 0.21
+     "n": 10,
+     "avg": -0.07,
+     "median": -0.54,
+     "win_rate": 30.0,
+     "avg_excess": 0.26
     },
     "5": {
      "n": 9,
@@ -329,11 +329,11 @@
    "count": 7,
    "horizons": {
     "1": {
-     "n": 6,
-     "avg": 0.91,
-     "median": 0.84,
-     "win_rate": 50.0,
-     "avg_excess": 1.14
+     "n": 7,
+     "avg": 0.27,
+     "median": -0.65,
+     "win_rate": 42.9,
+     "avg_excess": 0.6
     },
     "5": {
      "n": 6,
@@ -355,21 +355,21 @@
  "appearance": {
   "first": {
    "label": "Primera aparición",
-   "count": 394,
+   "count": 398,
    "horizons": {
     "1": {
-     "n": 391,
+     "n": 394,
      "avg": 0.05,
      "median": 0.01,
-     "win_rate": 50.1,
-     "avg_excess": 0.25
+     "win_rate": 50.0,
+     "avg_excess": 0.26
     },
     "5": {
-     "n": 381,
-     "avg": -0.28,
-     "median": -0.44,
-     "win_rate": 47.0,
-     "avg_excess": 0.28
+     "n": 386,
+     "avg": -0.21,
+     "median": -0.43,
+     "win_rate": 47.2,
+     "avg_excess": 0.34
     },
     "20": {
      "n": 271,
@@ -382,7 +382,7 @@
   },
   "repeat": {
    "label": "Repetidora (2ª vez o más)",
-   "count": 49,
+   "count": 51,
    "horizons": {
     "1": {
      "n": 49,
@@ -433,7 +433,7 @@
  "ath_buckets": {
   "new_ath": {
    "label": "🚀 Nuevo máximo histórico",
-   "count": 32,
+   "count": 35,
    "horizons": {
     "1": {
      "n": 32,
@@ -487,14 +487,14 @@
   },
   "mid": {
    "label": "↗️ Entre un 5% y un 50% por debajo",
-   "count": 202,
+   "count": 204,
    "horizons": {
     "1": {
-     "n": 200,
-     "avg": -0.01,
-     "median": 0.05,
-     "win_rate": 51.5,
-     "avg_excess": 0.26
+     "n": 202,
+     "avg": -0.03,
+     "median": 0.04,
+     "win_rate": 51.0,
+     "avg_excess": 0.25
     },
     "5": {
      "n": 198,
@@ -514,21 +514,21 @@
   },
   "rebound": {
    "label": "↩️ Rebote (más de un 50% por debajo)",
-   "count": 194,
+   "count": 195,
    "horizons": {
     "1": {
-     "n": 193,
-     "avg": -0.09,
-     "median": 0.0,
-     "win_rate": 49.7,
-     "avg_excess": 0.05
+     "n": 194,
+     "avg": -0.06,
+     "median": 0.01,
+     "win_rate": 50.0,
+     "avg_excess": 0.09
     },
     "5": {
-     "n": 182,
-     "avg": -0.7,
-     "median": -1.01,
-     "win_rate": 46.2,
-     "avg_excess": -0.37
+     "n": 187,
+     "avg": -0.55,
+     "median": -0.86,
+     "win_rate": 46.5,
+     "avg_excess": -0.23
     },
     "20": {
      "n": 131,
@@ -543,7 +543,7 @@
  "quality_buckets": {
   "A": {
    "label": "Calidad A",
-   "count": 76,
+   "count": 77,
    "horizons": {
     "1": {
      "n": 76,
@@ -570,7 +570,7 @@
   },
   "B": {
    "label": "Calidad B",
-   "count": 141,
+   "count": 144,
    "horizons": {
     "1": {
      "n": 141,
@@ -597,21 +597,21 @@
   },
   "C": {
    "label": "Calidad C",
-   "count": 225,
+   "count": 227,
    "horizons": {
     "1": {
-     "n": 223,
-     "avg": -0.24,
+     "n": 225,
+     "avg": -0.21,
      "median": -0.09,
      "win_rate": 48.0,
-     "avg_excess": -0.05
+     "avg_excess": -0.01
     },
     "5": {
-     "n": 211,
-     "avg": -0.58,
-     "median": -0.59,
-     "win_rate": 46.4,
-     "avg_excess": -0.36
+     "n": 216,
+     "avg": -0.45,
+     "median": -0.56,
+     "win_rate": 46.8,
+     "avg_excess": -0.23
     },
     "20": {
      "n": 141,
@@ -626,7 +626,13 @@
    "label": "Sin nota",
    "count": 1,
    "horizons": {
-    "1": null,
+    "1": {
+     "n": 1,
+     "avg": -3.58,
+     "median": -3.58,
+     "win_rate": 0.0,
+     "avg_excess": -2.68
+    },
     "5": null,
     "20": null
    }
@@ -645,11 +651,11 @@
      "avg_excess": 0.8
     },
     "5": {
-     "n": 177,
-     "avg": 0.06,
-     "median": -0.14,
-     "win_rate": 46.9,
-     "avg_excess": 0.64
+     "n": 178,
+     "avg": 0.07,
+     "median": -0.12,
+     "win_rate": 47.2,
+     "avg_excess": 0.65
     },
     "20": {
      "n": 140,
@@ -672,11 +678,11 @@
      "avg_excess": 0.02
     },
     "5": {
-     "n": 130,
-     "avg": -0.66,
-     "median": -0.32,
-     "win_rate": 49.2,
-     "avg_excess": 0.35
+     "n": 131,
+     "avg": -0.71,
+     "median": -0.44,
+     "win_rate": 48.9,
+     "avg_excess": 0.3
     },
     "20": {
      "n": 85,
@@ -689,21 +695,21 @@
   },
   "low": {
    "label": "Baja (menos de 40)",
-   "count": 129,
+   "count": 135,
    "horizons": {
     "1": {
-     "n": 126,
-     "avg": -0.86,
-     "median": -0.46,
-     "win_rate": 45.2,
-     "avg_excess": -0.88
+     "n": 129,
+     "avg": -0.82,
+     "median": -0.39,
+     "win_rate": 45.0,
+     "avg_excess": -0.82
     },
     "5": {
-     "n": 120,
-     "avg": -0.3,
-     "median": -0.51,
-     "win_rate": 48.3,
-     "avg_excess": -0.54
+     "n": 123,
+     "avg": -0.05,
+     "median": -0.25,
+     "win_rate": 48.8,
+     "avg_excess": -0.3
     },
     "20": {
      "n": 71,

@@ -13687,12 +13687,12 @@
    "quality": "C",
    "returns": {
     "1": -1.84,
-    "5": null,
+    "5": 2.99,
     "20": null
    },
    "excess": {
     "1": null,
-    "5": null,
+    "5": 2.87,
     "20": null
    }
   },
@@ -13719,12 +13719,12 @@
    "quality": "C",
    "returns": {
     "1": -6.38,
-    "5": null,
+    "5": -6.57,
     "20": null
    },
    "excess": {
     "1": null,
-    "5": null,
+    "5": -6.69,
     "20": null
    }
   },
@@ -13751,12 +13751,12 @@
    "quality": "C",
    "returns": {
     "1": -2.2,
-    "5": null,
+    "5": -0.55,
     "20": null
    },
    "excess": {
     "1": null,
-    "5": null,
+    "5": -0.67,
     "20": null
    }
   },
@@ -13783,12 +13783,12 @@
    "quality": "C",
    "returns": {
     "1": 4.3,
-    "5": null,
+    "5": 18.82,
     "20": null
    },
    "excess": {
     "1": null,
-    "5": null,
+    "5": 18.7,
     "20": null
    }
   },
@@ -13815,12 +13815,12 @@
    "quality": "C",
    "returns": {
     "1": 3.11,
-    "5": null,
+    "5": 10.55,
     "20": null
    },
    "excess": {
     "1": null,
-    "5": null,
+    "5": 10.43,
     "20": null
    }
   },
@@ -14102,12 +14102,12 @@
    "thermo": 48,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -0.19,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 0.71,
     "5": null,
     "20": null
    }
@@ -14134,12 +14134,12 @@
    "thermo": 48,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": 5.83,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 6.73,
     "5": null,
     "20": null
    }
@@ -14165,6 +14165,198 @@
    "spy_change": -0.31,
    "thermo": 48,
    "quality": null,
+   "returns": {
+    "1": -3.58,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": -2.68,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "AVPT",
+   "name": "AvePoint, Inc.",
+   "rank": 1,
+   "score": 37.6,
+   "price": 22.04,
+   "change_pct": 13.49,
+   "rvol": 2.59,
+   "catalyst": "sector",
+   "catalyst_label": "Movimiento sectorial / macro",
+   "appearance": 1,
+   "ath_status": "new_ath",
+   "pct_from_ath": -3.08,
+   "close_strength": 0.75,
+   "day_gap": 3.4,
+   "size_pts": 3.3,
+   "avg_dollar_vol": 63.3,
+   "spy_change": -0.9,
+   "thermo": 45,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "NTSK",
+   "name": "Netskope, Inc.",
+   "rank": 2,
+   "score": 35.1,
+   "price": 44.88,
+   "change_pct": 8.17,
+   "rvol": 1.5,
+   "catalyst": "analyst",
+   "catalyst_label": "Mejora de analista",
+   "appearance": 2,
+   "ath_status": "new_ath",
+   "pct_from_ath": -1.06,
+   "close_strength": 0.85,
+   "day_gap": 2.43,
+   "size_pts": 6.4,
+   "avg_dollar_vol": 389.4,
+   "spy_change": -0.9,
+   "thermo": 45,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "S",
+   "name": "SentinelOne, Inc.",
+   "rank": 3,
+   "score": 34.1,
+   "price": 39.41,
+   "change_pct": 7.74,
+   "rvol": 2.71,
+   "catalyst": "capital",
+   "catalyst_label": "Financiación / recompra",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -49.82,
+   "close_strength": 0.51,
+   "day_gap": 2.98,
+   "size_pts": 5.7,
+   "avg_dollar_vol": 475.5,
+   "spy_change": -0.9,
+   "thermo": 45,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "BB",
+   "name": "BlackBerry Limited",
+   "rank": 4,
+   "score": 31.4,
+   "price": 14.46,
+   "change_pct": 11.66,
+   "rvol": 2.99,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 2,
+   "ath_status": "rebound",
+   "pct_from_ath": -90.24,
+   "close_strength": 0.82,
+   "day_gap": 5.56,
+   "size_pts": 4.6,
+   "avg_dollar_vol": 212.1,
+   "spy_change": -0.9,
+   "thermo": 45,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "RBRK",
+   "name": "Rubrik, Inc.",
+   "rank": 5,
+   "score": 26.8,
+   "price": 164.62,
+   "change_pct": 10.17,
+   "rvol": 2.04,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "new_ath",
+   "pct_from_ath": -1.51,
+   "close_strength": 0.83,
+   "day_gap": 2.4,
+   "size_pts": 7.7,
+   "avg_dollar_vol": 590.5,
+   "spy_change": -0.9,
+   "thermo": 45,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "OSPN",
+   "name": "OneSpan Inc.",
+   "rank": 6,
+   "score": 13.1,
+   "price": 29.04,
+   "change_pct": 7.36,
+   "rvol": 1.78,
+   "catalyst": "none",
+   "catalyst_label": "Sin noticia clara",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -34.37,
+   "close_strength": 0.67,
+   "day_gap": 1.33,
+   "size_pts": 0.1,
+   "avg_dollar_vol": 20.2,
+   "spy_change": -0.9,
+   "thermo": 45,
+   "quality": "A",
    "returns": {
     "1": null,
     "5": null,
