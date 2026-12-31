@@ -1,0 +1,750 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T21:41:05+00:00",
+ "market_state": "POST",
+ "filters": {
+  "min_change_pct": 6.0,
+  "min_market_cap": 1000000000,
+  "min_price": 5.0,
+  "min_dollar_volume": 10000000,
+  "min_rvol": 1.5
+ },
+ "universe": {
+  "raw_gainers": 5,
+  "passed_filters": 4
+ },
+ "market": {
+  "SPY": {
+   "label": "S&P 500",
+   "change_pct": -0.85
+  },
+  "QQQ": {
+   "label": "Nasdaq 100",
+   "change_pct": -1.06
+  },
+  "IWM": {
+   "label": "Russell 2000",
+   "change_pct": -0.96
+  }
+ },
+ "sentiment": {
+  "score": 40,
+  "label": "Débil",
+  "icon": "🌧️",
+  "parts": [
+   {
+    "key": "trend",
+    "label": "Tendencia",
+    "score": 46,
+    "text": "S&P 500 +0.4% vs media 20 sesiones, -1.4% vs media 50"
+   },
+   {
+    "key": "momentum",
+    "label": "Impulso",
+    "score": 31,
+    "text": "S&P 500 -1.5% en 5 sesiones"
+   },
+   {
+    "key": "fear",
+    "label": "Calma (VIX)",
+    "score": 72,
+    "text": "VIX 17.7 (menos de 15 = calma, más de 25 = miedo)"
+   },
+   {
+    "key": "breadth",
+    "label": "Amplitud",
+    "score": 0,
+    "text": "5 acciones subieron más del 6%"
+   },
+   {
+    "key": "follow",
+    "label": "Seguimiento",
+    "score": 49,
+    "text": "Las selecciones de las últimas 5 sesiones: -0.0% de media al día siguiente (16)"
+   }
+  ]
+ },
+ "score_weights": {
+  "move": 20,
+  "rvol": 30,
+  "catalyst": 30,
+  "close": 10,
+  "size": 10
+ },
+ "top": [
+  {
+   "symbol": "TGB",
+   "name": "Trekor Metals Limited",
+   "exchange": "NYSE American",
+   "price": 7.19,
+   "day_high": 7.33,
+   "prev_close": 5.79,
+   "change_pct": 24.18,
+   "gap_pct": 18.48,
+   "close_strength": 0.71,
+   "volume": 22699982,
+   "avg_volume": 3896452,
+   "rvol": 5.83,
+   "dollar_volume": 163212871,
+   "market_cap": 2637117184,
+   "pe": 47.93333,
+   "pct_from_52w_high": -26.78,
+   "above_sma50": true,
+   "above_sma200": false,
+   "earnings_ts": 1802898000,
+   "market_time": 1798750800,
+   "market_date": "2026-12-31",
+   "market_state": "POST",
+   "score": 68.3,
+   "news": [
+    {
+     "title": "Metals Stocks Surge as Mining Names Lead Thursday's Midday Movers",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZklma3ZGS2RKdmk1bWwzdzNGMW1lMTRYVWxnWXpuQ3lOd2F2ZWZocGE3RVpMZDdTb2x3R0p1U1RpVlliOElTR2VaSVZUbjJlNGlHOXR1b01rWTEtZ3pxYjVFUDVSaEVHVGF1ZkpFcTJLdzRsbVFLSDNlQVd4VHI5blcxeHl6NGNncXdfODRsajJ3U090cndBLXQ0VjRyVEJuQ1hpQXFXTVBNR2VVc0w3cWo1Zw?oc=5",
+     "published": "2026-12-31T17:25:00+00:00"
+    },
+    {
+     "title": "Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNGRxOW5vcEk2Z0IyOXlfQWROanVWLWNVbXg0TkhpYmhMNC00SHpFSjBIMk1yVVJUa3dubnhOOXRXenJheVdHajNKblJfcWgtUkR2aTlWMmNHbzRNaWZORTIwYzVla05qTW9DS1R5WVd4SUxULUxvWVlheThrQ0NJOHlpQzkwM1pTc1pBNGducUtPVWhCbGZ0TFNramYtY01LQWlXZWVrYnljQUhGUkE0X1ZLTVJDcWZQMXZWLUhzWUh1S19yMHBjMnVtNUtfUFdqSmxHUm5WUlNpVVk?oc=5",
+     "published": "2026-12-31T16:33:54+00:00"
+    },
+    {
+     "title": "Why Is Taseko (TGB) Stock Up Today? Trekor and the Tariff",
+     "source": "FourWeekMBA",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSjl3WVJEdDBXcHQ5OUM4NkxDeTdHM1Zic1pEUUhqeGxFck1oaG44NnVZal85WnYtX25ESzFFc0pKSmpGM1FqS0wyVnZ3cWVEUWNLQjFrdmZfMlZwRDRzcGdkbFhzeXdkeVE?oc=5",
+     "published": "2026-12-31T16:33:51+00:00"
+    },
+    {
+     "title": "TGB Stock Jumps 26% as Copper Tariff Lifts Miners",
+     "source": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUF91d3p6N3lQQXpCU3dMZG9oNVdrYnpXRmFtX0YySms4ajYzOXVPd0VGekhFdzBXSFY3d2UzcXVPNXN4VFVpVlg4NEwzRGYtWlpYb0JsTEg5akRLeWczTmQ0d0hZZEhlT2ZkZm4yMlJnTVA3d0xROGM5SW1qZ09MampuUFZ3aVJLMDJXdXN4TC0?oc=5",
+     "published": "2026-12-31T16:32:02+00:00"
+    },
+    {
+     "title": "Trekor Metals Shares Climb 26% Ahead of US Copper Tariff",
+     "source": "TOKENPOST",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ENVpzVThJdW5YbnNRMm5Ea09VNnIxOGdkUEdNU3lIR1A0cFF3aHZMaTkxSXZfbWljZFZNTzU0OHlteDdTMUJTTzluODEtTDk3UmswY3Bfc2c2dw?oc=5",
+     "published": "2026-12-31T15:38:45+00:00"
+    },
+    {
+     "title": "Trekor Metals leaps 26% amid refined-copper tariff attention (TGB)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXhkLXV2eG0xM0k0VWNMMVdXbGcwdWxtbU5SLTBNVFN4RFVBVHdPQS1vMl92elpPMmxZNUdPbC1oWXBIbWJ4NFVzbVlmMnZ3WWU4WTZVS0dGV1R6UkNaUURTeWo4QnpWZ1FOZl9XcXhZTmszd2g4WEJBdmkwZm51c1JrNEprR2pkOEljVFhhejBDWUt0aXR0aXV0X0trUDk0bG5GemVfc1M?oc=5",
+     "published": "2026-12-31T15:28:50+00:00"
+    },
+    {
+     "title": "Trekor Metals Stock Surges As Trump's 15% Copper Tariff Takes Effect January 1",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS3pvUVE5TkJZaHFvd1BYM1RhU2xiOS1hXzhrcTg3emdTSHFJNS1QdzNWVWxYZmFmbEg1MFhuOEN6Nk9sQjcwV2hicW9qa3BYZDJIQy1XMG04STRtVWZMcE8tRVFrX0ppQmY4ZXpIVzd3UDVPRE12Vm0tR3pac25YOTBuMUI0ZmRteUVldThXc1JOM215eExDS2ZBMVpScHFmR3BNVllhZzVrZDg4UlV6bDEybkoxdTdSMms3dnA5Z1B4UEI5V19mN1VFNmRKMVE3akE?oc=5",
+     "published": "2026-12-31T15:17:52+00:00"
+    },
+    {
+     "title": "Top Movers: Metals Surge as Miners Lead Thursday's Gainers",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODBhZ081ZEJ5UzJZdHN0WUNMVENHTndQWlRRNlhtb3Z6bkhteVZXbjk4bFpuYkdIeVBoRFpGVTljWHFmeVNLUllYZmhIWE5tT2hQc2xYTVk4RE9hbTdjeUFENU1lcG9aZ3lSQTVvck1WcmMyUFVMSzM5aWhJME5tR0pucjJaMmxvTzlXeUpmMFNJQ292eXBxc2MwTXhlSXhhMzFYcFFNVUs?oc=5",
+     "published": "2026-12-31T21:25:00+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.96
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 18.2,
+    "rvol": 28.9,
+    "catalyst": 12.0,
+    "close": 7.1,
+    "size": 2.1
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -54.71,
+    "ath": 15.88,
+    "ath_date": "1994-03-22",
+    "prior_ath": 15.88,
+    "listed_since": "1992-03-25",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 3,
+    "max": 9,
+    "piotroski": "4/9"
+   }
+  },
+  {
+   "symbol": "FCX",
+   "name": "Freeport-McMoRan Inc.",
+   "exchange": "NYSE",
+   "price": 56.3,
+   "day_high": 57.5,
+   "prev_close": 50.03,
+   "change_pct": 12.53,
+   "gap_pct": 11.53,
+   "close_strength": 0.4,
+   "volume": 42414236,
+   "avg_volume": 13302996,
+   "rvol": 3.19,
+   "dollar_volume": 2387921487,
+   "market_cap": 80786898944,
+   "pe": 23.65546,
+   "pct_from_52w_high": -29.84,
+   "above_sma50": true,
+   "above_sma200": false,
+   "earnings_ts": 1800538200,
+   "market_time": 1798750957,
+   "market_date": "2026-12-31",
+   "market_state": "POST",
+   "score": 43.3,
+   "news": [
+    {
+     "title": "Freeport-McMoRan stock backed by Goldman Sachs on copper tariff gains",
+     "source": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZHBCWkgwcEtkUmZaMGxuWnRQOFdOSFJ6MFZYYzNBM1hXNWp4WmczSVAycEJJNnJGcUJENkdiODQzZ0xwYzRjNHRqRWJwS0ZWaFhvcjR4Tk5seVFXZHA4THRpclZYcTU5aTlScnNUQjFnU2hfUnpfejVONjdqRmVnSldDNExMNlpWaXp2TFBnOEZCZFVoazlBMW1XTGlXWWh5dTk3NzRraXFScEZKZkFVVEpxVzZOdF9fVkkzMkN3Z1VSNGNSR09mVg?oc=5",
+     "published": "2026-12-31T20:31:11+00:00"
+    },
+    {
+     "title": "Freeport-McMoRan stock rises after US copper tariff announcement",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWFwUk8xSVlidjZ3cnhhektScWtOUHVNQmZRQkZYcHJJNWhSd2FEWXZacDdhSFJTSktPU2s1S3ZqMm9EcFk1UU1wQ0hid2pYd0hMaFVVWlB4azc0c1I3VXpHUHpQbElrVkZ4b0cyYjhZdGtFd25NRUItWTRlV0RySWNLaE5GUVdmUzVLZmNDQU5ySmFoQy01SGRsdWpTaGZNRDRpZGl4S0kwTlJ3cmppelNRMFZMTERFMEdFaXRWNDlDY2xOdnc?oc=5",
+     "published": "2026-12-31T15:16:32+00:00"
+    },
+    {
+     "title": "Freeport-McMoRan Jumps Nearly 13% as Trump Proclamation Sets Copper Tariffs",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WZ1FhUlczSmJBX3QteE5DSHFPc3ZPRmRWUThpRkVSS210S192TWpRVnhpZFhCeWMwOFF3MlBvNDhCbkFnUlllTGc2eHU4TXBOOHdkMzdIb1Vlam9LRW9uS053?oc=5",
+     "published": "2026-12-31T15:01:00+00:00"
+    },
+    {
+     "title": "Freeport-McMoRan, Micron, MSTR, Norwegian, United, Okta, and More Stocks That Explain Today’s Market",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52ZXg2bWNKWTZEV1JvMzl5T0FvVkZLLTlmMjA2YnBZTlcwaHlPU3dpRUNzd0NxYmhncktuU1JhdjVWZGd3OHI4VF9CUWo1M1F1R1BzOVYzTHhkX0d0OGd6c1JzdDY?oc=5",
+     "published": "2026-12-31T21:20:00+00:00"
+    },
+    {
+     "title": "Who Owns Freeport-McMoRan (FCX)? BlackRock Held 8.5%",
+     "source": "FourWeekMBA",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wRlZvMGx0eWI1dTJuVlNjSUJfNUExTFNOdEd4N3dtOWxhcVNHc19VVzRodXhZRTU2MkdlZFRVUUg4X0pTY0hKanQyNHlWQk94M0R0aDFVb2VqZWI4Mncw?oc=5",
+     "published": "2026-12-31T15:57:30+00:00"
+    },
+    {
+     "title": "Freeport-McMoran (FCX) call put ratio 4 calls to 1 put with a focus on January 55, 60 and 65 calls as share price up 13.2%",
+     "source": "StreetInsider",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JeDJMWUlQYnRZRjFaekpyZUE3MjN0Vi1wOWxnWUx3RzJvRFZBWEUzaDBpR20xUTUyV2gzeXJaZXJOaFpLYXcycHRSUndtdHpNOHctajJQZmJkNnlxMjJnRFRkRW91dWRrSVdZOA?oc=5",
+     "published": "2026-12-31T15:45:00+00:00"
+    },
+    {
+     "title": "Freeport-McMoRan (NYSE:FCX) Shares Gap Up - Time to Buy?",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclhlWTB1Vl9DaTMyS3VjTThsMHE5Z0d2Xy1lY19ZOWMzb3FRc0xqTjZMTWU2VU55RHl6TzFyc3ZrRXBfckFQX1BYN0tYcW5XSW5nbDJ4ZW9CSTV1bW0za3V4UmJCVlk3Yml4VEpaNUxkaTBzeVYySzVvM1cxNjJzT2FyejYzQWFFVEZVMERnaEpueExyOWN1ZXlNd1VNMkdKeTNhLXFYcHlmT1dINU0tVw?oc=5",
+     "published": "2026-12-31T15:43:41+00:00"
+    },
+    {
+     "title": "Concorde International, Freeport-McMoRan, Hudbay Minerals And Other Big Stocks Moving Higher On Thursday",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOM3FuQVhWZmM3NmlxR25RVXVpcEN5d3VUWU1LZy1laVBZRUxRbk9PM2tyODM3SHlrblhyb3VrcVlLWWNCZGR5ZE1VTS1qdk9iZkFJanpGNEVFUUJkVUpPTXZmWndvOW14TS1raVpEdTFuN3Fxc0JkRTBLejZPYXVKaGUtWml4QThNWGc3dmlYYXBQYXdadUVaemoyeERzd05QVndWemh5Mk0yaTNydTRnZTRrQ1AzUUFnYkFSYmZmaThROUxvdE1oSFpPRlFuSzZBelBpSW1UQ0Vjb3AtSzZsUWQzQmlXV3dOWW1jeDBnYmN1aGVjR3c?oc=5",
+     "published": "2026-12-31T15:39:17+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.42
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 6.5,
+    "rvol": 11.3,
+    "catalyst": 12.0,
+    "close": 4.0,
+    "size": 9.5
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -29.84,
+    "ath": 80.24,
+    "ath_date": "2026-08-26",
+    "prior_ath": 80.24,
+    "listed_since": "1995-07-10",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "B",
+    "points": 5,
+    "max": 9,
+    "piotroski": "6/9"
+   }
+  },
+  {
+   "symbol": "HBM",
+   "name": "Hudbay Minerals Inc.",
+   "exchange": "NYSE",
+   "price": 20.44,
+   "day_high": 20.53,
+   "prev_close": 18.08,
+   "change_pct": 13.05,
+   "gap_pct": 10.34,
+   "close_strength": 0.85,
+   "volume": 10778627,
+   "avg_volume": 4715858,
+   "rvol": 2.29,
+   "dollar_volume": 220315136,
+   "market_cap": 9078443008,
+   "pe": 13.359478,
+   "pct_from_52w_high": -36.42,
+   "above_sma50": true,
+   "above_sma200": false,
+   "earnings_ts": 1803043800,
+   "market_time": 1798750802,
+   "market_date": "2026-12-31",
+   "market_state": "POST",
+   "score": 37.7,
+   "news": [
+    {
+     "title": "Hudbay Minerals Jumps as Copper Tariff Sparks Rally in Miners",
+     "source": "Quiver Quantitative",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWNwQTcwdUhnWDRNU0xuRGlUbDRoWUpoc0RZVjY0Mk1BTFdJR1lSUlp0WmtfY1RDUGRHNzZJZ3VmM0FkZmJyVVZXY1UxNlVJVnQyOFhFdWZ1SlRvZlFGNEMyR0FUR202bXdfaUoyYTNQMGx5QS1ZYnFMaWJJNDZ3cC15M2M3ckpjLWhpMGFsaTE1Zmk3ajBRMDBB?oc=5",
+     "published": "2026-12-31T17:33:00+00:00"
+    },
+    {
+     "title": "Hudbay Minerals (TSX:HBM) Is Affected By New 15% US Copper Tariffs",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORW5NZ2h4XzEzUjhTQTRaS1lPbkNYMGw2b0k4Yk11YXhmXzFTMDZsSGlLR3VrcTZoQ1FkbHBTb1o4ZkpST0ZHcTdCbXBLLU85cmpacE1pbGNYWlpPOXhqR28zTlhsRkdMYjJ6NmRYY2RrNDJPNk5CM0cxVm9wTzU3cHd5Ukt4MGFmbHBLLWJNVy1BLUN3Q2IyeERLTFUwUk5ZTkVmeTFnT193djg2OVJzSDhUaGlpWi0tZFh6d0VzOThnemVLZFJlOEh6dDZkNkhudmNFdtIB2gFBVV95cUxOb0gybXpRTlpkNDR0X3Vnejgwc05KMUtWVDdpc3MxRUtuMmNCX1U0Ujh0SEoyOE1CTkl5UjJBNklYWTNUMm42ekIzeWw1ZF9XTnhVSkZpRmJuMzJYelY1TUNiWm9HN2VhTzFXd1RaWXEwcElCVVB4WG1KMlFSbWtIWFNFTXVKaXFZZXJ1UEtnRHhhcV9rNlNJaXhGWnlQVUlEN3BpSlA5ZTR0UFpKQU00eWs5ZVlyWFRmZzZvZ0RGWUhsX0F0LUg0Y0ZuYmtScTg4YzhNaHhPVTRpZw?oc=5",
+     "published": "2026-12-31T12:11:29+00:00"
+    },
+    {
+     "title": "Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXVYNnhTQW5oU3pNcC1VYXF2aklGMUc5U1VPRzkxOVJrQ0h6WUJCNkpKQjJDdzgyeUk0aEE1WmJhYUdoR2dBU1h0NTY5WTc5azFSV2JwSk1sT0pldmVLT3lsWVk1Ymhsb1prWXhjaFhCZ19PQ3dockZEMkFJWVhpb2tJVl82cTBnVDE3TERCeTk3YzBHRExZbjJNakpscHE5UWRmd3pQcE9IWFFG?oc=5",
+     "published": "2026-12-31T09:50:51+00:00"
+    },
+    {
+     "title": "Is Hudbay Minerals Stock Now A Different Bet?",
+     "source": "Trefis",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGZvTWx1TmFjMnJVYXRkdzRpR25PY2ZfMkZrSDBGMlIzdmNFQnRBSU5wNXNkLTlvQVNxeUdFbGxTdEN5X05kZE1xUGVWWFI4bkx0NVhJaUFCS1VpcFFpc1B1M202d3R3Mlg0RjJYSVBreDZNRGQxRTE0dkRmRnFFdzhObU9Qa21YRUlST1c0MEJVMnl4M05xZTJ4b0M1bzdTbXlFQU1ZOA?oc=5",
+     "published": "2026-12-31T20:22:00+00:00"
+    },
+    {
+     "title": "Concorde International, Freeport-McMoRan, Hudbay Minerals And Other Big Stocks Moving Higher On Thursday",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOM3FuQVhWZmM3NmlxR25RVXVpcEN5d3VUWU1LZy1laVBZRUxRbk9PM2tyODM3SHlrblhyb3VrcVlLWWNCZGR5ZE1VTS1qdk9iZkFJanpGNEVFUUJkVUpPTXZmWndvOW14TS1raVpEdTFuN3Fxc0JkRTBLejZPYXVKaGUtWml4QThNWGc3dmlYYXBQYXdadUVaemoyeERzd05QVndWemh5Mk0yaTNydTRnZTRrQ1AzUUFnYkFSYmZmaThROUxvdE1oSFpPRlFuSzZBelBpSW1UQ0Vjb3AtSzZsUWQzQmlXV3dOWW1jeDBnYmN1aGVjR3c?oc=5",
+     "published": "2026-12-31T15:39:17+00:00"
+    },
+    {
+     "title": "Why Is Hudbay Minerals Stock Surging on Thursday?",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTJ2azM3WENQc2FEYU5mU2N1VlVRb201Z3pwY19XajJQZ0stLW1aZkZYX0RwQVZHMWZ5T2c0aW5BYWFQZmwybHlPZUdrZUQwNUI1c1M0VXVsV0kxR3dyOVd4RVJHR2FrbHhtQnlpWGtsaVY4aFBjMTZ4UVdvbmNpQ3NtNmxqcEF0U2xiMU1XbnZwZ1V5QUZzOE9wQUNoS1ZqMWRGOWhWVmVJTDA?oc=5",
+     "published": "2026-12-31T14:45:17+00:00"
+    },
+    {
+     "title": "Hudbay and Mitsubishi approve $2.07bn Copper World project in Arizona",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQjY4SUN2NEFlWWJteDJnMGd1Q2VBU1puSnpJVzd5M2ppc1B5RHo1c1ZCd1BqQWZDNmplUFc5dXNMOU81b2dSdlNQbHRNeWF3dGFvUDN4ZnljTUJ5RFJ4Yk5kTGkzWUlCaGcyNUU4aXdqSlhISFBTeG52MkxVSGhyUzZQV0FYeGpwVmQtaGJ4VGg4UVl2M29obTViV0NWZTRjeDlBRXBtdjlQSWF4X25OQXpSaVdUR1h0WFE?oc=5",
+     "published": "2026-12-31T11:41:08+00:00"
+    },
+    {
+     "title": "Why is HudBay Minerals stock surging today? By Investing.com",
+     "source": "Investing.com Australia",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTBtT0FzQjZwanA5bXB6aU11N0xNdkhoRWpRSmtEdnMtRXJVSmFNNnJ5U01LWHdEVGZLOXZPZTRCTE1Zb2ZLVnZWZ0lZMVc0QzFkU1BWU0FvbTVPLXd3T2ExTWFnQ1B5ZmEwVk96ZXo2alR3RHNxRnpZQmRxY3BpZlNZU1ZjQXp3bURlZHNNS0dud0RRR3c3Zkg5dGc2c1lvQnU4YUFB?oc=5",
+     "published": "2026-12-31T10:04:47+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.42
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 7.1,
+    "rvol": 5.3,
+    "catalyst": 12.0,
+    "close": 8.5,
+    "size": 4.8
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -36.42,
+    "ath": 32.15,
+    "ath_date": "2026-06-02",
+    "prior_ath": 32.15,
+    "listed_since": "2009-02-13",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "A",
+    "points": 6,
+    "max": 8,
+    "piotroski": "7/9"
+   }
+  },
+  {
+   "symbol": "HUN",
+   "name": "Huntsman Corporation",
+   "exchange": "NYSE",
+   "price": 8.09,
+   "day_high": 8.12,
+   "prev_close": 7.59,
+   "change_pct": 6.59,
+   "gap_pct": 1.45,
+   "close_strength": 0.93,
+   "volume": 8651780,
+   "avg_volume": 2982847,
+   "rvol": 2.9,
+   "dollar_volume": 69992900,
+   "market_cap": 1418454912,
+   "pe": null,
+   "pct_from_52w_high": -49.72,
+   "above_sma50": false,
+   "above_sma200": false,
+   "earnings_ts": 1802811600,
+   "market_time": 1798750835,
+   "market_date": "2026-12-31",
+   "market_state": "POST",
+   "score": 29.0,
+   "news": [
+    {
+     "title": "Olin proposes $1.4 billion PVC plant in Freeport ahead of $14 billion merger with Huntsman",
+     "source": "KHOU",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWEJXTzFTX01vMlk1YW1oOERyTFRadk5MbzAyTlRpOXRlLUZ6OTU3V0lPbDdvbkk1SjFMUmo2ZzNqSnFFMU1FaGczYnRyTXYwV0Ffb3lOLTBDbUlmYXV1OXNoM25ZNXFLSHM4YTg0bjd5ZkRCcWNpMXdGMnExVk13S0lKUTBDZlN1ZHhGNVQwN21kODRveS0tbERqUk1zdW1uaWdOZWpYeVB4UUQzdnlZWWIzVDBuOUk4YTB0cDB3OXJwMGl0dDJrMGlxR1dtc3pFcWd3NUxMQTRvZi1VVFVEUThXZk5DbXV4OWFnemwwWXM5QXZLQXR2V0tWMGxhY3lEN2c?oc=5",
+     "published": "2026-12-31T14:40:51+00:00"
+    },
+    {
+     "title": "Huntsman stock: Olin merger set for January 4, 2027 close",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmpIaW9nRzhRRnBDMUh0akhOanVyNEE3VHFOMGExT1N5bk1YOFltN2tILWhsTkJrazVNZzRGc3NnbG9CaW9hYU1ickF4WXRUSzRiTzFmdFd5bWhzMUNSWFUtY3hvR25OZmZZSjdlSmN5aDFsZG1SY3hDRzBZbTFGWkVJU0ItU1AzMm1OZ2xBb1V1dlJrMGxCOWRQeG9kS0trWmhKMnhnTGRaM1FNWlo4WlEwaU8?oc=5",
+     "published": "2026-12-31T01:52:11+00:00"
+    },
+    {
+     "title": "Huntsman (NYSE:HUN) Stock Falls 3% Today as Chemical Stocks Slide Ahead of the Olin Merger Close",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVVhNHlmYy1pNTkwcFRqNUI1MG9SWUFHTVlCS1B0b0FuQ3ZoT1ZxbDZyQXVEVzFnQ0VQRFlTamJTLWNlWnJFUDVPbF9vXzNTZFdCTHhGUkFHZFhWRFhuNUdkZ2tLS1I5VzF1a1JJU2wtYjNYUlB1S3dNc3RlcEdtTG5kb3lOTHI1V3VWLTVGZFQ2OW45Zkc0SEVSdWxJUWZOdkNvMXFSZ3lSZWNnS05IVWc1Umtudm9vMGh4NkhKOThUSU01alRMSw?oc=5",
+     "published": "2026-12-30T18:43:00+00:00"
+    },
+    {
+     "title": "Huntsman (NYSE:HUN) Stock Price Up 6.2% - What's Next?",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2lPUE9tTHk3UGRia1Z1bU40WVc0VWh5amNtX2FkWGdiRDNPd3FOTVZGQUlTakhKQkNPYWN5ZUM4blNNV1d6ZFV3Q0ZqRk9GX1Y2Qm9LcnRlM1lRY2xxazB2amVTekduLXpfNTVCVzIwdnBORW9KdG42YVRjVzB1UFVHYUxWUm1hQmJIVGQ4ZmFYemExdC14TmhqOWZjblU4bmp5M1VFejN0UQ?oc=5",
+     "published": "2026-12-31T16:15:43+00:00"
+    },
+    {
+     "title": "Jefferies maintains Huntsman at Buy, raises price target to $12 from $11",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHlmMUZYd1Z3TEpMdUxfZ1dxbWt1eE1UU21CZ2czTlJsUVloLWMyWnRGdWxpQlh3cWRSYU1aS3N1U21fbi12WXhfNEdIaWMwVzlMTDNCcmgzM0VTVVZYQkxRY2xNeEhNTnBrbVh4N2kzZERlZEFsUjJSWjFfRklHTFU4Mml0VjRtSjFGd2REN2VOYy1ZT1AxV2tyNW42aUNNdndMc2dHbEJNMnFacGJSelhjMEdsSzZnTzAzODlXRzhXQVlVY0tfZ21fcw?oc=5",
+     "published": "2026-12-29T18:45:49+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "takeover",
+    "label": "OPA / la compran",
+    "quality": 0.3,
+    "note": "Si la compran, el precio se queda pegado al de la oferta: poco recorrido.",
+    "confidence": 0.3
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 0.6,
+    "rvol": 9.3,
+    "catalyst": 9.0,
+    "close": 9.3,
+    "size": 0.8
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -80.58,
+    "ath": 41.65,
+    "ath_date": "2022-02-22",
+    "prior_ath": 41.65,
+    "listed_since": "2005-02-14",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 1,
+    "max": 9,
+    "piotroski": "3/9"
+   }
+  }
+ ],
+ "extras": [],
+ "holding_up": {
+  "tracked": 54,
+  "items": [
+   {
+    "symbol": "NAT",
+    "name": "Nordic American Tankers Limited",
+    "picked_on": "2026-12-22",
+    "picked_price": 7.39,
+    "price": 8.21,
+    "change_since_pct": 11.1,
+    "from_peak_pct": 0.0,
+    "sessions_since": 6,
+    "last_rvol": 0.49,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "RDWR",
+    "name": "Radware Ltd.",
+    "picked_on": "2026-12-18",
+    "picked_price": 47.5,
+    "price": 52.15,
+    "change_since_pct": 9.79,
+    "from_peak_pct": -0.74,
+    "sessions_since": 8,
+    "last_rvol": 0.66,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "ATEN",
+    "name": "A10 Networks, Inc.",
+    "picked_on": "2026-12-18",
+    "picked_price": 44.19,
+    "price": 47.98,
+    "change_since_pct": 8.58,
+    "from_peak_pct": -2.4,
+    "sessions_since": 8,
+    "last_rvol": 0.5,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "MRNA",
+    "name": "Moderna, Inc.",
+    "picked_on": "2026-12-17",
+    "picked_price": 242.05,
+    "price": 255.01,
+    "change_since_pct": 5.35,
+    "from_peak_pct": -1.87,
+    "sessions_since": 9,
+    "last_rvol": 0.54,
+    "catalyst_label": "Biotech / FDA / ensayo",
+    "appearances": 1
+   },
+   {
+    "symbol": "ALM",
+    "name": "Almonty Industries Inc.",
+    "picked_on": "2026-12-23",
+    "picked_price": 9.21,
+    "price": 9.65,
+    "change_since_pct": 4.78,
+    "from_peak_pct": 0.0,
+    "sessions_since": 5,
+    "last_rvol": 0.68,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "EXK",
+    "name": "Endeavour Silver Corp.",
+    "picked_on": "2026-12-16",
+    "picked_price": 7.79,
+    "price": 8.08,
+    "change_since_pct": 3.72,
+    "from_peak_pct": -7.87,
+    "sessions_since": 10,
+    "last_rvol": 1.06,
+    "catalyst_label": "OPA / la compran",
+    "appearances": 1
+   },
+   {
+    "symbol": "NLST",
+    "name": "Netlist, Inc.",
+    "picked_on": "2026-12-28",
+    "picked_price": 6.25,
+    "price": 6.48,
+    "change_since_pct": 3.68,
+    "from_peak_pct": -2.99,
+    "sessions_since": 3,
+    "last_rvol": 1.21,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "MP",
+    "name": "MP Materials Corp.",
+    "picked_on": "2026-12-22",
+    "picked_price": 40.83,
+    "price": 42.14,
+    "change_since_pct": 3.21,
+    "from_peak_pct": -1.47,
+    "sessions_since": 6,
+    "last_rvol": 0.7,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "TRMB",
+    "name": "Trimble Inc.",
+    "picked_on": "2026-12-16",
+    "picked_price": 55.48,
+    "price": 57.18,
+    "change_since_pct": 3.06,
+    "from_peak_pct": -1.9,
+    "sessions_since": 10,
+    "last_rvol": 0.49,
+    "catalyst_label": "Evento corporativo (índice, spin-off, activista, permiso)",
+    "appearances": 1
+   },
+   {
+    "symbol": "BHF",
+    "name": "Brighthouse Financial, Inc.",
+    "picked_on": "2026-12-23",
+    "picked_price": 28.09,
+    "price": 28.82,
+    "change_since_pct": 2.6,
+    "from_peak_pct": -0.28,
+    "sessions_since": 5,
+    "last_rvol": 0.54,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 2
+   },
+   {
+    "symbol": "KMX",
+    "name": "CarMax, Inc.",
+    "picked_on": "2026-12-17",
+    "picked_price": 56.29,
+    "price": 57.44,
+    "change_since_pct": 2.04,
+    "from_peak_pct": -5.85,
+    "sessions_since": 9,
+    "last_rvol": 0.68,
+    "catalyst_label": "Resultados trimestrales",
+    "appearances": 1
+   },
+   {
+    "symbol": "RBRK",
+    "name": "Rubrik, Inc.",
+    "picked_on": "2026-12-30",
+    "picked_price": 164.62,
+    "price": 167.97,
+    "change_since_pct": 2.03,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.76,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "IONQ",
+    "name": "IonQ, Inc.",
+    "picked_on": "2026-12-29",
+    "picked_price": 32.05,
+    "price": 32.49,
+    "change_since_pct": 1.37,
+    "from_peak_pct": -4.22,
+    "sessions_since": 2,
+    "last_rvol": 2.82,
+    "catalyst_label": "Evento corporativo (índice, spin-off, activista, permiso)",
+    "appearances": 1
+   },
+   {
+    "symbol": "RBLX",
+    "name": "Roblox Corporation",
+    "picked_on": "2026-12-21",
+    "picked_price": 78.08,
+    "price": 78.7,
+    "change_since_pct": 0.79,
+    "from_peak_pct": -0.44,
+    "sessions_since": 7,
+    "last_rvol": 0.52,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 2
+   },
+   {
+    "symbol": "AVPT",
+    "name": "AvePoint, Inc.",
+    "picked_on": "2026-12-30",
+    "picked_price": 22.04,
+    "price": 22.17,
+    "change_since_pct": 0.59,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.58,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "OSPN",
+    "name": "OneSpan Inc.",
+    "picked_on": "2026-12-30",
+    "picked_price": 29.04,
+    "price": 29.18,
+    "change_since_pct": 0.48,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.34,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "PS",
+    "name": "Pershing Square Inc.",
+    "picked_on": "2026-12-21",
+    "picked_price": 37.56,
+    "price": 37.72,
+    "change_since_pct": 0.43,
+    "from_peak_pct": -2.46,
+    "sessions_since": 7,
+    "last_rvol": 0.3,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 1
+   },
+   {
+    "symbol": "UUUU",
+    "name": "Energy Fuels Inc.",
+    "picked_on": "2026-12-23",
+    "picked_price": 6.55,
+    "price": 6.56,
+    "change_since_pct": 0.15,
+    "from_peak_pct": -8.12,
+    "sessions_since": 5,
+    "last_rvol": 1.06,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   }
+  ],
+  "window": 10
+ }
+}

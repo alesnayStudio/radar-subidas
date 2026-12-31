@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T21:41:13+00:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T21:41:05+00:00",
  "market_state": "POST",
  "filters": {
   "min_change_pct": 6.0,
@@ -10,57 +10,57 @@
   "min_rvol": 1.5
  },
  "universe": {
-  "raw_gainers": 11,
-  "passed_filters": 6
+  "raw_gainers": 5,
+  "passed_filters": 4
  },
  "market": {
   "SPY": {
    "label": "S&P 500",
-   "change_pct": -0.9
+   "change_pct": -0.85
   },
   "QQQ": {
    "label": "Nasdaq 100",
-   "change_pct": -0.75
+   "change_pct": -1.06
   },
   "IWM": {
    "label": "Russell 2000",
-   "change_pct": -1.55
+   "change_pct": -0.96
   }
  },
  "sentiment": {
-  "score": 45,
-  "label": "Neutral",
-  "icon": "⛅",
+  "score": 40,
+  "label": "Débil",
+  "icon": "🌧️",
   "parts": [
    {
     "key": "trend",
     "label": "Tendencia",
-    "score": 60,
-    "text": "S&P 500 +1.2% vs media 20 sesiones, -0.7% vs media 50"
+    "score": 46,
+    "text": "S&P 500 +0.4% vs media 20 sesiones, -1.4% vs media 50"
    },
    {
     "key": "momentum",
     "label": "Impulso",
-    "score": 52,
-    "text": "S&P 500 +0.1% en 5 sesiones"
+    "score": 31,
+    "text": "S&P 500 -1.5% en 5 sesiones"
    },
    {
     "key": "fear",
     "label": "Calma (VIX)",
-    "score": 78,
-    "text": "VIX 16.8 (menos de 15 = calma, más de 25 = miedo)"
+    "score": 72,
+    "text": "VIX 17.7 (menos de 15 = calma, más de 25 = miedo)"
    },
    {
     "key": "breadth",
     "label": "Amplitud",
-    "score": 9,
-    "text": "11 acciones subieron más del 6%"
+    "score": 0,
+    "text": "5 acciones subieron más del 6%"
    },
    {
     "key": "follow",
     "label": "Seguimiento",
-    "score": 25,
-    "text": "Las selecciones de las últimas 5 sesiones: -1.5% de media al día siguiente (23)"
+    "score": 49,
+    "text": "Las selecciones de las últimas 5 sesiones: -0.0% de media al día siguiente (16)"
    }
   ]
  },
@@ -73,77 +73,77 @@
  },
  "top": [
   {
-   "symbol": "AVPT",
-   "name": "AvePoint, Inc.",
-   "exchange": "NasdaqGS",
-   "price": 22.04,
-   "day_high": 22.74,
-   "prev_close": 19.42,
-   "change_pct": 13.49,
-   "gap_pct": 3.4,
-   "close_strength": 0.75,
-   "volume": 7441730,
-   "avg_volume": 2872941,
-   "rvol": 2.59,
-   "dollar_volume": 164015729,
-   "market_cap": 4630090240,
-   "pe": 64.82353,
-   "pct_from_52w_high": -3.08,
+   "symbol": "TGB",
+   "name": "Trekor Metals Limited",
+   "exchange": "NYSE American",
+   "price": 7.19,
+   "day_high": 7.33,
+   "prev_close": 5.79,
+   "change_pct": 24.18,
+   "gap_pct": 18.48,
+   "close_strength": 0.71,
+   "volume": 22699982,
+   "avg_volume": 3896452,
+   "rvol": 5.83,
+   "dollar_volume": 163212871,
+   "market_cap": 2637117184,
+   "pe": 47.93333,
+   "pct_from_52w_high": -26.78,
    "above_sma50": true,
-   "above_sma200": true,
-   "earnings_ts": 1803589200,
-   "market_time": 1798664401,
-   "market_date": "2026-12-30",
+   "above_sma200": false,
+   "earnings_ts": 1802898000,
+   "market_time": 1798750800,
+   "market_date": "2026-12-31",
    "market_state": "POST",
-   "score": 37.6,
+   "score": 68.3,
    "news": [
     {
-     "title": "Top 5 Stocks Jumping on US Exchanges: Rubrik (NYSE:RBRK), BlackBerry (NYSE:BB), AvePoint (NASDAQ:AVPT), SentinelOne (NYSE:S), Fastly (NASDAQ:FSLY): How Firm Is the Case?",
-     "source": "Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTExVN2xiOGVYX3UtbzIzZC1pNVc2YnUxeEN3T2E2N1pJeTY1ZTd4MEZtQzVhNEd6RXZfSEo1RTRRSU1pNVBhYkZDNlBadnpnV21uYV9lQ1dKbnp3UFR4dzlWN1BmcVNQdGpHMEM0M1h1WU5yQXVIcTBYNUtTWU9TdS01YU9OMTFwRUpoc09hTU5pSVVlMEM0VUtqYlJHdXlLcHZCNzluRXVFYUI2dEJkUFlDV3VaTWFpMjFTMk1fY1hzX2NPcGd6UVdjRi1fVndGaURFcjlZdHdrREdkOTVBMW1SeWY1b1QxWHVQR1pUOWM0aW1nWmtpclZNaTIyc1h6WjFFeWxqcGFhRVVCbGxyMW9fY2dlQXc?oc=5",
-     "published": "2026-12-30T16:13:00+00:00"
+     "title": "Metals Stocks Surge as Mining Names Lead Thursday's Midday Movers",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZklma3ZGS2RKdmk1bWwzdzNGMW1lMTRYVWxnWXpuQ3lOd2F2ZWZocGE3RVpMZDdTb2x3R0p1U1RpVlliOElTR2VaSVZUbjJlNGlHOXR1b01rWTEtZ3pxYjVFUDVSaEVHVGF1ZkpFcTJLdzRsbVFLSDNlQVd4VHI5blcxeHl6NGNncXdfODRsajJ3U090cndBLXQ0VjRyVEJuQ1hpQXFXTVBNR2VVc0w3cWo1Zw?oc=5",
+     "published": "2026-12-31T17:25:00+00:00"
     },
     {
-     "title": "AvePoint (AVPT) Stock Is Up 7.0% Today: Cybersecurity Stocks Rally",
+     "title": "Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners",
+     "source": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNGRxOW5vcEk2Z0IyOXlfQWROanVWLWNVbXg0TkhpYmhMNC00SHpFSjBIMk1yVVJUa3dubnhOOXRXenJheVdHajNKblJfcWgtUkR2aTlWMmNHbzRNaWZORTIwYzVla05qTW9DS1R5WVd4SUxULUxvWVlheThrQ0NJOHlpQzkwM1pTc1pBNGducUtPVWhCbGZ0TFNramYtY01LQWlXZWVrYnljQUhGUkE0X1ZLTVJDcWZQMXZWLUhzWUh1S19yMHBjMnVtNUtfUFdqSmxHUm5WUlNpVVk?oc=5",
+     "published": "2026-12-31T16:33:54+00:00"
+    },
+    {
+     "title": "Why Is Taseko (TGB) Stock Up Today? Trekor and the Tariff",
+     "source": "FourWeekMBA",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSjl3WVJEdDBXcHQ5OUM4NkxDeTdHM1Zic1pEUUhqeGxFck1oaG44NnVZal85WnYtX25ESzFFc0pKSmpGM1FqS0wyVnZ3cWVEUWNLQjFrdmZfMlZwRDRzcGdkbFhzeXdkeVE?oc=5",
+     "published": "2026-12-31T16:33:51+00:00"
+    },
+    {
+     "title": "TGB Stock Jumps 26% as Copper Tariff Lifts Miners",
      "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUN1LU1SYjV0Y0dlTnp5THNpUGNZdnFiaUlmVWQ2YTc0U09yY2g2aVc1c09fOUZXZVZXVm9pZjAwemhuaW5RbjFTX0RzZ3J3TXV0aXJIVS1UUXg0N2xZWVE4RW9iNVp3ZEh5eHUwMlRGWUl2SWZrU25aX2xpSVRidGtFbHB0ZVVkU2otVHZiM1FROHdtcDE4bEVJRVNKekRMdGc?oc=5",
-     "published": "2026-12-30T15:44:48+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUF91d3p6N3lQQXpCU3dMZG9oNVdrYnpXRmFtX0YySms4ajYzOXVPd0VGekhFdzBXSFY3d2UzcXVPNXN4VFVpVlg4NEwzRGYtWlpYb0JsTEg5akRLeWczTmQ0d0hZZEhlT2ZkZm4yMlJnTVA3d0xROGM5SW1qZ09MampuUFZ3aVJLMDJXdXN4TC0?oc=5",
+     "published": "2026-12-31T16:32:02+00:00"
     },
     {
-     "title": "AvePoint Stock Hits All-Time High As Cybersecurity Rally Gains Momentum: What's Going On?",
-     "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMWdZdDJnaVcxWHBLS1I2Vm1GdmN6ZFVaYmlHY3A4TEVKU2EzbDM5TEFudGNNWnZCcVFnd0FGX1hCWURsNFpFcFV3WnRfdVBmTVhtbVc2RnRQdUNHUWtuTUhHZndzWmoxLTFsY2JKd3pHQnBPNmJVT0NEX29vYlB3emZVQVExTWl3TTBiQ1dYVzNadVJsT2x4Wmp1b2dFWnY5RVV5YWFYTnYzRUoyOE9vZjVSMEpUZGR1Vnp4Z0J4WTZsYV81Q0NVSmJqSlN4RjkteS1HNE1sT1lwRDR4U0oyTg?oc=5",
-     "published": "2026-12-30T17:53:48+00:00"
+     "title": "Trekor Metals Shares Climb 26% Ahead of US Copper Tariff",
+     "source": "TOKENPOST",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ENVpzVThJdW5YbnNRMm5Ea09VNnIxOGdkUEdNU3lIR1A0cFF3aHZMaTkxSXZfbWljZFZNTzU0OHlteDdTMUJTTzluODEtTDk3UmswY3Bfc2c2dw?oc=5",
+     "published": "2026-12-31T15:38:45+00:00"
     },
     {
-     "title": "How Has AvePoint (NASDAQ:AVPT) Broken Past USD 21 With an 8.75% Jump?",
-     "source": "kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUtxU3NUeU5Jbi1OaHFnMEc1LVVCbVJBM01QZklvTmExdUNLZmpGZVo2WEhSdHQxcm1EdjdGT0ZJdmN2S3Z0dzlyRVF2eV9LNXFyQ2c5U1ZBLXdIUHcwbk5GS1NGcGRpR0Z2X3VlSW1YVDRCQk90VjMzWGVoVTl5MnFhMnp1TVNFWXhJZW5oY3BrREJ2RUVOdHZndmdLNnNw?oc=5",
-     "published": "2026-12-30T16:18:00+00:00"
+     "title": "Trekor Metals leaps 26% amid refined-copper tariff attention (TGB)",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXhkLXV2eG0xM0k0VWNMMVdXbGcwdWxtbU5SLTBNVFN4RFVBVHdPQS1vMl92elpPMmxZNUdPbC1oWXBIbWJ4NFVzbVlmMnZ3WWU4WTZVS0dGV1R6UkNaUURTeWo4QnpWZ1FOZl9XcXhZTmszd2g4WEJBdmkwZm51c1JrNEprR2pkOEljVFhhejBDWUt0aXR0aXV0X0trUDk0bG5GemVfc1M?oc=5",
+     "published": "2026-12-31T15:28:50+00:00"
     },
     {
-     "title": "What Sent AvePoint (NASDAQ:AVPT) Through USD 21 on an 8.75% Gain?",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVEt5WDRtRGFnSllKZ1BFSVVYbzhZeTY4TGdSX3ZYcXhlZ2M4bXFrWml4Rm0yZ2RGa0UwcFZDYnJVT2hQV0RJWW1NblA3X3Bfc3ZiRUNQUGJLYnJoSXlnVTk1a0w0cGU1Qkt5QWR3Tkh1bGpQeEZCVzVxTXNVYmJVZEN2WUhqYk15Ny1DQ0lGbi1qcmpERVBpN1Nn?oc=5",
-     "published": "2026-12-30T16:16:00+00:00"
+     "title": "Trekor Metals Stock Surges As Trump's 15% Copper Tariff Takes Effect January 1",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS3pvUVE5TkJZaHFvd1BYM1RhU2xiOS1hXzhrcTg3emdTSHFJNS1QdzNWVWxYZmFmbEg1MFhuOEN6Nk9sQjcwV2hicW9qa3BYZDJIQy1XMG04STRtVWZMcE8tRVFrX0ppQmY4ZXpIVzd3UDVPRE12Vm0tR3pac25YOTBuMUI0ZmRteUVldThXc1JOM215eExDS2ZBMVpScHFmR3BNVllhZzVrZDg4UlV6bDEybkoxdTdSMms3dnA5Z1B4UEI5V19mN1VFNmRKMVE3akE?oc=5",
+     "published": "2026-12-31T15:17:52+00:00"
     },
     {
-     "title": "Top 3 US-Listed Data Protection Gainers: Rubrik (NYSE:RBRK), Commvault (NASDAQ:CVLT) and AvePoint (NASDAQ:AVPT): How Do They Compare?",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRFc1X1ViUnV0UnphY2NfX1JoNFNqYkg3NDBEa3ZXU2pISWltc0NKVVNGTXEwWTdtdFNKeFE1UkFMeEp0TmR4MWx1cXN2V1lUS0RlUDFKWWxMVmhIa1hWUkx6N0dxekdHeEVyTklfT3NqZUtITTJOc0FIQ3FxRGJuaHdVdkhjdjZWcFN3ZzNnbnlaeE9GaEtfN1JYdFZjM1ZoR0RWOERxWFRKUThKRjRJUldfSVJ1Y1VVaW81ellDSGROTXhYLUc2SUVVYWQ0ek9DZ0k2dXpuTWJCMTNFV2p1ek95aHVhZE50d1JR?oc=5",
-     "published": "2026-12-30T16:16:00+00:00"
-    },
-    {
-     "title": "Top 5 US-Listed Movers for Canadians: Rubrik (NYSE:RBRK), BlackBerry (NYSE:BB), AvePoint (NASDAQ:AVPT), SentinelOne (NYSE:S) and Fastly (NASDAQ:FSLY): What Is Driving Them?",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdjdhb1BKMDBOZGFvSUIza21mNjlwZWRjbG9aa2VzazFKZWRTc1FqT2NjVmFRR0l3c3RMMW03TXcwWnhRMnRvSURiY1hramRHaDNfSWEtdDhmeG1fVVpMTEYzaUtvMEw3WllCOE96aU5qUGc5cEI4dGFTV0ZsWmNGSF9lUE1oSy1Rd25BNlNjNnpZV0owZzZ6R2VDYmpmSndNakdsTVlZVm90RVZRZ2dhTTdLa0ZRck1IOUMzLUEyQUJPMmlMZzN3Q3ItNFhVQWZxWlJQUVcxWjBaaGdONWE2eWpoUjdFNTlnbDNESE42UkxKZnBod3hfcXlGSlVTTjJVQ0ZOakptWndqV2h1dnFoSlc0c2s4SGs?oc=5",
-     "published": "2026-12-30T16:16:00+00:00"
-    },
-    {
-     "title": "Why is AvePoint stock surging to a 52-week high today?",
-     "source": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXFMUWNuRVFial9POWM5VWZBUTVwU05wLURZZ0VZd2hqeWx6R0JKdGw4dkZrMXVIcTVVR0NMRXhDV1JmNUhXMlBoS3RjQnpBQmFjU091Y1ltSUtDUnJBSXh1d3hYYTNHNmdzcmhCMXdxMU12anNfRHN6S2F1Ny1ZTTVKRmhyWFhzMm9kMFk1SS1JNE9ybHk3Z0dLVERTSkhnT2t1amQ4Vm5xMmxDQi01MjY5Y0U?oc=5",
-     "published": "2026-12-30T15:37:09+00:00"
+     "title": "Top Movers: Metals Surge as Miners Lead Thursday's Gainers",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODBhZ081ZEJ5UzJZdHN0WUNMVENHTndQWlRRNlhtb3Z6bkhteVZXbjk4bFpuYkdIeVBoRFpGVTljWHFmeVNLUllYZmhIWE5tT2hQc2xYTVk4RE9hbTdjeUFENU1lcG9aZ3lSQTVvck1WcmMyUFVMSzM5aWhJME5tR0pucjJaMmxvTzlXeUpmMFNJQ292eXBxc2MwTXhlSXhhMzFYcFFNVUs?oc=5",
+     "published": "2026-12-31T21:25:00+00:00"
     }
    ],
    "reaction_report": null,
@@ -152,535 +152,128 @@
     "label": "Movimiento sectorial / macro",
     "quality": 0.4,
     "note": "Sube con su sector; depende del contexto general.",
-    "confidence": 0.24
+    "confidence": 0.96
    },
    "earnings_event": null,
    "score_parts": {
-    "move": 7.5,
-    "rvol": 7.3,
+    "move": 18.2,
+    "rvol": 28.9,
     "catalyst": 12.0,
-    "close": 7.5,
-    "size": 3.3
+    "close": 7.1,
+    "size": 2.1
    },
    "appearance": {
     "count": 1,
     "previous": [],
-    "window": 10
-   },
-   "ath": {
-    "status": "new_ath",
-    "suspect": false,
-    "basis": "splits",
-    "pct_from_ath": -3.08,
-    "ath": 22.74,
-    "ath_date": "2026-12-30",
-    "prior_ath": 20.25,
-    "listed_since": "2019-11-05",
-    "short_history": false
-   },
-   "quality": {
-    "grade": "B",
-    "points": 6,
-    "max": 9,
-    "piotroski": "6/9"
-   }
-  },
-  {
-   "symbol": "NTSK",
-   "name": "Netskope, Inc.",
-   "exchange": "NasdaqGS",
-   "price": 44.88,
-   "day_high": 45.36,
-   "prev_close": 41.49,
-   "change_pct": 8.17,
-   "gap_pct": 2.43,
-   "close_strength": 0.85,
-   "volume": 12991110,
-   "avg_volume": 8677074,
-   "rvol": 1.5,
-   "dollar_volume": 583041017,
-   "market_cap": 18696052736,
-   "pe": null,
-   "pct_from_52w_high": -1.06,
-   "above_sma50": true,
-   "above_sma200": true,
-   "earnings_ts": 1804712400,
-   "market_time": 1798664400,
-   "market_date": "2026-12-30",
-   "market_state": "POST",
-   "score": 35.1,
-   "news": [
-    {
-     "title": "Why Netskope (NTSK) Stock Is Up Today: Rosenblatt Raises Price Target to $48",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQjFwa29MRDQ0ZHA2c2l5bUxKdXVIUWF3YnBIUFI2TU9Gb2VtUWgwRkE2clZHWkVzZVRXVnlBa21FdmV0QlZfMlJ6YTZNWmJHSkIxaW1mMVF1NDBlNnpEVWdYeGdWcUZIMnNUUWgzUWpHVjlPQktiaVpMNTJaNFFNMkxZOF96bUM0cHROam52NzBTNVBhWlkzQl9zTFVMMU1ra2RacXRPa0VMSlUtcFoyOQ?oc=5",
-     "published": "2026-12-30T17:50:06+00:00"
-    },
-    {
-     "title": "Netskope (NASDAQ:NTSK) Shares Up 5.5% Following Analyst Upgrade",
-     "source": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONmtDZ0pQbFpRVDZNcDk5YVdGUjFCandZOUE2X1R2MFNSWGt6M2NLZ3BwMjRDanh6UFhadWIxTmd2T2prRy1RNk5JR1diblZ6eTRFV3ZoVDdrZWt5NHdWaGVGY1pWWXE0U0FaaEsyTFQyYndEWlZzRVR5M1NnSUZWWENqWVhmc2c1Si14d0ZHX3lOdDRfMnNsbXpYWHBDRnF1dDVaLXRicWZIMDdGeEp1c0pKQWFkZVVaR0hR?oc=5",
-     "published": "2026-12-30T15:57:07+00:00"
-    },
-    {
-     "title": "Netskope stock rises as Rosenblatt hikes price target to $48 on ARR growth",
-     "source": "scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3I5a1FFTXQ2ZFBOcUdYZXU4MTBRUlZCaGNuWkkwb3Y4Wm43Y2pldW8taldORFJDMFgwQnZrQ1V5c2tvWDdjTE1LWjl0QmpFcU90UDdkMmtIMENnMnNvOFVCMEtDZ2kzNVJObFlhSU81MVdZNTRUWWQybjJFSlpuVFlnaGx0SWVleFhoTG9sVG1ULVV6YVhJbC1wQ3lfemZBNmJZSmtVazRxQmhyWHhtWHhIaHFOeUNoM3hhQzBn?oc=5",
-     "published": "2026-12-30T19:16:06+00:00"
-    },
-    {
-     "title": "Netskope Inc Stock (NTSK) Moved Up by 8.00% on Dec 30: Facts Behind the Movement",
-     "source": "TradingKey",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR2FlTFlCcEFHYjNsRktUYjR6cjJobFEwOTNjTWtRUVAtc29RVU1TSmNrdG5iSE1YM0RHNFREbDRPT3U2cFF0MWRWakFwZmVqb0hLbU56TUh0eHNGRWwtTVJ1MHlicnRSVFZDLTNseUI2VUh5V1NnTEZUVXoxM2V5emZ4WXBaa2pKVTFj?oc=5",
-     "published": "2026-12-30T19:15:27+00:00"
-    },
-    {
-     "title": "Netskope Analyst Raises Fiscal 2028 Estimates After Record ARR Growth",
-     "source": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcTZRLW5PYnFuelBqVXgwRVhVY3JGdlNKbnFkSEZXM2FFZGdjcFYyMW1QX3BTTDNIMXZMZDlkSHFpcFF1ZHFqcm80MnpBZHVJam1DMkVDcXZXekEtbTlDdDdYV1NwRWE3RnQ5OU5aZ1FsWGFEbEE1MmQtelU4QktvaGVzQTJSU293RE9UZUxmeEIxbFN0MXlESzRpYklpV2FKWUk1X0FXeXk4VHJjYW5vbzZUM2JZekNKYzVVLUF2N25PZUtPZkE?oc=5",
-     "published": "2026-12-30T19:03:19+00:00"
-    },
-    {
-     "title": "Netskope To Rally Over 15%? Here Are Top Analyst Forecasts For Wednesday",
-     "source": "Longbridge",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RLUJObUdBb1NwaWZ1WUpRT18tUEpUN3BPVXQ5Z3FEdl96a3l6SkFuMkRYcTFualZnaGhsSjJUcjVON1RJVnBnVHBfQmlQSVlqelE?oc=5",
-     "published": "2026-12-30T16:50:43+00:00"
-    },
-    {
-     "title": "Top 3 Secure Access and Network Security Shares Up: Radware (NASDAQ:RDWR), A10 Networks (NYSE:ATEN), Netskope (NASDAQ:NTSK): Who Tops?",
-     "source": "Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPekVHRTdhdTJub2NDem5pdzI1S1J6dFBHQ1QyN0NqRmlRWW02R29MZERFRlVEdWNfa1QwZVJjRkI5SE5HdVk0aFlkXzVtWi1qaDR4NndzeVNlYTNyaVRKaHlFZ081U0J0TnV0YUJ3YnIyUnhleGw3azRsS1pxOXBBRlhGTUZoaDQ3anRwc1RzbVNaS3NObFVWUk96QU5qUG1IaFAxR2hiQnlseUZ2RmdkZEg0UmpwUVA3bFdjMG9GaEozNzJGV0MxQWVVR2xibWY2TFVsVjAtMGt2eDFPUFk1dXIySFpwSzZSd2kyQWpOS1Y?oc=5",
-     "published": "2026-12-30T16:13:00+00:00"
-    },
-    {
-     "title": "Netskope Stock Climbs Nearly 7% Past $44 as One of 2025's Hottest Cybersecurity IPOs Keeps Its Rally Going",
-     "source": "International Business Times Australia",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUUhLRmM4X0FrOXJUSXFqNW03ak5ERExnOXRUN3BsUnlreU0tbHdKZTVzZmdvUzJOZjVpbmZBVE9PTkNyOEtpTF81anZaWUFIaElNS3Noamc1T05Sc1VQdDdGYWFkMnBSUDV1QXRwM1FFakRkanJzdGxoYUhmTDlLSTNiODlYbnoz?oc=5",
-     "published": "2026-12-30T15:04:01+00:00"
-    }
-   ],
-   "reaction_report": null,
-   "catalyst": {
-    "type": "analyst",
-    "label": "Mejora de analista",
-    "quality": 0.6,
-    "note": "Impulso moderado; suele diluirse si no hay más noticias.",
-    "confidence": 0.4
-   },
-   "earnings_event": null,
-   "score_parts": {
-    "move": 2.2,
-    "rvol": 0.0,
-    "catalyst": 18.0,
-    "close": 8.5,
-    "size": 6.4
-   },
-   "appearance": {
-    "count": 2,
-    "previous": [
-     "2026-12-18"
-    ],
-    "window": 10
-   },
-   "ath": {
-    "status": "new_ath",
-    "suspect": false,
-    "basis": "splits",
-    "pct_from_ath": -1.06,
-    "ath": 45.36,
-    "ath_date": "2026-12-30",
-    "prior_ath": 41.69,
-    "listed_since": "2025-09-18",
-    "short_history": true
-   },
-   "quality": {
-    "grade": "C",
-    "points": 4,
-    "max": 9,
-    "piotroski": "6/9"
-   }
-  },
-  {
-   "symbol": "S",
-   "name": "SentinelOne, Inc.",
-   "exchange": "NYSE",
-   "price": 39.41,
-   "day_high": 41.23,
-   "prev_close": 36.58,
-   "change_pct": 7.74,
-   "gap_pct": 2.98,
-   "close_strength": 0.51,
-   "volume": 32711607,
-   "avg_volume": 12065435,
-   "rvol": 2.71,
-   "dollar_volume": 1289164432,
-   "market_cap": 13671983104,
-   "pe": null,
-   "pct_from_52w_high": -4.41,
-   "above_sma50": true,
-   "above_sma200": true,
-   "earnings_ts": 1804798800,
-   "market_time": 1798664402,
-   "market_date": "2026-12-30",
-   "market_state": "POST",
-   "score": 34.1,
-   "news": [
-    {
-     "title": "Inside the Third Quarter Results and Share Repurchase Program: SentinelOne (NYSE:S) Stock In Play Today",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRjFJdU1TakhHWDZDeEtvVkJSdTN3UU5uY2FyUDlpZUJHbV9WRkhIb01kR2FGaVFqTmZILU9xVHhxX3hRTElsa1d6UjNySlBEbEdJTWhkajRwcU1jYnpyeXloRkJUUVRHb3p6QjdreWN1RVFqMjY3Vi12NHJGMmJtZWsyWTJXOXlLczZ5blRXeThuUWp2QS10WVY5ampsWE5DczJUMlZhNDNvNW42MHNoNkZWQjZqLVhJbmJaeG5Gd1ZuZmhyeHF1TGd1bF81TmM?oc=5",
-     "published": "2026-12-30T19:04:00+00:00"
-    },
-    {
-     "title": "Monday.com vs. SentinelOne: Which Stock Is a Better Buy for 2027?",
-     "source": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0t4eG9YOE9ULXBvNGpZRVAwa0ExRFFxeC0xcVpKVHRsRWJXZkVieEZTQkNFMmpiRXMxTjRFUDB2VFU1T0VHSnkyeTNQTC1xdjNSVm0xd25QZkRub1BVMDlHRHk2UGFudzZHV1FYUUlLZ0pROHEtUEI3Y2pmV2FzNFU3NlBoek9yUllLOFVGY3prcjRtN0Rib0R4VTFUYWV1RzNtU2lrRjdpVUh3TUJPX0J2R2FkQQ?oc=5",
-     "published": "2026-12-30T21:15:01+00:00"
-    },
-    {
-     "title": "SentinelOne (NYSE:S) Stock Surges 12% Today as Cybersecurity Rally Extends After Alphabet Gemini Intrusion",
-     "source": "kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOclQ1eXc2OVMyNElXRTVYVC04ZDQ3RWt5eVlySWFJM3U3ZkcwdncwQVdsR2hXMUIzV0MzT3dPQWhGaG1McU16UWtBYk1OLW1HTGVjVkNDVFRnaXlXVTZKT0liQUJ1VUdValUxUEJWLWhFODlNWVMtekFiR0VEWUN4Y05XN3JESVpQNXRNM1JvNmlyWnhmMjNVeGZBX3hfUEUxTVhyaGZtQkxpNkRfdEg2eXRoT3pPVVVCU0xIdEN5N1QtVFN4ZktvQVN1NElmcGFJa0xWQQ?oc=5",
-     "published": "2026-12-30T18:43:00+00:00"
-    },
-    {
-     "title": "Midday Movers: Cybersecurity Stocks Surge as AVPT and SentinelOne Lead Wednesday Gains",
-     "source": "Business Upturn",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ3NVTFNndktsRzBFVE9LV01iOHR5Z05VXzRDOUlLX1A2QURucnNFM0pfT2t5V3NLM2pJRlB5Wk1qODVUX3RSNm9hbEtGNzgzVFl6M0xSZ2Z4NHBFNEQwaW11dFJ6U2FJVmJIRE10V1Q1dmd2TmhsakxLUy1abkZucmpLUUR6cjgxU2ptZlRZZGZ0N3F1R0hkRjhnQkNBWkRRbnhfaEgwZHg1TDlacldjT2txaXdwaFI2NU9EUUFkMXE5VnpHSU9tZ3dmczBYOGs?oc=5",
-     "published": "2026-12-30T17:25:00+00:00"
-    },
-    {
-     "title": "What Did SentinelOne Tell You Before Its Stock Ran?",
-     "source": "Trefis",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/did-sentinelone-tell-stock-ran-172225840.html",
-     "published": "2026-12-30T17:22:25+00:00"
-    },
-    {
-     "title": "Cybersecurity stocks rise with SentinelOne up 11.9%, Jesse Cohen notes",
-     "source": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSndLQkwyckUzNWoyemJGcWZWYnBxc25XbkVtbUlXcTNwMVJFaVUwRzViQll3NmFpdlZ1YjVBV2lVMnljR1R5UHVGZ1BqaTU1R2EtSFlDNnRPZlp4VGFLaUtFYXpYUDI4Z1hXWG9nb2l1clJyNEpPenFoNmVEd05lQXVOV3VlcUt2RkZrWXRoS0o2SVFVYlE?oc=5",
-     "published": "2026-12-30T16:57:14+00:00"
-    },
-    {
-     "title": "SentinelOne, Rubrik, Okta: Up 13% to 18% in Two Days",
-     "source": "FourWeekMBA",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeTc5QzBVY2Z4U1kzSFJQa1U0SEFYVXpKTmNseDRIN0ZhdmNZMV9GdjRvSHVNRXFSLThBbGhmREYyU3F5TUo3Wnd1VVFyTXYyQmJ4UlBvcy16VGNucnVTU2h0UmpVbW5na29PRzk4em1PaXUyTmlnaHlUMkYzQmxjRHQwVktfQlFKWHlFcVAwdW4wTVFyWEtoTnRINHRlMTQ?oc=5",
-     "published": "2026-12-30T16:56:37+00:00"
-    },
-    {
-     "title": "Why Is SentinelOne Stock Up Today? Google’s AI Code Theft",
-     "source": "FinanceFeeds",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yS3F4dGQyTHhUSlJMM19kb0thNDdZOWFPLUl0R1ZpUVNPalQyWjBKUldOU09VbjNEa2hNRnhxX2o1dnZIRnZRWXMycXB3cmN6Z1pya21XLVg5TnBWc1VlTnROVHpweGlEd2l2OC1qNjZqeWN6ankzMkVKMGl2QQ?oc=5",
-     "published": "2026-12-30T16:22:25+00:00"
-    }
-   ],
-   "reaction_report": null,
-   "catalyst": {
-    "type": "capital",
-    "label": "Financiación / recompra",
-    "quality": 0.45,
-    "note": "Mejora del balance o recompra de acciones: impulso limitado salvo que cambie la tesis.",
-    "confidence": 0.3
-   },
-   "earnings_event": null,
-   "score_parts": {
-    "move": 1.7,
-    "rvol": 8.1,
-    "catalyst": 13.5,
-    "close": 5.1,
-    "size": 5.7
-   },
-   "appearance": {
-    "count": 1,
-    "previous": [],
-    "window": 10
-   },
-   "ath": {
-    "status": "mid",
-    "suspect": false,
-    "basis": "splits",
-    "pct_from_ath": -49.82,
-    "ath": 78.53,
-    "ath_date": "2021-11-12",
-    "prior_ath": 78.53,
-    "listed_since": "2021-06-30",
-    "short_history": false
-   },
-   "quality": {
-    "grade": "C",
-    "points": 4,
-    "max": 9,
-    "piotroski": "4/9"
-   }
-  },
-  {
-   "symbol": "BB",
-   "name": "BlackBerry Limited",
-   "exchange": "NYSE",
-   "price": 14.46,
-   "day_high": 14.67,
-   "prev_close": 12.95,
-   "change_pct": 11.66,
-   "gap_pct": 5.56,
-   "close_strength": 0.82,
-   "volume": 43820792,
-   "avg_volume": 14665619,
-   "rvol": 2.99,
-   "dollar_volume": 633648652,
-   "market_cap": 8444959232,
-   "pe": 111.230774,
-   "pct_from_52w_high": -1.43,
-   "above_sma50": true,
-   "above_sma200": true,
-   "earnings_ts": 1807178400,
-   "market_time": 1798664402,
-   "market_date": "2026-12-30",
-   "market_state": "POST",
-   "score": 31.4,
-   "news": [
-    {
-     "title": "BlackBerry Officer Foote Proposes Sale of 20,000 Shares | BB SEC Filing - Form 144",
-     "source": "StockTitan",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLURyMDRTQ01pVjZIUklDWTN5UlZLcUdwdUhtN2lFdS1sa2lPQlRXX1p1eGFaY0hwcUZRUm14SDBWVFdpVERPT2daTTRORnk4UWZVQVJDU0RMenVzNXRKUDN5MlZPVGhNTlU4ZmFsaFIyUU9MZ1lqa2pRNU5nQWtYWWt5a0R0bTZzWjJGTEo3V3BqQ2k5?oc=5",
-     "published": "2026-12-30T21:29:59+00:00"
-    },
-    {
-     "title": "BlackBerry Q3FY27 Results: EPS $0.09 beats, stock surges on cyber fears",
-     "source": "scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbzl4TWlsZ0pJTEpiRGFQWmxmUno5M0oxWHhFZUJSQ0VKOE04TXNvNWtWTnpYaTBEcWZBWk56SW1xZi1Nb203VDQ5dFh6dzN2a0V0cEx2OWNveGt0dnBuQlBnS1NuNTZQVndzdURPVGdtc3lhbDBuX0M5aDNEN09ROEFPWTBBVV9kcnhYdDZpSlcxaGQxWHg1MjRyVDFURG5FY2V5M3RRY1ZJSHpJTWF1azM4eXA2ci1MdlFNenhOLW1SUHM?oc=5",
-     "published": "2026-12-30T19:16:09+00:00"
-    },
-    {
-     "title": "What Is Propelling BlackBerry Limited (NYSE:BB) About 9% Higher to Its Best Level in 52 Weeks?",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1pPMW93UTA3TTBMUUY5ZVdNZzdzNUJLTm41YjhDS18wRkdLQmhhRmVCczBTbTFEQmVPOWVIN2JZdUxNYU9BRFdrWHAxNnpySEN5OU9XSjlxbnUtVVgxZjduaUpIUVdRdXhIZGpqal9wUkFFMzU0WjRSeDNYaUFEMEV2Y2FVbElRWGR6XzdRaXNyTkU0UHNnNWRYSUJMTWRMajlqUVVzTGs3RnV6WEJzaFJ6amxEU2d5VkdGako1d0MxQQ?oc=5",
-     "published": "2026-12-30T17:57:29+00:00"
-    },
-    {
-     "title": "BlackBerry Soars 12% as Google’s Gemini Code Theft Lifts Cyber Stocks: Google Urges “Collective Defense”",
-     "source": "TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUFSX3poa2NwSUxuRUhOd0l2T3ZPbG9XM2dMX21QRERFSzhPcEJvVko3MENpVjhZcWZBenEzVWNvUXd5Vm5WRmpIWnFBTFNYZUlJc01zc2g4QXRtLXBtcFJEZk9ISzN3UUxwQnpuNHA2cjJhSnJiTXZROGFWMWZ1TUtrYm9rdTdMeUpjQTNKakdCMVoxUEkxOHFzRnJOZkxvM3FyWWZ3YTVETkhtbjYxQzBseERyaWluLU5BVnJhUTYzNVE?oc=5",
-     "published": "2026-12-30T17:57:12+00:00"
-    },
-    {
-     "title": "Why Is BlackBerry Stock (BB) Up over 11% Today?",
-     "source": "TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EM1NkLU9EeWlQZEE1UWRwWnFPdlJabkZyMlVyLWNoQ1hRNS1nSGpuT3hBd3BrZTQya3FZc2VyNFF1LWNfaXBkekxJY2EyLXhHdnZSbEFxTGo1SkFTUlN0WGRvMVdnNWdReDZCQ0NGc05hQ0NsaldqOGdlcFNWZw?oc=5",
-     "published": "2026-12-30T17:27:03+00:00"
-    },
-    {
-     "title": "BlackBerry Shares Trade at $14.39 as Daily RSI Reaches 78.3",
-     "source": "TOKENPOST",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Zb2ZOMmNpeGZIZlA0YUtudzJTMUxFS2Fjcl9sWnZoNGdBOEVGMDRrLVV5cm5nV2FYcnBjM0o0Nnd0N3BLMDZPeWtFRVFOSmI1UUdYc0NUQkpCUQ?oc=5",
-     "published": "2026-12-30T17:02:24+00:00"
-    },
-    {
-     "title": "BlackBerry stock up 11.16% at $14.39; daily RSI 78.3",
-     "source": "The Cryptonomist",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSOWhBZnNxX0R0VlRpNldiZHRNb2FqVDNGZlZuVDRFT1FaYTRuS1dTQkxIdnUxbEU1ck5jT3VGUzRTOXQtSnFzNmYyLWdZNkJzdHdjNmUyVTM5NF9LaHd3NXh3RGlKZk1UbEdpYUdleTRvcE0?oc=5",
-     "published": "2026-12-30T17:00:26+00:00"
-    },
-    {
-     "title": "Who Owns BlackBerry (BB)? T. Rowe Held 5.5% of the Shares",
-     "source": "FourWeekMBA",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb1FBT21ZMHkzdGpwYV9oZmw3b3YzcXZNNGU5d2FFYS1KakFMYWtFb0RIWVJVY0NhNjJLd3p6UGZfblNwWkQ0S0pWVnFCb0YyN1d5NVRfdWJSVnFIZ3ZUd1JxRUxhbHhydDZvaVdHczVyQTNpdUFvZGxTZW1GUnFGbXFoM3ZoQQ?oc=5",
-     "published": "2026-12-30T16:56:38+00:00"
-    }
-   ],
-   "reaction_report": null,
-   "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
-   },
-   "earnings_event": null,
-   "score_parts": {
-    "move": 5.7,
-    "rvol": 9.9,
-    "catalyst": 3.0,
-    "close": 8.2,
-    "size": 4.6
-   },
-   "appearance": {
-    "count": 2,
-    "previous": [
-     "2026-12-18"
-    ],
     "window": 10
    },
    "ath": {
     "status": "rebound",
     "suspect": false,
     "basis": "splits",
-    "pct_from_ath": -90.24,
-    "ath": 148.13,
-    "ath_date": "2008-06-19",
-    "prior_ath": 148.13,
-    "listed_since": "1999-02-04",
+    "pct_from_ath": -54.71,
+    "ath": 15.88,
+    "ath_date": "1994-03-22",
+    "prior_ath": 15.88,
+    "listed_since": "1992-03-25",
     "short_history": false
    },
    "quality": {
-    "grade": "B",
-    "points": 6,
+    "grade": "C",
+    "points": 3,
     "max": 9,
-    "piotroski": "7/9"
+    "piotroski": "4/9"
    }
   },
   {
-   "symbol": "RBRK",
-   "name": "Rubrik, Inc.",
+   "symbol": "FCX",
+   "name": "Freeport-McMoRan Inc.",
    "exchange": "NYSE",
-   "price": 164.62,
-   "day_high": 167.15,
-   "prev_close": 149.42,
-   "change_pct": 10.17,
-   "gap_pct": 2.4,
-   "close_strength": 0.83,
-   "volume": 7311011,
-   "avg_volume": 3587035,
-   "rvol": 2.04,
-   "dollar_volume": 1203538631,
-   "market_cap": 34434183168,
-   "pe": null,
-   "pct_from_52w_high": -1.51,
+   "price": 56.3,
+   "day_high": 57.5,
+   "prev_close": 50.03,
+   "change_pct": 12.53,
+   "gap_pct": 11.53,
+   "close_strength": 0.4,
+   "volume": 42414236,
+   "avg_volume": 13302996,
+   "rvol": 3.19,
+   "dollar_volume": 2387921487,
+   "market_cap": 80786898944,
+   "pe": 23.65546,
+   "pct_from_52w_high": -29.84,
    "above_sma50": true,
-   "above_sma200": true,
-   "earnings_ts": 1804798800,
-   "market_time": 1798664402,
-   "market_date": "2026-12-30",
+   "above_sma200": false,
+   "earnings_ts": 1800538200,
+   "market_time": 1798750957,
+   "market_date": "2026-12-31",
    "market_state": "POST",
-   "score": 26.8,
+   "score": 43.3,
    "news": [
     {
-     "title": "Rubrik stock hits record high, leaving bullish Wall Street analysts behind",
-     "source": "TheStreet",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYldXbjhMTUFPX1ZNN0lJMENBUGFwV0x5RWtXajR6NFJpVHpoZ0ZEc1A3YmZmTklSQWRhLXczTTg0QkhkTlZYMFNCTFc4ZExnS2ZNUGNuNlo4TUx4aFM4OXl2WDhaY2I1dnVkdEwyVGhfbnd4ZGxRWGNLeEg1OUpGRDlEME9ISXJ4WUlUSUdTSk92Y2F0Y0VBaUdZMzBvejBMcHRjNUpqYlJrQmJxZ25SMUltTDdaX28?oc=5",
-     "published": "2026-12-30T20:33:00+00:00"
+     "title": "Freeport-McMoRan stock backed by Goldman Sachs on copper tariff gains",
+     "source": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZHBCWkgwcEtkUmZaMGxuWnRQOFdOSFJ6MFZYYzNBM1hXNWp4WmczSVAycEJJNnJGcUJENkdiODQzZ0xwYzRjNHRqRWJwS0ZWaFhvcjR4Tk5seVFXZHA4THRpclZYcTU5aTlScnNUQjFnU2hfUnpfejVONjdqRmVnSldDNExMNlpWaXp2TFBnOEZCZFVoazlBMW1XTGlXWWh5dTk3NzRraXFScEZKZkFVVEpxVzZOdF9fVkkzMkN3Z1VSNGNSR09mVg?oc=5",
+     "published": "2026-12-31T20:31:11+00:00"
     },
     {
-     "title": "Cisco, Rubrik among market cap stock movers on Wednesday By Investing.com",
-     "source": "Investing.com Australia",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUl8wNHpSX1lrREJ2NTNib19BeERjMTZHSlBick1oTXZMUTJ5RzBna3ZHcWJ0Tk1Mb0ZMbkFYa1hnZHRMcldYOUFLT1RhNzVHMnlqOXBYbFVFUXdtWjkxaFpyUkxJdE1MS3RURmRyeXhSTHZVdXcyei1jcmxYSkxnMUlsSkVJUnBfM05QM1ljNTczbVFDWDdzZ1RTNFdHTnhSQUhNNXhLOVdIQVBzdEY4X3E1emZuQW8?oc=5",
-     "published": "2026-12-30T19:11:01+00:00"
+     "title": "Freeport-McMoRan stock rises after US copper tariff announcement",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWFwUk8xSVlidjZ3cnhhektScWtOUHVNQmZRQkZYcHJJNWhSd2FEWXZacDdhSFJTSktPU2s1S3ZqMm9EcFk1UU1wQ0hid2pYd0hMaFVVWlB4azc0c1I3VXpHUHpQbElrVkZ4b0cyYjhZdGtFd25NRUItWTRlV0RySWNLaE5GUVdmUzVLZmNDQU5ySmFoQy01SGRsdWpTaGZNRDRpZGl4S0kwTlJ3cmppelNRMFZMTERFMEdFaXRWNDlDY2xOdnc?oc=5",
+     "published": "2026-12-31T15:16:32+00:00"
     },
     {
-     "title": "Cisco, Rubrik among market cap stock movers on Wednesday",
-     "source": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3ZrM2hUT3Q1Y0FhYVJvbTEtSXlnWFZETnJsS3F1VE1UczUxSVJjQ2NDWXFtMDBtaUo5dGRGSkFtVEtNYlNEYWNHdDFfdHRvVkJFMHlBcERWTklTRG5fSExvMjBoY1hudHZoLVlsdzVVNHlWMkQyMzdPbFpGSExyVVdYUGY5Q1YyRHZVNVNGYUVXVExyNXlkRlluZVhRa3djdk1LZ1dId1RzZXRLekFuNl9oX2FQNUxx?oc=5",
-     "published": "2026-12-30T19:09:01+00:00"
+     "title": "Freeport-McMoRan Jumps Nearly 13% as Trump Proclamation Sets Copper Tariffs",
+     "source": "재경일보",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WZ1FhUlczSmJBX3QteE5DSHFPc3ZPRmRWUThpRkVSS210S192TWpRVnhpZFhCeWMwOFF3MlBvNDhCbkFnUlllTGc2eHU4TXBOOHdkMzdIb1Vlam9LRW9uS053?oc=5",
+     "published": "2026-12-31T15:01:00+00:00"
     },
     {
-     "title": "Rubrik (NYSE:RBRK) Stock In Play Today: Third Quarter Fiscal 2027 Results, Subscription ARR and Outlook Update",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanQxMHYtamY5ckZOVmhDZXZPanU4LWtUMlNXTldmR0Q2YzY3QlVOeThjTkV4dHdpREQ0LWxUZnFRVVQ1d19fT0JnOUVuQktHRUhuUDZxX0RlbDFBZUJaczVJMzQ4MEhqdDQxTXVmdndGVkoyVDU5Vkc1RXpLeHI2SXVIUHhtbG9mT2FTU2htLVZ5cTZONGVid2wxVWxiN1VRRzhwdU9tTmFobFpvLUw3cmNUZkNacGVhWWJaNjl4c3BrTmlaS0UxYXItTEFDdi1aM3NQamVEUQ?oc=5",
-     "published": "2026-12-30T19:04:00+00:00"
+     "title": "Freeport-McMoRan, Micron, MSTR, Norwegian, United, Okta, and More Stocks That Explain Today’s Market",
+     "source": "Barron's",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52ZXg2bWNKWTZEV1JvMzl5T0FvVkZLLTlmMjA2YnBZTlcwaHlPU3dpRUNzd0NxYmhncktuU1JhdjVWZGd3OHI4VF9CUWo1M1F1R1BzOVYzTHhkX0d0OGd6c1JzdDY?oc=5",
+     "published": "2026-12-31T21:20:00+00:00"
     },
     {
-     "title": "Rubrik (NYSE:RBRK) Stock Surges 11% Today as Cybersecurity Rally Extends After Alphabet Gemini Intrusion",
-     "source": "kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNellzUDBCZERka3kyVkRneWFDeEhJTU13TVNqZmtIek5NTEZ2LW0wM0FHOXBCNGluSWJPMENJZG9LUmNwd1ZnZi1sYWdSVW9YNHFNSFZRNGM5UklmVWZNakR0Q2IwVktmMXIzdjNVZ3RXNXR2ZTRvTXZCWTlDanVtMVhRRGdxdXYxTUVoSlloTWVHSkRQZEpwR2dvdHU0QWQ2ZnRRWjYzVXFhWi13VnZrazVqN0FSUFNBQnFYNEhzSWxjdi1KTmxHdWdxeWhIS2JqZnc?oc=5",
-     "published": "2026-12-30T18:43:00+00:00"
+     "title": "Who Owns Freeport-McMoRan (FCX)? BlackRock Held 8.5%",
+     "source": "FourWeekMBA",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wRlZvMGx0eWI1dTJuVlNjSUJfNUExTFNOdEd4N3dtOWxhcVNHc19VVzRodXhZRTU2MkdlZFRVUUg4X0pTY0hKanQyNHlWQk94M0R0aDFVb2VqZWI4Mncw?oc=5",
+     "published": "2026-12-31T15:57:30+00:00"
     },
     {
-     "title": "What Is Behind Rubrik (NYSE:RBRK) Climbing About 9% to Yet Another 52-Week High?",
-     "source": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmFuWWluUzFTa29SNjc0TVpLZS1LY3g3X2hCcmxYTFVrOXNmMEZTcm92ajJCa0VXb2w5Yy16QUZSMEJEYVFfNHpsa1p2ellQX0tSUVItajJ4TDl1V0JzOXhhdzJUY25jWmNzQTBBekd0bGhSTHhHUnpsYlpVMGNvSlFWbWpITXRqNTFJOFhZTXhRekZiYVZHYkhrZVFEVE9iNFJUZGxTUVdCQXUybGNr?oc=5",
-     "published": "2026-12-30T17:57:36+00:00"
+     "title": "Freeport-McMoran (FCX) call put ratio 4 calls to 1 put with a focus on January 55, 60 and 65 calls as share price up 13.2%",
+     "source": "StreetInsider",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JeDJMWUlQYnRZRjFaekpyZUE3MjN0Vi1wOWxnWUx3RzJvRFZBWEUzaDBpR20xUTUyV2gzeXJaZXJOaFpLYXcycHRSUndtdHpNOHctajJQZmJkNnlxMjJnRFRkRW91dWRrSVdZOA?oc=5",
+     "published": "2026-12-31T15:45:00+00:00"
     },
     {
-     "title": "Rubrik stock surges 11.39% to $166.44; RSI14 75.26",
-     "source": "The Cryptonomist",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWTTU0bkdDU2J3UzdTX2IweHI3Tmp3d3VxNXpwR0JJLXVGNWtad1cwQzVQMWJBY3MxNVBSS3Ewa2V2OXN2MFdYaGJyTFRESkJfMWkxQXdUeGQ2UTUwME9tNTFkREp2MHY0ODRTU092QQ?oc=5",
-     "published": "2026-12-30T17:40:29+00:00"
+     "title": "Freeport-McMoRan (NYSE:FCX) Shares Gap Up - Time to Buy?",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclhlWTB1Vl9DaTMyS3VjTThsMHE5Z0d2Xy1lY19ZOWMzb3FRc0xqTjZMTWU2VU55RHl6TzFyc3ZrRXBfckFQX1BYN0tYcW5XSW5nbDJ4ZW9CSTV1bW0za3V4UmJCVlk3Yml4VEpaNUxkaTBzeVYySzVvM1cxNjJzT2FyejYzQWFFVEZVMERnaEpueExyOWN1ZXlNd1VNMkdKeTNhLXFYcHlmT1dINU0tVw?oc=5",
+     "published": "2026-12-31T15:43:41+00:00"
     },
     {
-     "title": "RBRK: Rubrik CEO Warns Cyber Reckoning Looms by 2027",
-     "source": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZThjeGJxdFdNdVY1VHViUzZqWFRWR19UV0UtQTg4R2pPWEU5UUhJcHA1WE1qa21kcWpzcElKcVJzRE9INnFvTVV0SHVVUnFoTWo2WFphN1Z0UlFib1lGdmN4V0xrbVJhcVpVVGtNS0NOS19iLUM4X3pDT2pnMDdGdXhtRVRSMFBJblZMSEV0U1l0Y2Fp?oc=5",
-     "published": "2026-12-30T17:17:19+00:00"
+     "title": "Concorde International, Freeport-McMoRan, Hudbay Minerals And Other Big Stocks Moving Higher On Thursday",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOM3FuQVhWZmM3NmlxR25RVXVpcEN5d3VUWU1LZy1laVBZRUxRbk9PM2tyODM3SHlrblhyb3VrcVlLWWNCZGR5ZE1VTS1qdk9iZkFJanpGNEVFUUJkVUpPTXZmWndvOW14TS1raVpEdTFuN3Fxc0JkRTBLejZPYXVKaGUtWml4QThNWGc3dmlYYXBQYXdadUVaemoyeERzd05QVndWemh5Mk0yaTNydTRnZTRrQ1AzUUFnYkFSYmZmaThROUxvdE1oSFpPRlFuSzZBelBpSW1UQ0Vjb3AtSzZsUWQzQmlXV3dOWW1jeDBnYmN1aGVjR3c?oc=5",
+     "published": "2026-12-31T15:39:17+00:00"
     }
    ],
    "reaction_report": null,
    "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.42
    },
    "earnings_event": null,
    "score_parts": {
-    "move": 4.2,
-    "rvol": 3.6,
-    "catalyst": 3.0,
-    "close": 8.3,
-    "size": 7.7
-   },
-   "appearance": {
-    "count": 1,
-    "previous": [],
-    "window": 10
-   },
-   "ath": {
-    "status": "new_ath",
-    "suspect": false,
-    "basis": "splits",
-    "pct_from_ath": -1.51,
-    "ath": 167.15,
-    "ath_date": "2026-12-30",
-    "prior_ath": 150.64,
-    "listed_since": "2024-04-25",
-    "short_history": true
-   },
-   "quality": {
-    "grade": "B",
-    "points": 4,
-    "max": 8,
-    "piotroski": "5/9"
-   }
-  },
-  {
-   "symbol": "OSPN",
-   "name": "OneSpan Inc.",
-   "exchange": "NasdaqCM",
-   "price": 29.04,
-   "day_high": 29.83,
-   "prev_close": 27.05,
-   "change_pct": 7.36,
-   "gap_pct": 1.33,
-   "close_strength": 0.67,
-   "volume": 1241204,
-   "avg_volume": 695364,
-   "rvol": 1.78,
-   "dollar_volume": 36044564,
-   "market_cap": 1071424704,
-   "pe": 15.612904,
-   "pct_from_52w_high": -2.65,
-   "above_sma50": true,
-   "above_sma200": true,
-   "earnings_ts": 1803589200,
-   "market_time": 1798664400,
-   "market_date": "2026-12-30",
-   "market_state": "POST",
-   "score": 13.1,
-   "news": [],
-   "reaction_report": null,
-   "catalyst": {
-    "type": "none",
-    "label": "Sin noticia clara",
-    "quality": 0.1,
-    "note": "Precaución: subida sin catalizador identificable.",
-    "confidence": 0.0
-   },
-   "earnings_event": null,
-   "score_parts": {
-    "move": 1.4,
-    "rvol": 1.9,
-    "catalyst": 3.0,
-    "close": 6.7,
-    "size": 0.1
+    "move": 6.5,
+    "rvol": 11.3,
+    "catalyst": 12.0,
+    "close": 4.0,
+    "size": 9.5
    },
    "appearance": {
     "count": 1,
@@ -691,88 +284,243 @@
     "status": "mid",
     "suspect": false,
     "basis": "splits",
-    "pct_from_ath": -34.37,
-    "ath": 44.25,
-    "ath_date": "2007-10-17",
-    "prior_ath": 44.25,
-    "listed_since": "1998-05-21",
+    "pct_from_ath": -29.84,
+    "ath": 80.24,
+    "ath_date": "2026-08-26",
+    "prior_ath": 80.24,
+    "listed_since": "1995-07-10",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "B",
+    "points": 5,
+    "max": 9,
+    "piotroski": "6/9"
+   }
+  },
+  {
+   "symbol": "HBM",
+   "name": "Hudbay Minerals Inc.",
+   "exchange": "NYSE",
+   "price": 20.44,
+   "day_high": 20.53,
+   "prev_close": 18.08,
+   "change_pct": 13.05,
+   "gap_pct": 10.34,
+   "close_strength": 0.85,
+   "volume": 10778627,
+   "avg_volume": 4715858,
+   "rvol": 2.29,
+   "dollar_volume": 220315136,
+   "market_cap": 9078443008,
+   "pe": 13.359478,
+   "pct_from_52w_high": -36.42,
+   "above_sma50": true,
+   "above_sma200": false,
+   "earnings_ts": 1803043800,
+   "market_time": 1798750802,
+   "market_date": "2026-12-31",
+   "market_state": "POST",
+   "score": 37.7,
+   "news": [
+    {
+     "title": "Hudbay Minerals Jumps as Copper Tariff Sparks Rally in Miners",
+     "source": "Quiver Quantitative",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWNwQTcwdUhnWDRNU0xuRGlUbDRoWUpoc0RZVjY0Mk1BTFdJR1lSUlp0WmtfY1RDUGRHNzZJZ3VmM0FkZmJyVVZXY1UxNlVJVnQyOFhFdWZ1SlRvZlFGNEMyR0FUR202bXdfaUoyYTNQMGx5QS1ZYnFMaWJJNDZ3cC15M2M3ckpjLWhpMGFsaTE1Zmk3ajBRMDBB?oc=5",
+     "published": "2026-12-31T17:33:00+00:00"
+    },
+    {
+     "title": "Hudbay Minerals (TSX:HBM) Is Affected By New 15% US Copper Tariffs",
+     "source": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORW5NZ2h4XzEzUjhTQTRaS1lPbkNYMGw2b0k4Yk11YXhmXzFTMDZsSGlLR3VrcTZoQ1FkbHBTb1o4ZkpST0ZHcTdCbXBLLU85cmpacE1pbGNYWlpPOXhqR28zTlhsRkdMYjJ6NmRYY2RrNDJPNk5CM0cxVm9wTzU3cHd5Ukt4MGFmbHBLLWJNVy1BLUN3Q2IyeERLTFUwUk5ZTkVmeTFnT193djg2OVJzSDhUaGlpWi0tZFh6d0VzOThnemVLZFJlOEh6dDZkNkhudmNFdtIB2gFBVV95cUxOb0gybXpRTlpkNDR0X3Vnejgwc05KMUtWVDdpc3MxRUtuMmNCX1U0Ujh0SEoyOE1CTkl5UjJBNklYWTNUMm42ekIzeWw1ZF9XTnhVSkZpRmJuMzJYelY1TUNiWm9HN2VhTzFXd1RaWXEwcElCVVB4WG1KMlFSbWtIWFNFTXVKaXFZZXJ1UEtnRHhhcV9rNlNJaXhGWnlQVUlEN3BpSlA5ZTR0UFpKQU00eWs5ZVlyWFRmZzZvZ0RGWUhsX0F0LUg0Y0ZuYmtScTg4YzhNaHhPVTRpZw?oc=5",
+     "published": "2026-12-31T12:11:29+00:00"
+    },
+    {
+     "title": "Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM",
+     "source": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLXVYNnhTQW5oU3pNcC1VYXF2aklGMUc5U1VPRzkxOVJrQ0h6WUJCNkpKQjJDdzgyeUk0aEE1WmJhYUdoR2dBU1h0NTY5WTc5azFSV2JwSk1sT0pldmVLT3lsWVk1Ymhsb1prWXhjaFhCZ19PQ3dockZEMkFJWVhpb2tJVl82cTBnVDE3TERCeTk3YzBHRExZbjJNakpscHE5UWRmd3pQcE9IWFFG?oc=5",
+     "published": "2026-12-31T09:50:51+00:00"
+    },
+    {
+     "title": "Is Hudbay Minerals Stock Now A Different Bet?",
+     "source": "Trefis",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRGZvTWx1TmFjMnJVYXRkdzRpR25PY2ZfMkZrSDBGMlIzdmNFQnRBSU5wNXNkLTlvQVNxeUdFbGxTdEN5X05kZE1xUGVWWFI4bkx0NVhJaUFCS1VpcFFpc1B1M202d3R3Mlg0RjJYSVBreDZNRGQxRTE0dkRmRnFFdzhObU9Qa21YRUlST1c0MEJVMnl4M05xZTJ4b0M1bzdTbXlFQU1ZOA?oc=5",
+     "published": "2026-12-31T20:22:00+00:00"
+    },
+    {
+     "title": "Concorde International, Freeport-McMoRan, Hudbay Minerals And Other Big Stocks Moving Higher On Thursday",
+     "source": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOM3FuQVhWZmM3NmlxR25RVXVpcEN5d3VUWU1LZy1laVBZRUxRbk9PM2tyODM3SHlrblhyb3VrcVlLWWNCZGR5ZE1VTS1qdk9iZkFJanpGNEVFUUJkVUpPTXZmWndvOW14TS1raVpEdTFuN3Fxc0JkRTBLejZPYXVKaGUtWml4QThNWGc3dmlYYXBQYXdadUVaemoyeERzd05QVndWemh5Mk0yaTNydTRnZTRrQ1AzUUFnYkFSYmZmaThROUxvdE1oSFpPRlFuSzZBelBpSW1UQ0Vjb3AtSzZsUWQzQmlXV3dOWW1jeDBnYmN1aGVjR3c?oc=5",
+     "published": "2026-12-31T15:39:17+00:00"
+    },
+    {
+     "title": "Why Is Hudbay Minerals Stock Surging on Thursday?",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTJ2azM3WENQc2FEYU5mU2N1VlVRb201Z3pwY19XajJQZ0stLW1aZkZYX0RwQVZHMWZ5T2c0aW5BYWFQZmwybHlPZUdrZUQwNUI1c1M0VXVsV0kxR3dyOVd4RVJHR2FrbHhtQnlpWGtsaVY4aFBjMTZ4UVdvbmNpQ3NtNmxqcEF0U2xiMU1XbnZwZ1V5QUZzOE9wQUNoS1ZqMWRGOWhWVmVJTDA?oc=5",
+     "published": "2026-12-31T14:45:17+00:00"
+    },
+    {
+     "title": "Hudbay and Mitsubishi approve $2.07bn Copper World project in Arizona",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQjY4SUN2NEFlWWJteDJnMGd1Q2VBU1puSnpJVzd5M2ppc1B5RHo1c1ZCd1BqQWZDNmplUFc5dXNMOU81b2dSdlNQbHRNeWF3dGFvUDN4ZnljTUJ5RFJ4Yk5kTGkzWUlCaGcyNUU4aXdqSlhISFBTeG52MkxVSGhyUzZQV0FYeGpwVmQtaGJ4VGg4UVl2M29obTViV0NWZTRjeDlBRXBtdjlQSWF4X25OQXpSaVdUR1h0WFE?oc=5",
+     "published": "2026-12-31T11:41:08+00:00"
+    },
+    {
+     "title": "Why is HudBay Minerals stock surging today? By Investing.com",
+     "source": "Investing.com Australia",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTBtT0FzQjZwanA5bXB6aU11N0xNdkhoRWpRSmtEdnMtRXJVSmFNNnJ5U01LWHdEVGZLOXZPZTRCTE1Zb2ZLVnZWZ0lZMVc0QzFkU1BWU0FvbTVPLXd3T2ExTWFnQ1B5ZmEwVk96ZXo2alR3RHNxRnpZQmRxY3BpZlNZU1ZjQXp3bURlZHNNS0dud0RRR3c3Zkg5dGc2c1lvQnU4YUFB?oc=5",
+     "published": "2026-12-31T10:04:47+00:00"
+    }
+   ],
+   "reaction_report": null,
+   "catalyst": {
+    "type": "sector",
+    "label": "Movimiento sectorial / macro",
+    "quality": 0.4,
+    "note": "Sube con su sector; depende del contexto general.",
+    "confidence": 0.42
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 7.1,
+    "rvol": 5.3,
+    "catalyst": 12.0,
+    "close": 8.5,
+    "size": 4.8
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "mid",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -36.42,
+    "ath": 32.15,
+    "ath_date": "2026-06-02",
+    "prior_ath": 32.15,
+    "listed_since": "2009-02-13",
     "short_history": false
    },
    "quality": {
     "grade": "A",
-    "points": 7,
+    "points": 6,
+    "max": 8,
+    "piotroski": "7/9"
+   }
+  },
+  {
+   "symbol": "HUN",
+   "name": "Huntsman Corporation",
+   "exchange": "NYSE",
+   "price": 8.09,
+   "day_high": 8.12,
+   "prev_close": 7.59,
+   "change_pct": 6.59,
+   "gap_pct": 1.45,
+   "close_strength": 0.93,
+   "volume": 8651780,
+   "avg_volume": 2982847,
+   "rvol": 2.9,
+   "dollar_volume": 69992900,
+   "market_cap": 1418454912,
+   "pe": null,
+   "pct_from_52w_high": -49.72,
+   "above_sma50": false,
+   "above_sma200": false,
+   "earnings_ts": 1802811600,
+   "market_time": 1798750835,
+   "market_date": "2026-12-31",
+   "market_state": "POST",
+   "score": 29.0,
+   "news": [
+    {
+     "title": "Olin proposes $1.4 billion PVC plant in Freeport ahead of $14 billion merger with Huntsman",
+     "source": "KHOU",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWEJXTzFTX01vMlk1YW1oOERyTFRadk5MbzAyTlRpOXRlLUZ6OTU3V0lPbDdvbkk1SjFMUmo2ZzNqSnFFMU1FaGczYnRyTXYwV0Ffb3lOLTBDbUlmYXV1OXNoM25ZNXFLSHM4YTg0bjd5ZkRCcWNpMXdGMnExVk13S0lKUTBDZlN1ZHhGNVQwN21kODRveS0tbERqUk1zdW1uaWdOZWpYeVB4UUQzdnlZWWIzVDBuOUk4YTB0cDB3OXJwMGl0dDJrMGlxR1dtc3pFcWd3NUxMQTRvZi1VVFVEUThXZk5DbXV4OWFnemwwWXM5QXZLQXR2V0tWMGxhY3lEN2c?oc=5",
+     "published": "2026-12-31T14:40:51+00:00"
+    },
+    {
+     "title": "Huntsman stock: Olin merger set for January 4, 2027 close",
+     "source": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmpIaW9nRzhRRnBDMUh0akhOanVyNEE3VHFOMGExT1N5bk1YOFltN2tILWhsTkJrazVNZzRGc3NnbG9CaW9hYU1ickF4WXRUSzRiTzFmdFd5bWhzMUNSWFUtY3hvR25OZmZZSjdlSmN5aDFsZG1SY3hDRzBZbTFGWkVJU0ItU1AzMm1OZ2xBb1V1dlJrMGxCOWRQeG9kS0trWmhKMnhnTGRaM1FNWlo4WlEwaU8?oc=5",
+     "published": "2026-12-31T01:52:11+00:00"
+    },
+    {
+     "title": "Huntsman (NYSE:HUN) Stock Falls 3% Today as Chemical Stocks Slide Ahead of the Olin Merger Close",
+     "source": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUVVhNHlmYy1pNTkwcFRqNUI1MG9SWUFHTVlCS1B0b0FuQ3ZoT1ZxbDZyQXVEVzFnQ0VQRFlTamJTLWNlWnJFUDVPbF9vXzNTZFdCTHhGUkFHZFhWRFhuNUdkZ2tLS1I5VzF1a1JJU2wtYjNYUlB1S3dNc3RlcEdtTG5kb3lOTHI1V3VWLTVGZFQ2OW45Zkc0SEVSdWxJUWZOdkNvMXFSZ3lSZWNnS05IVWc1Umtudm9vMGh4NkhKOThUSU01alRMSw?oc=5",
+     "published": "2026-12-30T18:43:00+00:00"
+    },
+    {
+     "title": "Huntsman (NYSE:HUN) Stock Price Up 6.2% - What's Next?",
+     "source": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2lPUE9tTHk3UGRia1Z1bU40WVc0VWh5amNtX2FkWGdiRDNPd3FOTVZGQUlTakhKQkNPYWN5ZUM4blNNV1d6ZFV3Q0ZqRk9GX1Y2Qm9LcnRlM1lRY2xxazB2amVTekduLXpfNTVCVzIwdnBORW9KdG42YVRjVzB1UFVHYUxWUm1hQmJIVGQ4ZmFYemExdC14TmhqOWZjblU4bmp5M1VFejN0UQ?oc=5",
+     "published": "2026-12-31T16:15:43+00:00"
+    },
+    {
+     "title": "Jefferies maintains Huntsman at Buy, raises price target to $12 from $11",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHlmMUZYd1Z3TEpMdUxfZ1dxbWt1eE1UU21CZ2czTlJsUVloLWMyWnRGdWxpQlh3cWRSYU1aS3N1U21fbi12WXhfNEdIaWMwVzlMTDNCcmgzM0VTVVZYQkxRY2xNeEhNTnBrbVh4N2kzZERlZEFsUjJSWjFfRklHTFU4Mml0VjRtSjFGd2REN2VOYy1ZT1AxV2tyNW42aUNNdndMc2dHbEJNMnFacGJSelhjMEdsSzZnTzAzODlXRzhXQVlVY0tfZ21fcw?oc=5",
+     "published": "2026-12-29T18:45:49+00:00"
+    }
+   ],
+   "catalyst": {
+    "type": "takeover",
+    "label": "OPA / la compran",
+    "quality": 0.3,
+    "note": "Si la compran, el precio se queda pegado al de la oferta: poco recorrido.",
+    "confidence": 0.3
+   },
+   "earnings_event": null,
+   "score_parts": {
+    "move": 0.6,
+    "rvol": 9.3,
+    "catalyst": 9.0,
+    "close": 9.3,
+    "size": 0.8
+   },
+   "appearance": {
+    "count": 1,
+    "previous": [],
+    "window": 10
+   },
+   "ath": {
+    "status": "rebound",
+    "suspect": false,
+    "basis": "splits",
+    "pct_from_ath": -80.58,
+    "ath": 41.65,
+    "ath_date": "2022-02-22",
+    "prior_ath": 41.65,
+    "listed_since": "2005-02-14",
+    "short_history": false
+   },
+   "quality": {
+    "grade": "C",
+    "points": 1,
     "max": 9,
-    "piotroski": "6/9"
+    "piotroski": "3/9"
    }
   }
  ],
  "extras": [],
  "holding_up": {
-  "tracked": 59,
+  "tracked": 54,
   "items": [
    {
-    "symbol": "NET",
-    "name": "Cloudflare, Inc.",
-    "picked_on": "2026-12-15",
-    "picked_price": 343.54,
-    "price": 417.01,
-    "change_since_pct": 21.39,
+    "symbol": "NAT",
+    "name": "Nordic American Tankers Limited",
+    "picked_on": "2026-12-22",
+    "picked_price": 7.39,
+    "price": 8.21,
+    "change_since_pct": 11.1,
     "from_peak_pct": 0.0,
-    "sessions_since": 10,
-    "last_rvol": 0.74,
-    "catalyst_label": "Mejora de analista",
-    "appearances": 1
-   },
-   {
-    "symbol": "NTSK",
-    "name": "Netskope, Inc.",
-    "picked_on": "2026-12-18",
-    "picked_price": 39.29,
-    "price": 44.88,
-    "change_since_pct": 14.23,
-    "from_peak_pct": 0.0,
-    "sessions_since": 7,
-    "last_rvol": 1.0,
-    "catalyst_label": "Mejora de analista",
-    "appearances": 1
-   },
-   {
-    "symbol": "BB",
-    "name": "BlackBerry Limited",
-    "picked_on": "2026-12-18",
-    "picked_price": 12.72,
-    "price": 14.46,
-    "change_since_pct": 13.68,
-    "from_peak_pct": 0.0,
-    "sessions_since": 7,
-    "last_rvol": 2.42,
-    "catalyst_label": "Resultados trimestrales",
-    "appearances": 1
-   },
-   {
-    "symbol": "LMND",
-    "name": "Lemonade, Inc.",
-    "picked_on": "2026-12-15",
-    "picked_price": 37.81,
-    "price": 42.53,
-    "change_since_pct": 12.48,
-    "from_peak_pct": -5.07,
-    "sessions_since": 10,
-    "last_rvol": 0.58,
-    "catalyst_label": "Mejora de analista",
-    "appearances": 1
-   },
-   {
-    "symbol": "ATEN",
-    "name": "A10 Networks, Inc.",
-    "picked_on": "2026-12-18",
-    "picked_price": 44.19,
-    "price": 49.16,
-    "change_since_pct": 11.25,
-    "from_peak_pct": 0.0,
-    "sessions_since": 7,
-    "last_rvol": 0.71,
-    "catalyst_label": "Mejora de analista",
+    "sessions_since": 6,
+    "last_rvol": 0.49,
+    "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
    {
@@ -780,51 +528,25 @@
     "name": "Radware Ltd.",
     "picked_on": "2026-12-18",
     "picked_price": 47.5,
-    "price": 52.54,
-    "change_since_pct": 10.61,
-    "from_peak_pct": 0.0,
-    "sessions_since": 7,
-    "last_rvol": 0.88,
+    "price": 52.15,
+    "change_since_pct": 9.79,
+    "from_peak_pct": -0.74,
+    "sessions_since": 8,
+    "last_rvol": 0.66,
     "catalyst_label": "Movimiento sectorial / macro",
     "appearances": 1
    },
    {
-    "symbol": "NAT",
-    "name": "Nordic American Tankers Limited",
-    "picked_on": "2026-12-22",
-    "picked_price": 7.39,
-    "price": 8.17,
-    "change_since_pct": 10.55,
-    "from_peak_pct": -0.12,
-    "sessions_since": 5,
-    "last_rvol": 0.93,
-    "catalyst_label": "Sin noticia clara",
-    "appearances": 1
-   },
-   {
-    "symbol": "RLAY",
-    "name": "Relay Therapeutics, Inc.",
-    "picked_on": "2026-12-15",
-    "picked_price": 22.81,
-    "price": 24.87,
-    "change_since_pct": 9.03,
-    "from_peak_pct": -4.16,
-    "sessions_since": 10,
-    "last_rvol": 0.46,
-    "catalyst_label": "Biotech / FDA / ensayo",
-    "appearances": 1
-   },
-   {
-    "symbol": "DDOG",
-    "name": "Datadog, Inc.",
-    "picked_on": "2026-12-15",
-    "picked_price": 187.03,
-    "price": 202.44,
-    "change_since_pct": 8.24,
-    "from_peak_pct": -0.83,
-    "sessions_since": 10,
-    "last_rvol": 0.73,
-    "catalyst_label": "Sin noticia clara",
+    "symbol": "ATEN",
+    "name": "A10 Networks, Inc.",
+    "picked_on": "2026-12-18",
+    "picked_price": 44.19,
+    "price": 47.98,
+    "change_since_pct": 8.58,
+    "from_peak_pct": -2.4,
+    "sessions_since": 8,
+    "last_rvol": 0.5,
+    "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
    {
@@ -832,64 +554,12 @@
     "name": "Moderna, Inc.",
     "picked_on": "2026-12-17",
     "picked_price": 242.05,
-    "price": 259.88,
-    "change_since_pct": 7.37,
-    "from_peak_pct": 0.0,
-    "sessions_since": 8,
-    "last_rvol": 0.74,
+    "price": 255.01,
+    "change_since_pct": 5.35,
+    "from_peak_pct": -1.87,
+    "sessions_since": 9,
+    "last_rvol": 0.54,
     "catalyst_label": "Biotech / FDA / ensayo",
-    "appearances": 1
-   },
-   {
-    "symbol": "NLST",
-    "name": "Netlist, Inc.",
-    "picked_on": "2026-12-28",
-    "picked_price": 6.25,
-    "price": 6.68,
-    "change_since_pct": 6.88,
-    "from_peak_pct": 0.0,
-    "sessions_since": 2,
-    "last_rvol": 2.41,
-    "catalyst_label": "Sin noticia clara",
-    "appearances": 1
-   },
-   {
-    "symbol": "BBNX",
-    "name": "Beta Bionics, Inc.",
-    "picked_on": "2026-12-15",
-    "picked_price": 24.18,
-    "price": 25.6,
-    "change_since_pct": 5.87,
-    "from_peak_pct": -2.48,
-    "sessions_since": 10,
-    "last_rvol": 0.46,
-    "catalyst_label": "Sin noticia clara",
-    "appearances": 1
-   },
-   {
-    "symbol": "IONQ",
-    "name": "IonQ, Inc.",
-    "picked_on": "2026-12-29",
-    "picked_price": 32.05,
-    "price": 33.92,
-    "change_since_pct": 5.83,
-    "from_peak_pct": 0.0,
-    "sessions_since": 1,
-    "last_rvol": 1.89,
-    "catalyst_label": "Evento corporativo (índice, spin-off, activista, permiso)",
-    "appearances": 1
-   },
-   {
-    "symbol": "ORCL",
-    "name": "Oracle Corporation",
-    "picked_on": "2026-12-15",
-    "picked_price": 108.32,
-    "price": 113.42,
-    "change_since_pct": 4.71,
-    "from_peak_pct": -6.25,
-    "sessions_since": 10,
-    "last_rvol": 0.64,
-    "catalyst_label": "Resultados trimestrales",
     "appearances": 1
    },
    {
@@ -897,11 +567,37 @@
     "name": "Almonty Industries Inc.",
     "picked_on": "2026-12-23",
     "picked_price": 9.21,
-    "price": 9.49,
-    "change_since_pct": 3.04,
-    "from_peak_pct": -0.94,
-    "sessions_since": 4,
-    "last_rvol": 1.09,
+    "price": 9.65,
+    "change_since_pct": 4.78,
+    "from_peak_pct": 0.0,
+    "sessions_since": 5,
+    "last_rvol": 0.68,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "EXK",
+    "name": "Endeavour Silver Corp.",
+    "picked_on": "2026-12-16",
+    "picked_price": 7.79,
+    "price": 8.08,
+    "change_since_pct": 3.72,
+    "from_peak_pct": -7.87,
+    "sessions_since": 10,
+    "last_rvol": 1.06,
+    "catalyst_label": "OPA / la compran",
+    "appearances": 1
+   },
+   {
+    "symbol": "NLST",
+    "name": "Netlist, Inc.",
+    "picked_on": "2026-12-28",
+    "picked_price": 6.25,
+    "price": 6.48,
+    "change_since_pct": 3.68,
+    "from_peak_pct": -2.99,
+    "sessions_since": 3,
+    "last_rvol": 1.21,
     "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
@@ -910,11 +606,11 @@
     "name": "MP Materials Corp.",
     "picked_on": "2026-12-22",
     "picked_price": 40.83,
-    "price": 42.05,
-    "change_since_pct": 2.99,
-    "from_peak_pct": -1.68,
-    "sessions_since": 5,
-    "last_rvol": 0.72,
+    "price": 42.14,
+    "change_since_pct": 3.21,
+    "from_peak_pct": -1.47,
+    "sessions_since": 6,
+    "last_rvol": 0.7,
     "catalyst_label": "Movimiento sectorial / macro",
     "appearances": 1
    },
@@ -923,10 +619,10 @@
     "name": "Trimble Inc.",
     "picked_on": "2026-12-16",
     "picked_price": 55.48,
-    "price": 57.08,
-    "change_since_pct": 2.88,
-    "from_peak_pct": -2.08,
-    "sessions_since": 9,
+    "price": 57.18,
+    "change_since_pct": 3.06,
+    "from_peak_pct": -1.9,
+    "sessions_since": 10,
     "last_rvol": 0.49,
     "catalyst_label": "Evento corporativo (índice, spin-off, activista, permiso)",
     "appearances": 1
@@ -936,11 +632,11 @@
     "name": "Brighthouse Financial, Inc.",
     "picked_on": "2026-12-23",
     "picked_price": 28.09,
-    "price": 28.9,
-    "change_since_pct": 2.88,
-    "from_peak_pct": 0.0,
-    "sessions_since": 4,
-    "last_rvol": 0.71,
+    "price": 28.82,
+    "change_since_pct": 2.6,
+    "from_peak_pct": -0.28,
+    "sessions_since": 5,
+    "last_rvol": 0.54,
     "catalyst_label": "Sin noticia clara",
     "appearances": 2
    },
@@ -949,25 +645,77 @@
     "name": "CarMax, Inc.",
     "picked_on": "2026-12-17",
     "picked_price": 56.29,
-    "price": 57.42,
-    "change_since_pct": 2.01,
-    "from_peak_pct": -5.88,
-    "sessions_since": 8,
-    "last_rvol": 0.97,
+    "price": 57.44,
+    "change_since_pct": 2.04,
+    "from_peak_pct": -5.85,
+    "sessions_since": 9,
+    "last_rvol": 0.68,
     "catalyst_label": "Resultados trimestrales",
     "appearances": 1
    },
    {
-    "symbol": "EXK",
-    "name": "Endeavour Silver Corp.",
-    "picked_on": "2026-12-16",
-    "picked_price": 7.79,
-    "price": 7.91,
-    "change_since_pct": 1.54,
-    "from_peak_pct": -9.81,
-    "sessions_since": 9,
-    "last_rvol": 0.67,
-    "catalyst_label": "OPA / la compran",
+    "symbol": "RBRK",
+    "name": "Rubrik, Inc.",
+    "picked_on": "2026-12-30",
+    "picked_price": 164.62,
+    "price": 167.97,
+    "change_since_pct": 2.03,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.76,
+    "catalyst_label": "Sin noticia clara",
+    "appearances": 1
+   },
+   {
+    "symbol": "IONQ",
+    "name": "IonQ, Inc.",
+    "picked_on": "2026-12-29",
+    "picked_price": 32.05,
+    "price": 32.49,
+    "change_since_pct": 1.37,
+    "from_peak_pct": -4.22,
+    "sessions_since": 2,
+    "last_rvol": 2.82,
+    "catalyst_label": "Evento corporativo (índice, spin-off, activista, permiso)",
+    "appearances": 1
+   },
+   {
+    "symbol": "RBLX",
+    "name": "Roblox Corporation",
+    "picked_on": "2026-12-21",
+    "picked_price": 78.08,
+    "price": 78.7,
+    "change_since_pct": 0.79,
+    "from_peak_pct": -0.44,
+    "sessions_since": 7,
+    "last_rvol": 0.52,
+    "catalyst_label": "Mejora de analista",
+    "appearances": 2
+   },
+   {
+    "symbol": "AVPT",
+    "name": "AvePoint, Inc.",
+    "picked_on": "2026-12-30",
+    "picked_price": 22.04,
+    "price": 22.17,
+    "change_since_pct": 0.59,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.58,
+    "catalyst_label": "Movimiento sectorial / macro",
+    "appearances": 1
+   },
+   {
+    "symbol": "OSPN",
+    "name": "OneSpan Inc.",
+    "picked_on": "2026-12-30",
+    "picked_price": 29.04,
+    "price": 29.18,
+    "change_since_pct": 0.48,
+    "from_peak_pct": 0.0,
+    "sessions_since": 1,
+    "last_rvol": 1.34,
+    "catalyst_label": "Sin noticia clara",
     "appearances": 1
    },
    {
@@ -975,11 +723,11 @@
     "name": "Pershing Square Inc.",
     "picked_on": "2026-12-21",
     "picked_price": 37.56,
-    "price": 38.11,
-    "change_since_pct": 1.46,
-    "from_peak_pct": -1.45,
-    "sessions_since": 6,
-    "last_rvol": 0.34,
+    "price": 37.72,
+    "change_since_pct": 0.43,
+    "from_peak_pct": -2.46,
+    "sessions_since": 7,
+    "last_rvol": 0.3,
     "catalyst_label": "Mejora de analista",
     "appearances": 1
    },
@@ -988,38 +736,12 @@
     "name": "Energy Fuels Inc.",
     "picked_on": "2026-12-23",
     "picked_price": 6.55,
-    "price": 6.64,
-    "change_since_pct": 1.37,
-    "from_peak_pct": -7.0,
-    "sessions_since": 4,
-    "last_rvol": 0.8,
+    "price": 6.56,
+    "change_since_pct": 0.15,
+    "from_peak_pct": -8.12,
+    "sessions_since": 5,
+    "last_rvol": 1.06,
     "catalyst_label": "Movimiento sectorial / macro",
-    "appearances": 1
-   },
-   {
-    "symbol": "RBLX",
-    "name": "Roblox Corporation",
-    "picked_on": "2026-12-21",
-    "picked_price": 78.08,
-    "price": 79.05,
-    "change_since_pct": 1.24,
-    "from_peak_pct": 0.0,
-    "sessions_since": 6,
-    "last_rvol": 0.41,
-    "catalyst_label": "Mejora de analista",
-    "appearances": 2
-   },
-   {
-    "symbol": "VTOL",
-    "name": "Bristow Group Inc.",
-    "picked_on": "2026-12-18",
-    "picked_price": 39.32,
-    "price": 39.71,
-    "change_since_pct": 0.99,
-    "from_peak_pct": -0.92,
-    "sessions_since": 7,
-    "last_rvol": 0.44,
-    "catalyst_label": "Sin noticia clara",
     "appearances": 1
    }
   ],

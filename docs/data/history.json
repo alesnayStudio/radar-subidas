@@ -9494,12 +9494,12 @@
    "returns": {
     "1": -3.19,
     "5": -9.57,
-    "20": null
+    "20": -22.9
    },
    "excess": {
     "1": -3.25,
     "5": -7.66,
-    "20": null
+    "20": -21.13
    },
    "size_pts": 2.4,
    "avg_dollar_vol": 39.8
@@ -9526,12 +9526,12 @@
    "returns": {
     "1": -1.14,
     "5": -5.04,
-    "20": null
+    "20": -2.03
    },
    "excess": {
     "1": -1.2,
     "5": -3.13,
-    "20": null
+    "20": -0.26
    },
    "size_pts": 0.1,
    "avg_dollar_vol": 14.9
@@ -9558,12 +9558,12 @@
    "returns": {
     "1": 4.33,
     "5": 3.99,
-    "20": null
+    "20": 0.33
    },
    "excess": {
     "1": 4.27,
     "5": 5.9,
-    "20": null
+    "20": 2.1
    },
    "size_pts": 9.3,
    "avg_dollar_vol": 427.5
@@ -9590,12 +9590,12 @@
    "returns": {
     "1": -3.55,
     "5": 1.68,
-    "20": null
+    "20": 27.74
    },
    "excess": {
     "1": -3.61,
     "5": 3.59,
-    "20": null
+    "20": 29.51
    },
    "size_pts": 3.3,
    "avg_dollar_vol": 30.9
@@ -9622,12 +9622,12 @@
    "returns": {
     "1": 0.8,
     "5": -1.1,
-    "20": null
+    "20": 1.25
    },
    "excess": {
     "1": 0.74,
     "5": 0.81,
-    "20": null
+    "20": 3.02
    },
    "size_pts": 4.7,
    "avg_dollar_vol": 194.4
@@ -9654,12 +9654,12 @@
    "returns": {
     "1": 2.28,
     "5": -7.19,
-    "20": null
+    "20": -22.61
    },
    "excess": {
     "1": 2.22,
     "5": -5.28,
-    "20": null
+    "20": -20.84
    },
    "size_pts": 6.6,
    "avg_dollar_vol": 219.4
@@ -9686,12 +9686,12 @@
    "returns": {
     "1": -3.03,
     "5": -2.2,
-    "20": null
+    "20": -5.95
    },
    "excess": {
     "1": -3.09,
     "5": -0.29,
-    "20": null
+    "20": -4.18
    },
    "size_pts": 4.2,
    "avg_dollar_vol": 127.7
@@ -9718,12 +9718,12 @@
    "returns": {
     "1": 1.64,
     "5": -0.86,
-    "20": null
+    "20": 9.07
    },
    "excess": {
     "1": 1.58,
     "5": 1.05,
-    "20": null
+    "20": 10.84
    },
    "size_pts": 2.0,
    "avg_dollar_vol": 12.5
@@ -9750,12 +9750,12 @@
    "returns": {
     "1": -1.72,
     "5": -13.14,
-    "20": null
+    "20": -20.76
    },
    "excess": {
     "1": -1.78,
     "5": -11.23,
-    "20": null
+    "20": -18.99
    },
    "size_pts": 2.4,
    "avg_dollar_vol": 125.6
@@ -9782,12 +9782,12 @@
    "returns": {
     "1": 0.06,
     "5": -10.1,
-    "20": null
+    "20": -8.36
    },
    "excess": {
     "1": 0.0,
     "5": -8.19,
-    "20": null
+    "20": -6.59
    },
    "size_pts": 4.0,
    "avg_dollar_vol": 53.9
@@ -13847,12 +13847,12 @@
    "quality": "C",
    "returns": {
     "1": -3.12,
-    "5": null,
+    "5": -12.94,
     "20": null
    },
    "excess": {
     "1": -3.91,
-    "5": null,
+    "5": -11.44,
     "20": null
    }
   },
@@ -13879,12 +13879,12 @@
    "quality": "C",
    "returns": {
     "1": 3.05,
-    "5": null,
+    "5": 0.15,
     "20": null
    },
    "excess": {
     "1": 2.26,
-    "5": null,
+    "5": 1.65,
     "20": null
    }
   },
@@ -13911,12 +13911,12 @@
    "quality": "C",
    "returns": {
     "1": 1.52,
-    "5": null,
+    "5": 4.78,
     "20": null
    },
    "excess": {
     "1": 0.73,
-    "5": null,
+    "5": 6.28,
     "20": null
    }
   },
@@ -13943,12 +13943,12 @@
    "quality": "A",
    "returns": {
     "1": 1.21,
-    "5": null,
+    "5": 2.6,
     "20": null
    },
    "excess": {
     "1": 0.42,
-    "5": null,
+    "5": 4.1,
     "20": null
    }
   },
@@ -14198,12 +14198,12 @@
    "thermo": 45,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": 0.59,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 1.44,
     "5": null,
     "20": null
    }
@@ -14230,12 +14230,12 @@
    "thermo": 45,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -2.58,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": -1.73,
     "5": null,
     "20": null
    }
@@ -14262,12 +14262,12 @@
    "thermo": 45,
    "quality": "C",
    "returns": {
-    "1": null,
+    "1": -0.3,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 0.55,
     "5": null,
     "20": null
    }
@@ -14294,12 +14294,12 @@
    "thermo": 45,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": -0.83,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 0.02,
     "5": null,
     "20": null
    }
@@ -14326,12 +14326,12 @@
    "thermo": 45,
    "quality": "B",
    "returns": {
-    "1": null,
+    "1": 2.03,
     "5": null,
     "20": null
    },
    "excess": {
-    "1": null,
+    "1": 2.88,
     "5": null,
     "20": null
    }
@@ -14357,6 +14357,134 @@
    "spy_change": -0.9,
    "thermo": 45,
    "quality": "A",
+   "returns": {
+    "1": 0.48,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": 1.33,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "TGB",
+   "name": "Trekor Metals Limited",
+   "rank": 1,
+   "score": 68.3,
+   "price": 7.19,
+   "change_pct": 24.18,
+   "rvol": 5.83,
+   "catalyst": "sector",
+   "catalyst_label": "Movimiento sectorial / macro",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -54.71,
+   "close_strength": 0.71,
+   "day_gap": 18.48,
+   "size_pts": 2.1,
+   "avg_dollar_vol": 28.0,
+   "spy_change": -0.85,
+   "thermo": 40,
+   "quality": "C",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "FCX",
+   "name": "Freeport-McMoRan Inc.",
+   "rank": 2,
+   "score": 43.3,
+   "price": 56.3,
+   "change_pct": 12.53,
+   "rvol": 3.19,
+   "catalyst": "sector",
+   "catalyst_label": "Movimiento sectorial / macro",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -29.84,
+   "close_strength": 0.4,
+   "day_gap": 11.53,
+   "size_pts": 9.5,
+   "avg_dollar_vol": 749.0,
+   "spy_change": -0.85,
+   "thermo": 40,
+   "quality": "B",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "HBM",
+   "name": "Hudbay Minerals Inc.",
+   "rank": 3,
+   "score": 37.7,
+   "price": 20.44,
+   "change_pct": 13.05,
+   "rvol": 2.29,
+   "catalyst": "sector",
+   "catalyst_label": "Movimiento sectorial / macro",
+   "appearance": 1,
+   "ath_status": "mid",
+   "pct_from_ath": -36.42,
+   "close_strength": 0.85,
+   "day_gap": 10.34,
+   "size_pts": 4.8,
+   "avg_dollar_vol": 96.4,
+   "spy_change": -0.85,
+   "thermo": 40,
+   "quality": "A",
+   "returns": {
+    "1": null,
+    "5": null,
+    "20": null
+   },
+   "excess": {
+    "1": null,
+    "5": null,
+    "20": null
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "HUN",
+   "name": "Huntsman Corporation",
+   "rank": 4,
+   "score": 29.0,
+   "price": 8.09,
+   "change_pct": 6.59,
+   "rvol": 2.9,
+   "catalyst": "takeover",
+   "catalyst_label": "OPA / la compran",
+   "appearance": 1,
+   "ath_status": "rebound",
+   "pct_from_ath": -80.58,
+   "close_strength": 0.93,
+   "day_gap": 1.45,
+   "size_pts": 0.8,
+   "avg_dollar_vol": 24.1,
+   "spy_change": -0.85,
+   "thermo": 40,
+   "quality": "C",
    "returns": {
     "1": null,
     "5": null,
